@@ -1,32 +1,66 @@
-# `content/` — contenido del CDN (PLAN Parte 1)
+# GameContent — contenido del juego (CDN)
 
-Ficheros JSON estaticos que sirve el CDN. Solo lectura publica por HTTP; para
-escribir hay que autenticarse en la cuenta del propietario del repo/CDN.
-**Nunca hay credenciales aqui ni en la app.**
+Ficheros JSON estaticos que consume la app. **No hay servidor ni logica remota**:
+publicar contenido es hacer push a este repo, y GitHub lo sirve por HTTP.
 
-> El PLAN recomienda mover esto a un repo separado (`deck-content`) para
-> desacoplar contenido de codigo. Mientras tanto vive aqui; migrar solo cambia
-> `CDN_BASE_URL` en `src/config/config.ts`.
+Repo de la app (privado): `VixTorfg/PartyGame`.
 
 ## Estructura
 
 ```
-catalog.json        indice de mazos (URL fija)   -> metadatos, sin palabras
+catalog.json        indice de mazos (URL fija) -> metadatos, sin palabras
 events.json         featured, ofertas, banners (URL fija)
-decks/              un fichero por mazo y version: animales-v2.json
+decks/              un fichero por mazo y version: animales-v1.json
 assets/             (opcional) iconos de mazos que no van en el bundle
 ```
 
-## Flujo para anadir un mazo (sin release de la app)
+## URLs publicas
 
-1. Subir `decks/<id>-v1.json`.
+```
+https://raw.githubusercontent.com/VixTorfg/GameContent/main/catalog.json
+https://raw.githubusercontent.com/VixTorfg/GameContent/main/events.json
+https://raw.githubusercontent.com/VixTorfg/GameContent/main/decks/animales-v1.json
+```
+
+La app solo conoce la base (`CDN_BASE_URL` en `src/config/config.ts` del repo de
+la app); las rutas de `catalog.json` son relativas a ella.
+
+`raw.githubusercontent.com` responde con `Cache-Control: max-age=300`, asi que un
+cambio recien publicado puede tardar hasta 5 minutos en verse.
+
+## Modelo de seguridad
+
+Lectura publica: cualquiera con la URL puede ver el contenido. Asumido.
+Escritura: solo con las credenciales de la cuenta propietaria. **Nunca** debe
+existir un token de escritura en la app ni en ningun repo.
+
+## Publicar un mazo nuevo
+
+1. Anadir `decks/<id>-v1.json`.
 2. Anadir su entrada en `catalog.json` (con `version` y `url`).
-3. Subir el catalogo. La app lo descubre en la siguiente sincronizacion.
+3. `git add . && git commit -m "..." && git push`.
 
-## Flujo para editar un mazo
+Sin release de la app: se descubre en la siguiente sincronizacion del catalogo.
 
-1. Incrementar `version` dentro del fichero.
-2. Renombrar a `-vN`.
-3. Actualizar `version` y `url` en la entrada del catalogo.
+## Actualizar un mazo existente
 
-La app detecta `remote_version > local_version` y ofrece la actualizacion.
+1. Incrementar `version` dentro del fichero (entero creciente: 1 -> 2).
+2. Renombrar el fichero a `-vN` (`animales-v2.json`).
+3. Actualizar `version` y `url` en su entrada de `catalog.json`.
+4. Commit y push.
+
+No borres la version anterior: si alguien la esta descargando en ese momento,
+evitas un 404. La app detecta `remote_version > local_version` y ofrece la
+actualizacion.
+
+## Validar antes de publicar
+
+Desde el repo de la app, con este repo clonado como carpeta hermana
+(`../GameContent`) o indicado con `CONTENT_DIR`:
+
+```bash
+pnpm test
+```
+
+Valida los tres ficheros contra los schemas de `src/types/content/`: numeracion
+de cartas, `cardCount`, duplicados, ids unicos y coherencia catalogo <-> mazo.
