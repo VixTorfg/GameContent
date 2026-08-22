@@ -1,0 +1,66 @@
+{
+  "catalogVersion": 1,
+  "updatedAt": "2026-08-22",
+  "decks": [
+    {
+      "id": "animales",
+      "name": "Animales",
+      "theme": "Naturaleza",
+      "subtheme": "Fauna del mundo",
+      "description": "Bichos de tierra, mar y aire. El mazo facil para romper el hielo.",
+      "language": "es",
+      "cardCount": 40,
+      "difficulty": "easy",
+      "premium": false,
+      "priceCoins": 0,
+      "aesthetics": {
+        "colorPrimary": "#2E7D32",
+        "colorSecondary": "#A5D6A7",
+        "colorText": "#F1F8E9",
+        "emoji": "🦁"
+      },
+      "version": 1,
+      "url": "decks/animales-v1.json"
+    },
+    {
+      "id": "cine",
+      "name": "Cine",
+      "theme": "Cultura pop",
+      "subtheme": "Rodajes, oficios y géneros",
+      "description": "Todo lo que rodea a una película, del guion a la alfombra roja.",
+      "language": "es",
+      "cardCount": 40,
+      "difficulty": "medium",
+      "premium": true,
+      "priceCoins": 300,
+      "aesthetics": {
+        "colorPrimary": "#6A1B9A",
+        "colorSecondary": "#CE93D8",
+        "colorText": "#F3E5F5",
+        "emoji": "🎬"
+      },
+      "version": 1,
+      "url": "decks/cine-v1.json"
+    },
+    {
+      "id": "navidad",
+      "name": "Navidad",
+      "theme": "Fechas señaladas",
+      "subtheme": "Navidad y fin de año",
+      "description": "Turrón, villancicos y cuñados. El mazo de temporada.",
+      "language": "es",
+      "cardCount": 40,
+      "difficulty": "easy",
+      "premium": true,
+      "priceCoins": 200,
+      "aesthetics": {
+        "colorPrimary": "#B3261E",
+        "colorSecondary": "#F2B8B5",
+        "colorText": "#FFF8F7",
+        "emoji": "🎄"
+      },
+      "version": 1,
+      "url": "decks/navidad-v1.json"
+    }
+  ]
+}
