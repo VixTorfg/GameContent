@@ -31,8 +31,8 @@
       "language": "es",
       "cardCount": 40,
       "difficulty": "medium",
-      "premium": true,
-      "priceCoins": 300,
+      "premium": false,
+      "priceCoins": 0,
       "aesthetics": {
         "colorPrimary": "#6A1B9A",
         "colorSecondary": "#CE93D8",
@@ -51,8 +51,8 @@
       "language": "es",
       "cardCount": 40,
       "difficulty": "easy",
-      "premium": true,
-      "priceCoins": 200,
+      "premium": false,
+      "priceCoins": 0,
       "aesthetics": {
         "colorPrimary": "#B3261E",
         "colorSecondary": "#F2B8B5",
