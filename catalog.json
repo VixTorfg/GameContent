@@ -1,6 +1,6 @@
 {
-  "catalogVersion": 1,
-  "updatedAt": "2026-08-22",
+  "catalogVersion": 2,
+  "updatedAt": "2026-08-30",
   "decks": [
     {
       "id": "animales",
@@ -19,7 +19,7 @@
         "colorText": "#F1F8E9",
         "emoji": "🦁"
       },
-      "version": 1,
+      "version": 2,
       "url": "decks/animales-v1.json"
     },
     {
@@ -39,7 +39,7 @@
         "colorText": "#F3E5F5",
         "emoji": "🎬"
       },
-      "version": 1,
+      "version": 2,
       "url": "decks/cine-v1.json"
     },
     {
@@ -59,7 +59,7 @@
         "colorText": "#FFF8F7",
         "emoji": "🎄"
       },
-      "version": 1,
+      "version": 2,
       "url": "decks/navidad-v1.json"
     }
   ]
