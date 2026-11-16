@@ -19,7 +19,7 @@
         "colorText": "#F1F8E9",
         "emoji": "🦁"
       },
-      "version": 2,
+      "version": 1,
       "url": "decks/animales-v1.json"
     },
     {
@@ -39,7 +39,7 @@
         "colorText": "#F3E5F5",
         "emoji": "🎬"
       },
-      "version": 2,
+      "version": 1,
       "url": "decks/cine-v1.json"
     },
     {
@@ -59,7 +59,7 @@
         "colorText": "#FFF8F7",
         "emoji": "🎄"
       },
-      "version": 2,
+      "version": 1,
       "url": "decks/navidad-v1.json"
     }
   ]
