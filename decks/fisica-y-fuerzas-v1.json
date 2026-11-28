@@ -1,0 +1,178 @@
+{
+  "id": "fisica-y-fuerzas",
+  "name": "Física y fuerzas",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Física y fuerzas",
+  "description": "Palancas, imanes, rayos y caídas libres: describe, resume en una palabra y luego represéntalo sin hablar. Que la fuerza te acompañe.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#10274A",
+    "colorSecondary": "#F2C94C",
+    "colorText": "#FFFFFF",
+    "emoji": "🧲"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Imán"
+    },
+    {
+      "number": 2,
+      "content": "Brújula"
+    },
+    {
+      "number": 3,
+      "content": "Electroimán"
+    },
+    {
+      "number": 4,
+      "content": "Palanca"
+    },
+    {
+      "number": 5,
+      "content": "Polea"
+    },
+    {
+      "number": 6,
+      "content": "Engranaje"
+    },
+    {
+      "number": 7,
+      "content": "Muelle"
+    },
+    {
+      "number": 8,
+      "content": "Péndulo"
+    },
+    {
+      "number": 9,
+      "content": "Balanza"
+    },
+    {
+      "number": 10,
+      "content": "Plano inclinado"
+    },
+    {
+      "number": 11,
+      "content": "Rozamiento"
+    },
+    {
+      "number": 12,
+      "content": "Inercia"
+    },
+    {
+      "number": 13,
+      "content": "Fuerza centrífuga"
+    },
+    {
+      "number": 14,
+      "content": "Empuje"
+    },
+    {
+      "number": 15,
+      "content": "Presión"
+    },
+    {
+      "number": 16,
+      "content": "Vacío"
+    },
+    {
+      "number": 17,
+      "content": "Densidad"
+    },
+    {
+      "number": 18,
+      "content": "Peso"
+    },
+    {
+      "number": 19,
+      "content": "Masa"
+    },
+    {
+      "number": 20,
+      "content": "Velocidad"
+    },
+    {
+      "number": 21,
+      "content": "Aceleración"
+    },
+    {
+      "number": 22,
+      "content": "Caída libre"
+    },
+    {
+      "number": 23,
+      "content": "Energía cinética"
+    },
+    {
+      "number": 24,
+      "content": "Energía potencial"
+    },
+    {
+      "number": 25,
+      "content": "Potencia"
+    },
+    {
+      "number": 26,
+      "content": "Electricidad estática"
+    },
+    {
+      "number": 27,
+      "content": "Corriente eléctrica"
+    },
+    {
+      "number": 28,
+      "content": "Pila"
+    },
+    {
+      "number": 29,
+      "content": "Circuito eléctrico"
+    },
+    {
+      "number": 30,
+      "content": "Bombilla"
+    },
+    {
+      "number": 31,
+      "content": "Cortocircuito"
+    },
+    {
+      "number": 32,
+      "content": "Rayo"
+    },
+    {
+      "number": 33,
+      "content": "Motor eléctrico"
+    },
+    {
+      "number": 34,
+      "content": "Dinamo"
+    },
+    {
+      "number": 35,
+      "content": "Calor"
+    },
+    {
+      "number": 36,
+      "content": "Temperatura"
+    },
+    {
+      "number": 37,
+      "content": "Termómetro"
+    },
+    {
+      "number": 38,
+      "content": "Dilatación"
+    },
+    {
+      "number": 39,
+      "content": "Luz"
+    },
+    {
+      "number": 40,
+      "content": "Láser"
+    }
+  ]
+}

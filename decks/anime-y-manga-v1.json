@@ -1,0 +1,178 @@
+{
+  "id": "anime-y-manga",
+  "name": "Anime y manga",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Anime y manga",
+  "description": "Del Kamehameha a los titanes: grita, dibuja en el aire y transfórmate para que tu equipo adivine los grandes clásicos del anime y el manga.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1F1147",
+    "colorSecondary": "#FF4D88",
+    "colorText": "#FFF3E6",
+    "emoji": "🍥"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Dragon Ball"
+    },
+    {
+      "number": 2,
+      "content": "Naruto"
+    },
+    {
+      "number": 3,
+      "content": "One Piece"
+    },
+    {
+      "number": 4,
+      "content": "Death Note"
+    },
+    {
+      "number": 5,
+      "content": "Ataque a los titanes"
+    },
+    {
+      "number": 6,
+      "content": "Sailor Moon"
+    },
+    {
+      "number": 7,
+      "content": "Pokémon"
+    },
+    {
+      "number": 8,
+      "content": "Doraemon"
+    },
+    {
+      "number": 9,
+      "content": "Shin Chan"
+    },
+    {
+      "number": 10,
+      "content": "Oliver y Benji"
+    },
+    {
+      "number": 11,
+      "content": "Los Caballeros del Zodiaco"
+    },
+    {
+      "number": 12,
+      "content": "Mazinger Z"
+    },
+    {
+      "number": 13,
+      "content": "Candy Candy"
+    },
+    {
+      "number": 14,
+      "content": "Dr. Slump"
+    },
+    {
+      "number": 15,
+      "content": "Inuyasha"
+    },
+    {
+      "number": 16,
+      "content": "Fullmetal Alchemist"
+    },
+    {
+      "number": 17,
+      "content": "One Punch Man"
+    },
+    {
+      "number": 18,
+      "content": "My Hero Academia"
+    },
+    {
+      "number": 19,
+      "content": "Demon Slayer"
+    },
+    {
+      "number": 20,
+      "content": "Evangelion"
+    },
+    {
+      "number": 21,
+      "content": "Astro Boy"
+    },
+    {
+      "number": 22,
+      "content": "Slam Dunk"
+    },
+    {
+      "number": 23,
+      "content": "Yu-Gi-Oh!"
+    },
+    {
+      "number": 24,
+      "content": "Digimon"
+    },
+    {
+      "number": 25,
+      "content": "Detective Conan"
+    },
+    {
+      "number": 26,
+      "content": "Ranma y medio"
+    },
+    {
+      "number": 27,
+      "content": "Cowboy Bebop"
+    },
+    {
+      "number": 28,
+      "content": "Akira"
+    },
+    {
+      "number": 29,
+      "content": "Tu nombre"
+    },
+    {
+      "number": 30,
+      "content": "El castillo ambulante"
+    },
+    {
+      "number": 31,
+      "content": "La tumba de las luciérnagas"
+    },
+    {
+      "number": 32,
+      "content": "Jujutsu Kaisen"
+    },
+    {
+      "number": 33,
+      "content": "Spy x Family"
+    },
+    {
+      "number": 34,
+      "content": "Hunter x Hunter"
+    },
+    {
+      "number": 35,
+      "content": "Bleach"
+    },
+    {
+      "number": 36,
+      "content": "Chainsaw Man"
+    },
+    {
+      "number": 37,
+      "content": "Berserk"
+    },
+    {
+      "number": 38,
+      "content": "Tokyo Ghoul"
+    },
+    {
+      "number": 39,
+      "content": "Lupin III"
+    },
+    {
+      "number": 40,
+      "content": "Son Goku"
+    }
+  ]
+}

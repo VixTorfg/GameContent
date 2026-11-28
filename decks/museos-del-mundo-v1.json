@@ -1,0 +1,178 @@
+{
+  "id": "museos-del-mundo",
+  "name": "Museos del mundo",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Museos del mundo",
+  "description": "Del Prado al Ghibli: recorre las salas más famosas del planeta sin hacer cola. Aquí sí se puede señalar con el dedo.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#5C2233",
+    "colorSecondary": "#D9A74A",
+    "colorText": "#FDF6EC",
+    "emoji": "🏛️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Museo del Prado"
+    },
+    {
+      "number": 2,
+      "content": "Museo Reina Sofía"
+    },
+    {
+      "number": 3,
+      "content": "Museo Thyssen"
+    },
+    {
+      "number": 4,
+      "content": "Museo Arqueológico Nacional"
+    },
+    {
+      "number": 5,
+      "content": "Museo Picasso"
+    },
+    {
+      "number": 6,
+      "content": "Teatro-Museo Dalí"
+    },
+    {
+      "number": 7,
+      "content": "Museo de Bellas Artes"
+    },
+    {
+      "number": 8,
+      "content": "Museo Británico"
+    },
+    {
+      "number": 9,
+      "content": "Galería Nacional de Londres"
+    },
+    {
+      "number": 10,
+      "content": "Tate Modern"
+    },
+    {
+      "number": 11,
+      "content": "Museo de Historia Natural"
+    },
+    {
+      "number": 12,
+      "content": "Museo de Orsay"
+    },
+    {
+      "number": 13,
+      "content": "Centro Pompidou"
+    },
+    {
+      "number": 14,
+      "content": "Galería de los Uffizi"
+    },
+    {
+      "number": 15,
+      "content": "Museos Vaticanos"
+    },
+    {
+      "number": 16,
+      "content": "Galería Borghese"
+    },
+    {
+      "number": 17,
+      "content": "Antigua Pinacoteca de Múnich"
+    },
+    {
+      "number": 18,
+      "content": "Museo de Pérgamo"
+    },
+    {
+      "number": 19,
+      "content": "Rijksmuseum"
+    },
+    {
+      "number": 20,
+      "content": "Museo Van Gogh"
+    },
+    {
+      "number": 21,
+      "content": "Museo del Hermitage"
+    },
+    {
+      "number": 22,
+      "content": "Galería Tretiakov"
+    },
+    {
+      "number": 23,
+      "content": "Museo de la Acrópolis"
+    },
+    {
+      "number": 24,
+      "content": "Museo Egipcio de El Cairo"
+    },
+    {
+      "number": 25,
+      "content": "Museo Metropolitano de Arte"
+    },
+    {
+      "number": 26,
+      "content": "MoMA"
+    },
+    {
+      "number": 27,
+      "content": "Instituto de Arte de Chicago"
+    },
+    {
+      "number": 28,
+      "content": "Museo Smithsoniano"
+    },
+    {
+      "number": 29,
+      "content": "Museo Nacional de Antropología"
+    },
+    {
+      "number": 30,
+      "content": "Museo Frida Kahlo"
+    },
+    {
+      "number": 31,
+      "content": "Museo Nacional de Tokio"
+    },
+    {
+      "number": 32,
+      "content": "Museo Ghibli"
+    },
+    {
+      "number": 33,
+      "content": "Museo de Madame Tussauds"
+    },
+    {
+      "number": 34,
+      "content": "Audioguía"
+    },
+    {
+      "number": 35,
+      "content": "Visita guiada"
+    },
+    {
+      "number": 36,
+      "content": "Entrada de museo"
+    },
+    {
+      "number": 37,
+      "content": "Taquilla"
+    },
+    {
+      "number": 38,
+      "content": "Guardarropa"
+    },
+    {
+      "number": 39,
+      "content": "Plano del museo"
+    },
+    {
+      "number": 40,
+      "content": "Cola de turistas"
+    }
+  ]
+}

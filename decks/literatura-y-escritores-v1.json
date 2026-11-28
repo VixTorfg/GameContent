@@ -1,0 +1,178 @@
+{
+  "id": "literatura-y-escritores",
+  "name": "Literatura y escritores",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Literatura y escritores",
+  "description": "Plumas, musas y novelas inolvidables: haz que tu equipo adivine a los grandes nombres y objetos del mundo de los libros.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#6B2D3C",
+    "colorSecondary": "#D9B382",
+    "colorText": "#FFF6E8",
+    "emoji": "📚"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Federico García Lorca"
+    },
+    {
+      "number": 2,
+      "content": "Antonio Machado"
+    },
+    {
+      "number": 3,
+      "content": "Gustavo Adolfo Bécquer"
+    },
+    {
+      "number": 4,
+      "content": "Lope de Vega"
+    },
+    {
+      "number": 5,
+      "content": "Francisco de Quevedo"
+    },
+    {
+      "number": 6,
+      "content": "Benito Pérez Galdós"
+    },
+    {
+      "number": 7,
+      "content": "Rosalía de Castro"
+    },
+    {
+      "number": 8,
+      "content": "Pablo Neruda"
+    },
+    {
+      "number": 9,
+      "content": "Gabriel García Márquez"
+    },
+    {
+      "number": 10,
+      "content": "Jorge Luis Borges"
+    },
+    {
+      "number": 11,
+      "content": "Julio Cortázar"
+    },
+    {
+      "number": 12,
+      "content": "Mario Vargas Llosa"
+    },
+    {
+      "number": 13,
+      "content": "Isabel Allende"
+    },
+    {
+      "number": 14,
+      "content": "Edgar Allan Poe"
+    },
+    {
+      "number": 15,
+      "content": "Julio Verne"
+    },
+    {
+      "number": 16,
+      "content": "Agatha Christie"
+    },
+    {
+      "number": 17,
+      "content": "Jane Austen"
+    },
+    {
+      "number": 18,
+      "content": "Charles Dickens"
+    },
+    {
+      "number": 19,
+      "content": "Víctor Hugo"
+    },
+    {
+      "number": 20,
+      "content": "Alejandro Dumas"
+    },
+    {
+      "number": 21,
+      "content": "León Tolstói"
+    },
+    {
+      "number": 22,
+      "content": "Fiódor Dostoievski"
+    },
+    {
+      "number": 23,
+      "content": "Franz Kafka"
+    },
+    {
+      "number": 24,
+      "content": "Oscar Wilde"
+    },
+    {
+      "number": 25,
+      "content": "Ernest Hemingway"
+    },
+    {
+      "number": 26,
+      "content": "Mark Twain"
+    },
+    {
+      "number": 27,
+      "content": "George Orwell"
+    },
+    {
+      "number": 28,
+      "content": "J.R.R. Tolkien"
+    },
+    {
+      "number": 29,
+      "content": "Stephen King"
+    },
+    {
+      "number": 30,
+      "content": "Virginia Woolf"
+    },
+    {
+      "number": 31,
+      "content": "Hermanos Grimm"
+    },
+    {
+      "number": 32,
+      "content": "Lewis Carroll"
+    },
+    {
+      "number": 33,
+      "content": "El principito"
+    },
+    {
+      "number": 34,
+      "content": "El lazarillo de Tormes"
+    },
+    {
+      "number": 35,
+      "content": "La Celestina"
+    },
+    {
+      "number": 36,
+      "content": "Platero y yo"
+    },
+    {
+      "number": 37,
+      "content": "La Divina Comedia"
+    },
+    {
+      "number": 38,
+      "content": "Novela"
+    },
+    {
+      "number": 39,
+      "content": "Poema"
+    },
+    {
+      "number": 40,
+      "content": "Soneto"
+    }
+  ]
+}

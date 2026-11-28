@@ -1,0 +1,178 @@
+{
+  "id": "edad-media",
+  "name": "Edad Media",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Edad Media",
+  "description": "Castillos, caballeros y cruzadas: mil años de espadas, monjes y pestes para describir, susurrar en una palabra y acabar haciendo mímica con armadura.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#6B1F2E",
+    "colorSecondary": "#C9A227",
+    "colorText": "#F7E8C8",
+    "emoji": "🏰"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Caballero"
+    },
+    {
+      "number": 2,
+      "content": "Castillo"
+    },
+    {
+      "number": 3,
+      "content": "Armadura"
+    },
+    {
+      "number": 4,
+      "content": "Yelmo"
+    },
+    {
+      "number": 5,
+      "content": "Cota de malla"
+    },
+    {
+      "number": 6,
+      "content": "Espada"
+    },
+    {
+      "number": 7,
+      "content": "Escudo"
+    },
+    {
+      "number": 8,
+      "content": "Lanza"
+    },
+    {
+      "number": 9,
+      "content": "Ballesta"
+    },
+    {
+      "number": 10,
+      "content": "Catapulta"
+    },
+    {
+      "number": 11,
+      "content": "Ariete"
+    },
+    {
+      "number": 12,
+      "content": "Antorcha"
+    },
+    {
+      "number": 13,
+      "content": "Torre del homenaje"
+    },
+    {
+      "number": 14,
+      "content": "Puente levadizo"
+    },
+    {
+      "number": 15,
+      "content": "Foso"
+    },
+    {
+      "number": 16,
+      "content": "Muralla"
+    },
+    {
+      "number": 17,
+      "content": "Mazmorra"
+    },
+    {
+      "number": 18,
+      "content": "Catedral gótica"
+    },
+    {
+      "number": 19,
+      "content": "Monasterio"
+    },
+    {
+      "number": 20,
+      "content": "Vitral"
+    },
+    {
+      "number": 21,
+      "content": "Gárgola"
+    },
+    {
+      "number": 22,
+      "content": "Trono"
+    },
+    {
+      "number": 23,
+      "content": "Corona"
+    },
+    {
+      "number": 24,
+      "content": "Pergamino"
+    },
+    {
+      "number": 25,
+      "content": "Molino de viento"
+    },
+    {
+      "number": 26,
+      "content": "Dragón"
+    },
+    {
+      "number": 27,
+      "content": "Señor feudal"
+    },
+    {
+      "number": 28,
+      "content": "Vasallo"
+    },
+    {
+      "number": 29,
+      "content": "Siervo"
+    },
+    {
+      "number": 30,
+      "content": "Monje copista"
+    },
+    {
+      "number": 31,
+      "content": "Juglar"
+    },
+    {
+      "number": 32,
+      "content": "Bufón de la corte"
+    },
+    {
+      "number": 33,
+      "content": "Herrero"
+    },
+    {
+      "number": 34,
+      "content": "Verdugo"
+    },
+    {
+      "number": 35,
+      "content": "Alquimista"
+    },
+    {
+      "number": 36,
+      "content": "Cruzadas"
+    },
+    {
+      "number": 37,
+      "content": "Templario"
+    },
+    {
+      "number": 38,
+      "content": "Peste negra"
+    },
+    {
+      "number": 39,
+      "content": "Inquisición"
+    },
+    {
+      "number": 40,
+      "content": "Feudo"
+    }
+  ]
+}

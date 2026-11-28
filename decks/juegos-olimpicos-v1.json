@@ -1,0 +1,178 @@
+{
+  "id": "juegos-olimpicos",
+  "name": "Juegos Olímpicos",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Juegos Olímpicos",
+  "description": "Enciende la antorcha y sube al podio: pruebas, gestos y leyendas olímpicas para hacer adivinar a tu equipo antes de que suene la pistola de salida.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#0B5BA3",
+    "colorSecondary": "#F2C14E",
+    "colorText": "#FFFFFF",
+    "emoji": "🏅"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Antorcha olímpica"
+    },
+    {
+      "number": 2,
+      "content": "Llama olímpica"
+    },
+    {
+      "number": 3,
+      "content": "Anillos olímpicos"
+    },
+    {
+      "number": 4,
+      "content": "Medalla de oro"
+    },
+    {
+      "number": 5,
+      "content": "Medalla de bronce"
+    },
+    {
+      "number": 6,
+      "content": "Podio"
+    },
+    {
+      "number": 7,
+      "content": "Ceremonia de apertura"
+    },
+    {
+      "number": 8,
+      "content": "Desfile de naciones"
+    },
+    {
+      "number": 9,
+      "content": "Mascota olímpica"
+    },
+    {
+      "number": 10,
+      "content": "Villa olímpica"
+    },
+    {
+      "number": 11,
+      "content": "Relevo de la antorcha"
+    },
+    {
+      "number": 12,
+      "content": "Himno olímpico"
+    },
+    {
+      "number": 13,
+      "content": "Juegos Paralímpicos"
+    },
+    {
+      "number": 14,
+      "content": "Pierre de Coubertin"
+    },
+    {
+      "number": 15,
+      "content": "Olimpia"
+    },
+    {
+      "number": 16,
+      "content": "Barcelona 92"
+    },
+    {
+      "number": 17,
+      "content": "Maratón"
+    },
+    {
+      "number": 18,
+      "content": "Decatlón"
+    },
+    {
+      "number": 19,
+      "content": "Salto de altura"
+    },
+    {
+      "number": 20,
+      "content": "Salto con pértiga"
+    },
+    {
+      "number": 21,
+      "content": "Salto de longitud"
+    },
+    {
+      "number": 22,
+      "content": "Lanzamiento de peso"
+    },
+    {
+      "number": 23,
+      "content": "Lanzamiento de jabalina"
+    },
+    {
+      "number": 24,
+      "content": "Carrera de vallas"
+    },
+    {
+      "number": 25,
+      "content": "Carrera de relevos"
+    },
+    {
+      "number": 26,
+      "content": "Marcha atlética"
+    },
+    {
+      "number": 27,
+      "content": "Natación sincronizada"
+    },
+    {
+      "number": 28,
+      "content": "Salto de trampolín"
+    },
+    {
+      "number": 29,
+      "content": "Waterpolo"
+    },
+    {
+      "number": 30,
+      "content": "Gimnasia rítmica"
+    },
+    {
+      "number": 31,
+      "content": "Barra de equilibrio"
+    },
+    {
+      "number": 32,
+      "content": "Potro de gimnasia"
+    },
+    {
+      "number": 33,
+      "content": "Halterofilia"
+    },
+    {
+      "number": 34,
+      "content": "Esgrima"
+    },
+    {
+      "number": 35,
+      "content": "Judo"
+    },
+    {
+      "number": 36,
+      "content": "Taekwondo"
+    },
+    {
+      "number": 37,
+      "content": "Lucha grecorromana"
+    },
+    {
+      "number": 38,
+      "content": "Tiro con arco"
+    },
+    {
+      "number": 39,
+      "content": "Remo"
+    },
+    {
+      "number": 40,
+      "content": "Piragüismo"
+    }
+  ]
+}

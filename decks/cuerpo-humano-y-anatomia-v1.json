@@ -1,0 +1,178 @@
+{
+  "id": "cuerpo-humano-y-anatomia",
+  "name": "Cuerpo humano y anatomía",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Cuerpo humano y anatomía",
+  "description": "Órganos, huesos y células al descubierto: haz que tu equipo adivine de qué está hecho por dentro todo el mundo, sin bata ni bisturí.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#B23A48",
+    "colorSecondary": "#F3D9DC",
+    "colorText": "#FFF6F7",
+    "emoji": "🫀"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Corazón"
+    },
+    {
+      "number": 2,
+      "content": "Cerebro"
+    },
+    {
+      "number": 3,
+      "content": "Pulmones"
+    },
+    {
+      "number": 4,
+      "content": "Estómago"
+    },
+    {
+      "number": 5,
+      "content": "Hígado"
+    },
+    {
+      "number": 6,
+      "content": "Riñón"
+    },
+    {
+      "number": 7,
+      "content": "Intestino"
+    },
+    {
+      "number": 8,
+      "content": "Páncreas"
+    },
+    {
+      "number": 9,
+      "content": "Apéndice"
+    },
+    {
+      "number": 10,
+      "content": "Vejiga"
+    },
+    {
+      "number": 11,
+      "content": "Diafragma"
+    },
+    {
+      "number": 12,
+      "content": "Esqueleto"
+    },
+    {
+      "number": 13,
+      "content": "Cráneo"
+    },
+    {
+      "number": 14,
+      "content": "Columna vertebral"
+    },
+    {
+      "number": 15,
+      "content": "Costilla"
+    },
+    {
+      "number": 16,
+      "content": "Clavícula"
+    },
+    {
+      "number": 17,
+      "content": "Rótula"
+    },
+    {
+      "number": 18,
+      "content": "Omóplato"
+    },
+    {
+      "number": 19,
+      "content": "Esternón"
+    },
+    {
+      "number": 20,
+      "content": "Pelvis"
+    },
+    {
+      "number": 21,
+      "content": "Fémur"
+    },
+    {
+      "number": 22,
+      "content": "Articulación"
+    },
+    {
+      "number": 23,
+      "content": "Músculo"
+    },
+    {
+      "number": 24,
+      "content": "Bíceps"
+    },
+    {
+      "number": 25,
+      "content": "Tendón de Aquiles"
+    },
+    {
+      "number": 26,
+      "content": "Ligamento"
+    },
+    {
+      "number": 27,
+      "content": "Sangre"
+    },
+    {
+      "number": 28,
+      "content": "Vena"
+    },
+    {
+      "number": 29,
+      "content": "Arteria"
+    },
+    {
+      "number": 30,
+      "content": "Latido"
+    },
+    {
+      "number": 31,
+      "content": "Glóbulo rojo"
+    },
+    {
+      "number": 32,
+      "content": "Médula espinal"
+    },
+    {
+      "number": 33,
+      "content": "Neurona"
+    },
+    {
+      "number": 34,
+      "content": "Nervio"
+    },
+    {
+      "number": 35,
+      "content": "Célula"
+    },
+    {
+      "number": 36,
+      "content": "ADN"
+    },
+    {
+      "number": 37,
+      "content": "Hormona"
+    },
+    {
+      "number": 38,
+      "content": "Piel"
+    },
+    {
+      "number": 39,
+      "content": "Uña"
+    },
+    {
+      "number": 40,
+      "content": "Pestaña"
+    }
+  ]
+}

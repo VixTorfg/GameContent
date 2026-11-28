@@ -1,0 +1,178 @@
+{
+  "id": "vikingos",
+  "name": "Vikingos",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Vikingos",
+  "description": "Drakkares, hidromiel y gritos de guerra: haz que tu equipo adivine el mundo nórdico antes de que suene el cuerno.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B3A5C",
+    "colorSecondary": "#C8A24A",
+    "colorText": "#F7EBD2",
+    "emoji": "🪓"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Drakkar"
+    },
+    {
+      "number": 2,
+      "content": "Barco largo"
+    },
+    {
+      "number": 3,
+      "content": "Mascarón de proa"
+    },
+    {
+      "number": 4,
+      "content": "Vela cuadrada"
+    },
+    {
+      "number": 5,
+      "content": "Remero"
+    },
+    {
+      "number": 6,
+      "content": "Fiordo"
+    },
+    {
+      "number": 7,
+      "content": "Escandinavia"
+    },
+    {
+      "number": 8,
+      "content": "Hacha vikinga"
+    },
+    {
+      "number": 9,
+      "content": "Escudo redondo"
+    },
+    {
+      "number": 10,
+      "content": "Casco con cuernos"
+    },
+    {
+      "number": 11,
+      "content": "Brazalete de plata"
+    },
+    {
+      "number": 12,
+      "content": "Cuerno de guerra"
+    },
+    {
+      "number": 13,
+      "content": "Berserker"
+    },
+    {
+      "number": 14,
+      "content": "Mujer guerrera"
+    },
+    {
+      "number": 15,
+      "content": "Saqueo"
+    },
+    {
+      "number": 16,
+      "content": "Abordaje"
+    },
+    {
+      "number": 17,
+      "content": "Jarl"
+    },
+    {
+      "number": 18,
+      "content": "Rey vikingo"
+    },
+    {
+      "number": 19,
+      "content": "Asamblea vikinga"
+    },
+    {
+      "number": 20,
+      "content": "Casa comunal"
+    },
+    {
+      "number": 21,
+      "content": "Aldea vikinga"
+    },
+    {
+      "number": 22,
+      "content": "Hoguera"
+    },
+    {
+      "number": 23,
+      "content": "Banquete"
+    },
+    {
+      "number": 24,
+      "content": "Hidromiel"
+    },
+    {
+      "number": 25,
+      "content": "Cuerno para beber"
+    },
+    {
+      "number": 26,
+      "content": "Pescado seco"
+    },
+    {
+      "number": 27,
+      "content": "Barba trenzada"
+    },
+    {
+      "number": 28,
+      "content": "Piel de oso"
+    },
+    {
+      "number": 29,
+      "content": "Odín"
+    },
+    {
+      "number": 30,
+      "content": "Mjolnir"
+    },
+    {
+      "number": 31,
+      "content": "Freyja"
+    },
+    {
+      "number": 32,
+      "content": "Valquiria"
+    },
+    {
+      "number": 33,
+      "content": "Valhalla"
+    },
+    {
+      "number": 34,
+      "content": "Ragnarök"
+    },
+    {
+      "number": 35,
+      "content": "Yggdrasil"
+    },
+    {
+      "number": 36,
+      "content": "Lobo Fenrir"
+    },
+    {
+      "number": 37,
+      "content": "Serpiente marina"
+    },
+    {
+      "number": 38,
+      "content": "Kraken"
+    },
+    {
+      "number": 39,
+      "content": "Trol"
+    },
+    {
+      "number": 40,
+      "content": "Runas"
+    }
+  ]
+}

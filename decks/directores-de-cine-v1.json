@@ -1,0 +1,178 @@
+{
+  "id": "directores-de-cine",
+  "name": "Directores de cine",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Directores de cine",
+  "description": "Detrás de cada obra maestra hay alguien gritando \"¡Corten!\". Adivina a los grandes nombres que mandan tras la cámara.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1A1A2E",
+    "colorSecondary": "#E94560",
+    "colorText": "#F5F1E8",
+    "emoji": "🎬"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Alfred Hitchcock"
+    },
+    {
+      "number": 2,
+      "content": "Steven Spielberg"
+    },
+    {
+      "number": 3,
+      "content": "Stanley Kubrick"
+    },
+    {
+      "number": 4,
+      "content": "Martin Scorsese"
+    },
+    {
+      "number": 5,
+      "content": "Francis Ford Coppola"
+    },
+    {
+      "number": 6,
+      "content": "Quentin Tarantino"
+    },
+    {
+      "number": 7,
+      "content": "George Lucas"
+    },
+    {
+      "number": 8,
+      "content": "James Cameron"
+    },
+    {
+      "number": 9,
+      "content": "Ridley Scott"
+    },
+    {
+      "number": 10,
+      "content": "Christopher Nolan"
+    },
+    {
+      "number": 11,
+      "content": "Tim Burton"
+    },
+    {
+      "number": 12,
+      "content": "Peter Jackson"
+    },
+    {
+      "number": 13,
+      "content": "Woody Allen"
+    },
+    {
+      "number": 14,
+      "content": "David Fincher"
+    },
+    {
+      "number": 15,
+      "content": "David Lynch"
+    },
+    {
+      "number": 16,
+      "content": "Robert Zemeckis"
+    },
+    {
+      "number": 17,
+      "content": "Ron Howard"
+    },
+    {
+      "number": 18,
+      "content": "Oliver Stone"
+    },
+    {
+      "number": 19,
+      "content": "Spike Lee"
+    },
+    {
+      "number": 20,
+      "content": "Wes Anderson"
+    },
+    {
+      "number": 21,
+      "content": "Sam Raimi"
+    },
+    {
+      "number": 22,
+      "content": "John Carpenter"
+    },
+    {
+      "number": 23,
+      "content": "M. Night Shyamalan"
+    },
+    {
+      "number": 24,
+      "content": "Mel Gibson"
+    },
+    {
+      "number": 25,
+      "content": "Sofia Coppola"
+    },
+    {
+      "number": 26,
+      "content": "Greta Gerwig"
+    },
+    {
+      "number": 27,
+      "content": "Orson Welles"
+    },
+    {
+      "number": 28,
+      "content": "Billy Wilder"
+    },
+    {
+      "number": 29,
+      "content": "John Ford"
+    },
+    {
+      "number": 30,
+      "content": "Sergio Leone"
+    },
+    {
+      "number": 31,
+      "content": "Federico Fellini"
+    },
+    {
+      "number": 32,
+      "content": "Roberto Benigni"
+    },
+    {
+      "number": 33,
+      "content": "Roman Polanski"
+    },
+    {
+      "number": 34,
+      "content": "François Truffaut"
+    },
+    {
+      "number": 35,
+      "content": "Luc Besson"
+    },
+    {
+      "number": 36,
+      "content": "Ingmar Bergman"
+    },
+    {
+      "number": 37,
+      "content": "Akira Kurosawa"
+    },
+    {
+      "number": 38,
+      "content": "Hayao Miyazaki"
+    },
+    {
+      "number": 39,
+      "content": "Bong Joon-ho"
+    },
+    {
+      "number": 40,
+      "content": "Ang Lee"
+    }
+  ]
+}

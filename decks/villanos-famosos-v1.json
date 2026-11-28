@@ -1,0 +1,178 @@
+{
+  "id": "villanos-famosos",
+  "name": "Villanos famosos",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Villanos famosos",
+  "description": "Máscaras, risas siniestras y planes maléficos: haz que tu equipo adivine a los malos más temibles de la pantalla antes de que se acabe el tiempo.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#2B1B3D",
+    "colorSecondary": "#9B2242",
+    "colorText": "#F5E9DC",
+    "emoji": "😈"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Darth Vader"
+    },
+    {
+      "number": 2,
+      "content": "Emperador Palpatine"
+    },
+    {
+      "number": 3,
+      "content": "Darth Maul"
+    },
+    {
+      "number": 4,
+      "content": "Kylo Ren"
+    },
+    {
+      "number": 5,
+      "content": "Jabba el Hutt"
+    },
+    {
+      "number": 6,
+      "content": "Lord Voldemort"
+    },
+    {
+      "number": 7,
+      "content": "Bellatrix Lestrange"
+    },
+    {
+      "number": 8,
+      "content": "Sauron"
+    },
+    {
+      "number": 9,
+      "content": "Saruman"
+    },
+    {
+      "number": 10,
+      "content": "Hannibal Lecter"
+    },
+    {
+      "number": 11,
+      "content": "Norman Bates"
+    },
+    {
+      "number": 12,
+      "content": "Jack Torrance"
+    },
+    {
+      "number": 13,
+      "content": "Pennywise"
+    },
+    {
+      "number": 14,
+      "content": "Freddy Krueger"
+    },
+    {
+      "number": 15,
+      "content": "Jason Voorhees"
+    },
+    {
+      "number": 16,
+      "content": "Michael Myers"
+    },
+    {
+      "number": 17,
+      "content": "Hal 9000"
+    },
+    {
+      "number": 18,
+      "content": "Agente Smith"
+    },
+    {
+      "number": 19,
+      "content": "T-1000"
+    },
+    {
+      "number": 20,
+      "content": "Anton Chigurh"
+    },
+    {
+      "number": 21,
+      "content": "Hans Gruber"
+    },
+    {
+      "number": 22,
+      "content": "Tony Montana"
+    },
+    {
+      "number": 23,
+      "content": "Profesor Moriarty"
+    },
+    {
+      "number": 24,
+      "content": "Walter White"
+    },
+    {
+      "number": 25,
+      "content": "Gus Fring"
+    },
+    {
+      "number": 26,
+      "content": "Cersei Lannister"
+    },
+    {
+      "number": 27,
+      "content": "Rey de la Noche"
+    },
+    {
+      "number": 28,
+      "content": "Cruella de Vil"
+    },
+    {
+      "number": 29,
+      "content": "Maléfica"
+    },
+    {
+      "number": 30,
+      "content": "Úrsula"
+    },
+    {
+      "number": 31,
+      "content": "Jafar"
+    },
+    {
+      "number": 32,
+      "content": "Scar"
+    },
+    {
+      "number": 33,
+      "content": "Reina de Corazones"
+    },
+    {
+      "number": 34,
+      "content": "Shere Khan"
+    },
+    {
+      "number": 35,
+      "content": "Gastón"
+    },
+    {
+      "number": 36,
+      "content": "Bruja malvada del Oeste"
+    },
+    {
+      "number": 37,
+      "content": "Madrastra de Cenicienta"
+    },
+    {
+      "number": 38,
+      "content": "Capitán Barbossa"
+    },
+    {
+      "number": 39,
+      "content": "Bane"
+    },
+    {
+      "number": 40,
+      "content": "Dos Caras"
+    }
+  ]
+}

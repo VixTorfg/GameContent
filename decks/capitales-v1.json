@@ -1,0 +1,178 @@
+{
+  "id": "capitales",
+  "name": "Capitales",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Capitales",
+  "description": "Del Madrid de siempre a Ulán Bator: ciudades que mandan en el mapa y que tendrás que describir, decir con una palabra y hasta hacer con mímica.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B4D5E",
+    "colorSecondary": "#E3B23C",
+    "colorText": "#FFFFFF",
+    "emoji": "🏙️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Madrid"
+    },
+    {
+      "number": 2,
+      "content": "París"
+    },
+    {
+      "number": 3,
+      "content": "Roma"
+    },
+    {
+      "number": 4,
+      "content": "Lisboa"
+    },
+    {
+      "number": 5,
+      "content": "Berlín"
+    },
+    {
+      "number": 6,
+      "content": "Londres"
+    },
+    {
+      "number": 7,
+      "content": "Dublín"
+    },
+    {
+      "number": 8,
+      "content": "Ámsterdam"
+    },
+    {
+      "number": 9,
+      "content": "Bruselas"
+    },
+    {
+      "number": 10,
+      "content": "Berna"
+    },
+    {
+      "number": 11,
+      "content": "Viena"
+    },
+    {
+      "number": 12,
+      "content": "Atenas"
+    },
+    {
+      "number": 13,
+      "content": "Oslo"
+    },
+    {
+      "number": 14,
+      "content": "Estocolmo"
+    },
+    {
+      "number": 15,
+      "content": "Helsinki"
+    },
+    {
+      "number": 16,
+      "content": "Copenhague"
+    },
+    {
+      "number": 17,
+      "content": "Reikiavik"
+    },
+    {
+      "number": 18,
+      "content": "Varsovia"
+    },
+    {
+      "number": 19,
+      "content": "Moscú"
+    },
+    {
+      "number": 20,
+      "content": "Kiev"
+    },
+    {
+      "number": 21,
+      "content": "Praga"
+    },
+    {
+      "number": 22,
+      "content": "Budapest"
+    },
+    {
+      "number": 23,
+      "content": "Bucarest"
+    },
+    {
+      "number": 24,
+      "content": "Belgrado"
+    },
+    {
+      "number": 25,
+      "content": "Zagreb"
+    },
+    {
+      "number": 26,
+      "content": "Ankara"
+    },
+    {
+      "number": 27,
+      "content": "Rabat"
+    },
+    {
+      "number": 28,
+      "content": "El Cairo"
+    },
+    {
+      "number": 29,
+      "content": "Argel"
+    },
+    {
+      "number": 30,
+      "content": "Trípoli"
+    },
+    {
+      "number": 31,
+      "content": "Nairobi"
+    },
+    {
+      "number": 32,
+      "content": "Adís Abeba"
+    },
+    {
+      "number": 33,
+      "content": "Pretoria"
+    },
+    {
+      "number": 34,
+      "content": "Dakar"
+    },
+    {
+      "number": 35,
+      "content": "Washington"
+    },
+    {
+      "number": 36,
+      "content": "Ottawa"
+    },
+    {
+      "number": 37,
+      "content": "Ciudad de México"
+    },
+    {
+      "number": 38,
+      "content": "La Habana"
+    },
+    {
+      "number": 39,
+      "content": "Bogotá"
+    },
+    {
+      "number": 40,
+      "content": "Lima"
+    }
+  ]
+}

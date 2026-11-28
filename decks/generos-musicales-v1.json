@@ -1,0 +1,178 @@
+{
+  "id": "generos-musicales",
+  "name": "Géneros musicales",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Géneros musicales",
+  "description": "Del gregoriano al trap: cada carta es un género que suena distinto. Descríbelo, resúmelo en una palabra y, si toca, báilalo delante de tu equipo.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#4A2C6B",
+    "colorSecondary": "#F2B33D",
+    "colorText": "#FFF8E7",
+    "emoji": "🎶"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Rock and roll"
+    },
+    {
+      "number": 2,
+      "content": "Heavy metal"
+    },
+    {
+      "number": 3,
+      "content": "Punk"
+    },
+    {
+      "number": 4,
+      "content": "Grunge"
+    },
+    {
+      "number": 5,
+      "content": "Rock progresivo"
+    },
+    {
+      "number": 6,
+      "content": "Rock indie"
+    },
+    {
+      "number": 7,
+      "content": "Pop"
+    },
+    {
+      "number": 8,
+      "content": "K-pop"
+    },
+    {
+      "number": 9,
+      "content": "Jazz"
+    },
+    {
+      "number": 10,
+      "content": "Swing"
+    },
+    {
+      "number": 11,
+      "content": "Blues"
+    },
+    {
+      "number": 12,
+      "content": "Soul"
+    },
+    {
+      "number": 13,
+      "content": "Góspel"
+    },
+    {
+      "number": 14,
+      "content": "Funk"
+    },
+    {
+      "number": 15,
+      "content": "Disco"
+    },
+    {
+      "number": 16,
+      "content": "Hip hop"
+    },
+    {
+      "number": 17,
+      "content": "Trap"
+    },
+    {
+      "number": 18,
+      "content": "Reguetón"
+    },
+    {
+      "number": 19,
+      "content": "Reggae"
+    },
+    {
+      "number": 20,
+      "content": "Ska"
+    },
+    {
+      "number": 21,
+      "content": "Salsa"
+    },
+    {
+      "number": 22,
+      "content": "Merengue"
+    },
+    {
+      "number": 23,
+      "content": "Bachata"
+    },
+    {
+      "number": 24,
+      "content": "Cumbia"
+    },
+    {
+      "number": 25,
+      "content": "Tango"
+    },
+    {
+      "number": 26,
+      "content": "Bolero"
+    },
+    {
+      "number": 27,
+      "content": "Mambo"
+    },
+    {
+      "number": 28,
+      "content": "Chachachá"
+    },
+    {
+      "number": 29,
+      "content": "Samba"
+    },
+    {
+      "number": 30,
+      "content": "Bossa nova"
+    },
+    {
+      "number": 31,
+      "content": "Sevillanas"
+    },
+    {
+      "number": 32,
+      "content": "Copla"
+    },
+    {
+      "number": 33,
+      "content": "Pasodoble"
+    },
+    {
+      "number": 34,
+      "content": "Jota"
+    },
+    {
+      "number": 35,
+      "content": "Zarzuela"
+    },
+    {
+      "number": 36,
+      "content": "Ópera"
+    },
+    {
+      "number": 37,
+      "content": "Música clásica"
+    },
+    {
+      "number": 38,
+      "content": "Música barroca"
+    },
+    {
+      "number": 39,
+      "content": "Música de cámara"
+    },
+    {
+      "number": 40,
+      "content": "Canto gregoriano"
+    }
+  ]
+}

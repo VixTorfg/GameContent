@@ -1,0 +1,178 @@
+{
+  "id": "planetas-y-sistema-solar",
+  "name": "Planetas y sistema solar",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Planetas y sistema solar",
+  "description": "Despega hacia lo desconocido: astronautas, misiones legendarias y fenómenos del cosmos que tendrás que explicar, resumir en una palabra y hasta hacer con mímica.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B1F3B",
+    "colorSecondary": "#F2A93B",
+    "colorText": "#FFFFFF",
+    "emoji": "🪐"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Astronauta"
+    },
+    {
+      "number": 2,
+      "content": "Traje espacial"
+    },
+    {
+      "number": 3,
+      "content": "Casco espacial"
+    },
+    {
+      "number": 4,
+      "content": "Estación espacial"
+    },
+    {
+      "number": 5,
+      "content": "Transbordador espacial"
+    },
+    {
+      "number": 6,
+      "content": "Cápsula espacial"
+    },
+    {
+      "number": 7,
+      "content": "Satélite artificial"
+    },
+    {
+      "number": 8,
+      "content": "Sonda espacial"
+    },
+    {
+      "number": 9,
+      "content": "Rover marciano"
+    },
+    {
+      "number": 10,
+      "content": "Alunizaje"
+    },
+    {
+      "number": 11,
+      "content": "Paseo espacial"
+    },
+    {
+      "number": 12,
+      "content": "Cuenta atrás"
+    },
+    {
+      "number": 13,
+      "content": "Despegue"
+    },
+    {
+      "number": 14,
+      "content": "Control de misión"
+    },
+    {
+      "number": 15,
+      "content": "NASA"
+    },
+    {
+      "number": 16,
+      "content": "Apolo 11"
+    },
+    {
+      "number": 17,
+      "content": "Sputnik"
+    },
+    {
+      "number": 18,
+      "content": "Laika"
+    },
+    {
+      "number": 19,
+      "content": "Neil Armstrong"
+    },
+    {
+      "number": 20,
+      "content": "Yuri Gagarin"
+    },
+    {
+      "number": 21,
+      "content": "Galileo Galilei"
+    },
+    {
+      "number": 22,
+      "content": "Nicolás Copérnico"
+    },
+    {
+      "number": 23,
+      "content": "Isaac Newton"
+    },
+    {
+      "number": 24,
+      "content": "Bandera en la Luna"
+    },
+    {
+      "number": 25,
+      "content": "Comida de astronauta"
+    },
+    {
+      "number": 26,
+      "content": "Turismo espacial"
+    },
+    {
+      "number": 27,
+      "content": "Basura espacial"
+    },
+    {
+      "number": 28,
+      "content": "Extraterrestre"
+    },
+    {
+      "number": 29,
+      "content": "Platillo volante"
+    },
+    {
+      "number": 30,
+      "content": "Ovni"
+    },
+    {
+      "number": 31,
+      "content": "Eclipse lunar"
+    },
+    {
+      "number": 32,
+      "content": "Luna nueva"
+    },
+    {
+      "number": 33,
+      "content": "Marea"
+    },
+    {
+      "number": 34,
+      "content": "Reloj de sol"
+    },
+    {
+      "number": 35,
+      "content": "Eje de la Tierra"
+    },
+    {
+      "number": 36,
+      "content": "Estaciones del año"
+    },
+    {
+      "number": 37,
+      "content": "Solsticio"
+    },
+    {
+      "number": 38,
+      "content": "Equinoccio"
+    },
+    {
+      "number": 39,
+      "content": "Atmósfera"
+    },
+    {
+      "number": 40,
+      "content": "Capa de ozono"
+    }
+  ]
+}

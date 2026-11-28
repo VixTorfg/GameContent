@@ -1,0 +1,178 @@
+{
+  "id": "imperio-romano",
+  "name": "Imperio romano",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Imperio romano",
+  "description": "Cuadrigas a toda velocidad, gladiadores con red y tridente y un público rugiendo en las gradas: baja a la arena y haz que tu equipo lo adivine.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#8C1C13",
+    "colorSecondary": "#D4A437",
+    "colorText": "#FFF4E0",
+    "emoji": "🏟️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Gladiador"
+    },
+    {
+      "number": 2,
+      "content": "Gladiadora"
+    },
+    {
+      "number": 3,
+      "content": "Circo Máximo"
+    },
+    {
+      "number": 4,
+      "content": "Anfiteatro romano"
+    },
+    {
+      "number": 5,
+      "content": "Carrera de cuadrigas"
+    },
+    {
+      "number": 6,
+      "content": "Cuadriga"
+    },
+    {
+      "number": 7,
+      "content": "Auriga"
+    },
+    {
+      "number": 8,
+      "content": "Arena de combate"
+    },
+    {
+      "number": 9,
+      "content": "Látigo del auriga"
+    },
+    {
+      "number": 10,
+      "content": "Caballos del circo"
+    },
+    {
+      "number": 11,
+      "content": "Vuelco de cuadriga"
+    },
+    {
+      "number": 12,
+      "content": "Meta del circo"
+    },
+    {
+      "number": 13,
+      "content": "Vuelta de honor"
+    },
+    {
+      "number": 14,
+      "content": "Corona de laurel"
+    },
+    {
+      "number": 15,
+      "content": "Palma de la victoria"
+    },
+    {
+      "number": 16,
+      "content": "Espada de madera"
+    },
+    {
+      "number": 17,
+      "content": "Tridente"
+    },
+    {
+      "number": 18,
+      "content": "Red de gladiador"
+    },
+    {
+      "number": 19,
+      "content": "Casco de gladiador"
+    },
+    {
+      "number": 20,
+      "content": "Escudo romano"
+    },
+    {
+      "number": 21,
+      "content": "Espada corta"
+    },
+    {
+      "number": 22,
+      "content": "Lanza de caza"
+    },
+    {
+      "number": 23,
+      "content": "Daga"
+    },
+    {
+      "number": 24,
+      "content": "Hombrera de cuero"
+    },
+    {
+      "number": 25,
+      "content": "Grebas"
+    },
+    {
+      "number": 26,
+      "content": "Reciario"
+    },
+    {
+      "number": 27,
+      "content": "Murmillo"
+    },
+    {
+      "number": 28,
+      "content": "Bestiario"
+    },
+    {
+      "number": 29,
+      "content": "Lanista"
+    },
+    {
+      "number": 30,
+      "content": "Escuela de gladiadores"
+    },
+    {
+      "number": 31,
+      "content": "Pulgar hacia abajo"
+    },
+    {
+      "number": 32,
+      "content": "Pulgar hacia arriba"
+    },
+    {
+      "number": 33,
+      "content": "Ave, César"
+    },
+    {
+      "number": 34,
+      "content": "Pan y circo"
+    },
+    {
+      "number": 35,
+      "content": "Juegos del circo"
+    },
+    {
+      "number": 36,
+      "content": "Desfile inaugural"
+    },
+    {
+      "number": 37,
+      "content": "Naumaquia"
+    },
+    {
+      "number": 38,
+      "content": "Lucha contra fieras"
+    },
+    {
+      "number": 39,
+      "content": "Jaula de fieras"
+    },
+    {
+      "number": 40,
+      "content": "Trampilla de la arena"
+    }
+  ]
+}

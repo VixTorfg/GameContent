@@ -1,0 +1,178 @@
+{
+  "id": "guerra-fria",
+  "name": "Guerra Fría",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Guerra Fría",
+  "description": "Espías, misiles y un mundo partido en dos: haz adivinar cuarenta años de tensión entre bloques antes de que suene la sirena.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1F2A44",
+    "colorSecondary": "#C62828",
+    "colorText": "#F5F1E6",
+    "emoji": "☢️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Guerra Fría"
+    },
+    {
+      "number": 2,
+      "content": "Telón de acero"
+    },
+    {
+      "number": 3,
+      "content": "Unión Soviética"
+    },
+    {
+      "number": 4,
+      "content": "Carrera espacial"
+    },
+    {
+      "number": 5,
+      "content": "Carrera de armamentos"
+    },
+    {
+      "number": 6,
+      "content": "OTAN"
+    },
+    {
+      "number": 7,
+      "content": "Pacto de Varsovia"
+    },
+    {
+      "number": 8,
+      "content": "Plan Marshall"
+    },
+    {
+      "number": 9,
+      "content": "Alemania dividida"
+    },
+    {
+      "number": 10,
+      "content": "Checkpoint Charlie"
+    },
+    {
+      "number": 11,
+      "content": "Puente aéreo de Berlín"
+    },
+    {
+      "number": 12,
+      "content": "Crisis de los misiles"
+    },
+    {
+      "number": 13,
+      "content": "Bahía de Cochinos"
+    },
+    {
+      "number": 14,
+      "content": "Guerra de Corea"
+    },
+    {
+      "number": 15,
+      "content": "Paralelo 38"
+    },
+    {
+      "number": 16,
+      "content": "Guerra de Vietnam"
+    },
+    {
+      "number": 17,
+      "content": "Napalm"
+    },
+    {
+      "number": 18,
+      "content": "Guerra de Afganistán"
+    },
+    {
+      "number": 19,
+      "content": "Primavera de Praga"
+    },
+    {
+      "number": 20,
+      "content": "John F. Kennedy"
+    },
+    {
+      "number": 21,
+      "content": "Nikita Jrushchov"
+    },
+    {
+      "number": 22,
+      "content": "Leonid Brézhnev"
+    },
+    {
+      "number": 23,
+      "content": "Richard Nixon"
+    },
+    {
+      "number": 24,
+      "content": "Ronald Reagan"
+    },
+    {
+      "number": 25,
+      "content": "Mijaíl Gorbachov"
+    },
+    {
+      "number": 26,
+      "content": "Mao Zedong"
+    },
+    {
+      "number": 27,
+      "content": "Ho Chi Minh"
+    },
+    {
+      "number": 28,
+      "content": "Perestroika"
+    },
+    {
+      "number": 29,
+      "content": "Glásnost"
+    },
+    {
+      "number": 30,
+      "content": "Maccarthismo"
+    },
+    {
+      "number": 31,
+      "content": "Bomba atómica"
+    },
+    {
+      "number": 32,
+      "content": "Bomba de hidrógeno"
+    },
+    {
+      "number": 33,
+      "content": "Hongo nuclear"
+    },
+    {
+      "number": 34,
+      "content": "Misil balístico"
+    },
+    {
+      "number": 35,
+      "content": "Silo de misiles"
+    },
+    {
+      "number": 36,
+      "content": "Refugio antinuclear"
+    },
+    {
+      "number": 37,
+      "content": "Botón rojo"
+    },
+    {
+      "number": 38,
+      "content": "Contador Geiger"
+    },
+    {
+      "number": 39,
+      "content": "Sirena antiaérea"
+    },
+    {
+      "number": 40,
+      "content": "Espía"
+    }
+  ]
+}

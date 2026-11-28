@@ -1,0 +1,178 @@
+{
+  "id": "tenis",
+  "name": "Tenis",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Tenis",
+  "description": "Saque, revés y mímica: leyendas de la raqueta, torneos míticos y golpes imposibles para llevar la pista central a tu salón.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B6B3A",
+    "colorSecondary": "#D8F25B",
+    "colorText": "#FFFFFF",
+    "emoji": "🎾"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Rafael Nadal"
+    },
+    {
+      "number": 2,
+      "content": "Roger Federer"
+    },
+    {
+      "number": 3,
+      "content": "Novak Djokovic"
+    },
+    {
+      "number": 4,
+      "content": "Carlos Alcaraz"
+    },
+    {
+      "number": 5,
+      "content": "Serena Williams"
+    },
+    {
+      "number": 6,
+      "content": "Steffi Graf"
+    },
+    {
+      "number": 7,
+      "content": "Martina Navratilova"
+    },
+    {
+      "number": 8,
+      "content": "Björn Borg"
+    },
+    {
+      "number": 9,
+      "content": "John McEnroe"
+    },
+    {
+      "number": 10,
+      "content": "Andre Agassi"
+    },
+    {
+      "number": 11,
+      "content": "Pete Sampras"
+    },
+    {
+      "number": 12,
+      "content": "Boris Becker"
+    },
+    {
+      "number": 13,
+      "content": "Jimmy Connors"
+    },
+    {
+      "number": 14,
+      "content": "Rod Laver"
+    },
+    {
+      "number": 15,
+      "content": "Arantxa Sánchez Vicario"
+    },
+    {
+      "number": 16,
+      "content": "Conchita Martínez"
+    },
+    {
+      "number": 17,
+      "content": "Garbiñe Muguruza"
+    },
+    {
+      "number": 18,
+      "content": "Maria Sharapova"
+    },
+    {
+      "number": 19,
+      "content": "Mónica Seles"
+    },
+    {
+      "number": 20,
+      "content": "Manolo Santana"
+    },
+    {
+      "number": 21,
+      "content": "Wimbledon"
+    },
+    {
+      "number": 22,
+      "content": "Roland Garros"
+    },
+    {
+      "number": 23,
+      "content": "Abierto de Australia"
+    },
+    {
+      "number": 24,
+      "content": "Abierto de Estados Unidos"
+    },
+    {
+      "number": 25,
+      "content": "Copa Davis"
+    },
+    {
+      "number": 26,
+      "content": "Grand Slam"
+    },
+    {
+      "number": 27,
+      "content": "Ranking ATP"
+    },
+    {
+      "number": 28,
+      "content": "Raqueta"
+    },
+    {
+      "number": 29,
+      "content": "Pelota de tenis"
+    },
+    {
+      "number": 30,
+      "content": "Red"
+    },
+    {
+      "number": 31,
+      "content": "Cordaje"
+    },
+    {
+      "number": 32,
+      "content": "Empuñadura"
+    },
+    {
+      "number": 33,
+      "content": "Muñequera"
+    },
+    {
+      "number": 34,
+      "content": "Cinta para el pelo"
+    },
+    {
+      "number": 35,
+      "content": "Tierra batida"
+    },
+    {
+      "number": 36,
+      "content": "Pista de hierba"
+    },
+    {
+      "number": 37,
+      "content": "Pista dura"
+    },
+    {
+      "number": 38,
+      "content": "Línea de fondo"
+    },
+    {
+      "number": 39,
+      "content": "Juez de silla"
+    },
+    {
+      "number": 40,
+      "content": "Recogepelotas"
+    }
+  ]
+}

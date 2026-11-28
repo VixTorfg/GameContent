@@ -1,0 +1,178 @@
+{
+  "id": "actores-y-actrices-famosos",
+  "name": "Actores y actrices famosos",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Actores y actrices famosos",
+  "description": "Rostros que han llenado la pantalla grande: imita su gesto más famoso, susurra una sola pista y deja que tu equipo grite el nombre.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B1033",
+    "colorSecondary": "#E8B33C",
+    "colorText": "#FFF4D6",
+    "emoji": "🎬"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Charles Chaplin"
+    },
+    {
+      "number": 2,
+      "content": "Buster Keaton"
+    },
+    {
+      "number": 3,
+      "content": "Marilyn Monroe"
+    },
+    {
+      "number": 4,
+      "content": "Audrey Hepburn"
+    },
+    {
+      "number": 5,
+      "content": "Humphrey Bogart"
+    },
+    {
+      "number": 6,
+      "content": "Grace Kelly"
+    },
+    {
+      "number": 7,
+      "content": "John Wayne"
+    },
+    {
+      "number": 8,
+      "content": "Marlon Brando"
+    },
+    {
+      "number": 9,
+      "content": "Sophia Loren"
+    },
+    {
+      "number": 10,
+      "content": "Clint Eastwood"
+    },
+    {
+      "number": 11,
+      "content": "Sean Connery"
+    },
+    {
+      "number": 12,
+      "content": "Al Pacino"
+    },
+    {
+      "number": 13,
+      "content": "Robert De Niro"
+    },
+    {
+      "number": 14,
+      "content": "Jack Nicholson"
+    },
+    {
+      "number": 15,
+      "content": "Anthony Hopkins"
+    },
+    {
+      "number": 16,
+      "content": "Morgan Freeman"
+    },
+    {
+      "number": 17,
+      "content": "Harrison Ford"
+    },
+    {
+      "number": 18,
+      "content": "Bruce Lee"
+    },
+    {
+      "number": 19,
+      "content": "Jackie Chan"
+    },
+    {
+      "number": 20,
+      "content": "Arnold Schwarzenegger"
+    },
+    {
+      "number": 21,
+      "content": "Sylvester Stallone"
+    },
+    {
+      "number": 22,
+      "content": "Bruce Willis"
+    },
+    {
+      "number": 23,
+      "content": "Tom Hanks"
+    },
+    {
+      "number": 24,
+      "content": "Tom Cruise"
+    },
+    {
+      "number": 25,
+      "content": "Brad Pitt"
+    },
+    {
+      "number": 26,
+      "content": "Leonardo DiCaprio"
+    },
+    {
+      "number": 27,
+      "content": "Johnny Depp"
+    },
+    {
+      "number": 28,
+      "content": "Keanu Reeves"
+    },
+    {
+      "number": 29,
+      "content": "Will Smith"
+    },
+    {
+      "number": 30,
+      "content": "Denzel Washington"
+    },
+    {
+      "number": 31,
+      "content": "Samuel L. Jackson"
+    },
+    {
+      "number": 32,
+      "content": "Eddie Murphy"
+    },
+    {
+      "number": 33,
+      "content": "Jim Carrey"
+    },
+    {
+      "number": 34,
+      "content": "Robin Williams"
+    },
+    {
+      "number": 35,
+      "content": "Rowan Atkinson"
+    },
+    {
+      "number": 36,
+      "content": "Meryl Streep"
+    },
+    {
+      "number": 37,
+      "content": "Julia Roberts"
+    },
+    {
+      "number": 38,
+      "content": "Nicole Kidman"
+    },
+    {
+      "number": 39,
+      "content": "Sandra Bullock"
+    },
+    {
+      "number": 40,
+      "content": "Angelina Jolie"
+    }
+  ]
+}

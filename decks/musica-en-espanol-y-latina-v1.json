@@ -1,0 +1,178 @@
+{
+  "id": "musica-en-espanol-y-latina",
+  "name": "Música en español y latina",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Música en español y latina",
+  "description": "De un taconeo flamenco a un perreo de reguetón: artistas, géneros y canciones que todo el mundo ha cantado alguna vez en español.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#B3123A",
+    "colorSecondary": "#F2A93B",
+    "colorText": "#FFF3E0",
+    "emoji": "💃"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Rosalía"
+    },
+    {
+      "number": 2,
+      "content": "Bad Bunny"
+    },
+    {
+      "number": 3,
+      "content": "Enrique Iglesias"
+    },
+    {
+      "number": 4,
+      "content": "Julio Iglesias"
+    },
+    {
+      "number": 5,
+      "content": "Ricky Martin"
+    },
+    {
+      "number": 6,
+      "content": "Luis Miguel"
+    },
+    {
+      "number": 7,
+      "content": "Juan Gabriel"
+    },
+    {
+      "number": 8,
+      "content": "Vicente Fernández"
+    },
+    {
+      "number": 9,
+      "content": "Celia Cruz"
+    },
+    {
+      "number": 10,
+      "content": "Gloria Estefan"
+    },
+    {
+      "number": 11,
+      "content": "Carlos Santana"
+    },
+    {
+      "number": 12,
+      "content": "Paco de Lucía"
+    },
+    {
+      "number": 13,
+      "content": "Camarón de la Isla"
+    },
+    {
+      "number": 14,
+      "content": "Lola Flores"
+    },
+    {
+      "number": 15,
+      "content": "Rocío Jurado"
+    },
+    {
+      "number": 16,
+      "content": "Raphael"
+    },
+    {
+      "number": 17,
+      "content": "Joaquín Sabina"
+    },
+    {
+      "number": 18,
+      "content": "Joan Manuel Serrat"
+    },
+    {
+      "number": 19,
+      "content": "Alejandro Sanz"
+    },
+    {
+      "number": 20,
+      "content": "David Bisbal"
+    },
+    {
+      "number": 21,
+      "content": "Mercedes Sosa"
+    },
+    {
+      "number": 22,
+      "content": "Selena"
+    },
+    {
+      "number": 23,
+      "content": "Marc Anthony"
+    },
+    {
+      "number": 24,
+      "content": "Daddy Yankee"
+    },
+    {
+      "number": 25,
+      "content": "Maná"
+    },
+    {
+      "number": 26,
+      "content": "Mecano"
+    },
+    {
+      "number": 27,
+      "content": "Salsa"
+    },
+    {
+      "number": 28,
+      "content": "Bachata"
+    },
+    {
+      "number": 29,
+      "content": "Merengue"
+    },
+    {
+      "number": 30,
+      "content": "Reguetón"
+    },
+    {
+      "number": 31,
+      "content": "Tango"
+    },
+    {
+      "number": 32,
+      "content": "Cumbia"
+    },
+    {
+      "number": 33,
+      "content": "Mariachi"
+    },
+    {
+      "number": 34,
+      "content": "Ranchera"
+    },
+    {
+      "number": 35,
+      "content": "Bolero"
+    },
+    {
+      "number": 36,
+      "content": "Sevillanas"
+    },
+    {
+      "number": 37,
+      "content": "Pasodoble"
+    },
+    {
+      "number": 38,
+      "content": "Copla"
+    },
+    {
+      "number": 39,
+      "content": "Son cubano"
+    },
+    {
+      "number": 40,
+      "content": "Despacito"
+    }
+  ]
+}

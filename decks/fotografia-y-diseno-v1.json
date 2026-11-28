@@ -1,0 +1,178 @@
+{
+  "id": "fotografia-y-diseno",
+  "name": "Fotografía y diseño",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Fotografía y diseño",
+  "description": "Encuadra, enfoca y dispara: objetivos, cuartos oscuros, logotipos y tipografías para adivinar con mil palabras... o con ninguna.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1F2933",
+    "colorSecondary": "#E4B363",
+    "colorText": "#F7F5F2",
+    "emoji": "📷"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Cámara réflex"
+    },
+    {
+      "number": 2,
+      "content": "Cámara instantánea"
+    },
+    {
+      "number": 3,
+      "content": "Cámara oscura"
+    },
+    {
+      "number": 4,
+      "content": "Objetivo"
+    },
+    {
+      "number": 5,
+      "content": "Teleobjetivo"
+    },
+    {
+      "number": 6,
+      "content": "Trípode"
+    },
+    {
+      "number": 7,
+      "content": "Obturador"
+    },
+    {
+      "number": 8,
+      "content": "Zoom"
+    },
+    {
+      "number": 9,
+      "content": "Carrete"
+    },
+    {
+      "number": 10,
+      "content": "Negativo"
+    },
+    {
+      "number": 11,
+      "content": "Cuarto oscuro"
+    },
+    {
+      "number": 12,
+      "content": "Revelado"
+    },
+    {
+      "number": 13,
+      "content": "Blanco y negro"
+    },
+    {
+      "number": 14,
+      "content": "Sepia"
+    },
+    {
+      "number": 15,
+      "content": "Retrato"
+    },
+    {
+      "number": 16,
+      "content": "Selfi"
+    },
+    {
+      "number": 17,
+      "content": "Photocall"
+    },
+    {
+      "number": 18,
+      "content": "Fotomatón"
+    },
+    {
+      "number": 19,
+      "content": "Álbum de fotos"
+    },
+    {
+      "number": 20,
+      "content": "Marco de fotos"
+    },
+    {
+      "number": 21,
+      "content": "Primer plano"
+    },
+    {
+      "number": 22,
+      "content": "Contraluz"
+    },
+    {
+      "number": 23,
+      "content": "Larga exposición"
+    },
+    {
+      "number": 24,
+      "content": "Daguerrotipo"
+    },
+    {
+      "number": 25,
+      "content": "Sesión de fotos"
+    },
+    {
+      "number": 26,
+      "content": "Pie de foto"
+    },
+    {
+      "number": 27,
+      "content": "Paparazzi"
+    },
+    {
+      "number": 28,
+      "content": "Fotoperiodismo"
+    },
+    {
+      "number": 29,
+      "content": "Dron con cámara"
+    },
+    {
+      "number": 30,
+      "content": "Robert Capa"
+    },
+    {
+      "number": 31,
+      "content": "Henri Cartier-Bresson"
+    },
+    {
+      "number": 32,
+      "content": "Ansel Adams"
+    },
+    {
+      "number": 33,
+      "content": "Annie Leibovitz"
+    },
+    {
+      "number": 34,
+      "content": "Diseño gráfico"
+    },
+    {
+      "number": 35,
+      "content": "Logotipo"
+    },
+    {
+      "number": 36,
+      "content": "Tipografía"
+    },
+    {
+      "number": 37,
+      "content": "Cartel publicitario"
+    },
+    {
+      "number": 38,
+      "content": "Eslogan"
+    },
+    {
+      "number": 39,
+      "content": "Boceto"
+    },
+    {
+      "number": 40,
+      "content": "Rueda de color"
+    }
+  ]
+}

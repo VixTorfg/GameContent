@@ -1,0 +1,178 @@
+{
+  "id": "superheroes-y-comics",
+  "name": "Superhéroes y cómics",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Superhéroes y cómics",
+  "description": "Capas al viento, villanos de risa malvada y poderes imposibles: ponte el antifaz y haz que tu equipo adivine a los héroes de papel y pantalla.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B2A5E",
+    "colorSecondary": "#E63946",
+    "colorText": "#FFD93D",
+    "emoji": "🦸"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Superman"
+    },
+    {
+      "number": 2,
+      "content": "Batman"
+    },
+    {
+      "number": 3,
+      "content": "Spiderman"
+    },
+    {
+      "number": 4,
+      "content": "Hulk"
+    },
+    {
+      "number": 5,
+      "content": "Iron Man"
+    },
+    {
+      "number": 6,
+      "content": "Capitán América"
+    },
+    {
+      "number": 7,
+      "content": "Thor"
+    },
+    {
+      "number": 8,
+      "content": "Viuda Negra"
+    },
+    {
+      "number": 9,
+      "content": "Lobezno"
+    },
+    {
+      "number": 10,
+      "content": "Mujer Maravilla"
+    },
+    {
+      "number": 11,
+      "content": "Flash"
+    },
+    {
+      "number": 12,
+      "content": "Aquaman"
+    },
+    {
+      "number": 13,
+      "content": "Linterna Verde"
+    },
+    {
+      "number": 14,
+      "content": "Pantera Negra"
+    },
+    {
+      "number": 15,
+      "content": "Doctor Strange"
+    },
+    {
+      "number": 16,
+      "content": "Capitana Marvel"
+    },
+    {
+      "number": 17,
+      "content": "Deadpool"
+    },
+    {
+      "number": 18,
+      "content": "Robin"
+    },
+    {
+      "number": 19,
+      "content": "Catwoman"
+    },
+    {
+      "number": 20,
+      "content": "Alfred el mayordomo"
+    },
+    {
+      "number": 21,
+      "content": "Joker"
+    },
+    {
+      "number": 22,
+      "content": "Thanos"
+    },
+    {
+      "number": 23,
+      "content": "Loki"
+    },
+    {
+      "number": 24,
+      "content": "Lex Luthor"
+    },
+    {
+      "number": 25,
+      "content": "Duende Verde"
+    },
+    {
+      "number": 26,
+      "content": "Magneto"
+    },
+    {
+      "number": 27,
+      "content": "Harley Quinn"
+    },
+    {
+      "number": 28,
+      "content": "Doctor Octopus"
+    },
+    {
+      "number": 29,
+      "content": "Los Vengadores"
+    },
+    {
+      "number": 30,
+      "content": "Liga de la Justicia"
+    },
+    {
+      "number": 31,
+      "content": "Los Cuatro Fantásticos"
+    },
+    {
+      "number": 32,
+      "content": "Guardianes de la Galaxia"
+    },
+    {
+      "number": 33,
+      "content": "Tortugas Ninja"
+    },
+    {
+      "number": 34,
+      "content": "Mortadelo y Filemón"
+    },
+    {
+      "number": 35,
+      "content": "Groot"
+    },
+    {
+      "number": 36,
+      "content": "Capa de superhéroe"
+    },
+    {
+      "number": 37,
+      "content": "Antifaz"
+    },
+    {
+      "number": 38,
+      "content": "Batmóvil"
+    },
+    {
+      "number": 39,
+      "content": "Bati-señal"
+    },
+    {
+      "number": 40,
+      "content": "Kriptonita"
+    }
+  ]
+}

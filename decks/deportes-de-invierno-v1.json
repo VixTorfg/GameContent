@@ -1,0 +1,178 @@
+{
+  "id": "deportes-de-invierno",
+  "name": "Deportes de invierno",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Deportes de invierno",
+  "description": "Pistas heladas, saltos imposibles y mucho frío: descifra el mundo de los deportes de invierno antes de que se te congelen las palabras.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1E5F9C",
+    "colorSecondary": "#A8DAFF",
+    "colorText": "#FFFFFF",
+    "emoji": "⛷️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Esquí alpino"
+    },
+    {
+      "number": 2,
+      "content": "Esquí de fondo"
+    },
+    {
+      "number": 3,
+      "content": "Salto de esquí"
+    },
+    {
+      "number": 4,
+      "content": "Snowboard"
+    },
+    {
+      "number": 5,
+      "content": "Patinaje artístico"
+    },
+    {
+      "number": 6,
+      "content": "Patinaje de velocidad"
+    },
+    {
+      "number": 7,
+      "content": "Hockey sobre hielo"
+    },
+    {
+      "number": 8,
+      "content": "Curling"
+    },
+    {
+      "number": 9,
+      "content": "Bobsleigh"
+    },
+    {
+      "number": 10,
+      "content": "Luge"
+    },
+    {
+      "number": 11,
+      "content": "Skeleton"
+    },
+    {
+      "number": 12,
+      "content": "Biatlón"
+    },
+    {
+      "number": 13,
+      "content": "Esquí acrobático"
+    },
+    {
+      "number": 14,
+      "content": "Olimpiadas de Invierno"
+    },
+    {
+      "number": 15,
+      "content": "Chamonix"
+    },
+    {
+      "number": 16,
+      "content": "St. Moritz"
+    },
+    {
+      "number": 17,
+      "content": "Baqueira Beret"
+    },
+    {
+      "number": 18,
+      "content": "Candanchú"
+    },
+    {
+      "number": 19,
+      "content": "Estación de esquí"
+    },
+    {
+      "number": 20,
+      "content": "Blanca Fernández Ochoa"
+    },
+    {
+      "number": 21,
+      "content": "Lindsey Vonn"
+    },
+    {
+      "number": 22,
+      "content": "Shaun White"
+    },
+    {
+      "number": 23,
+      "content": "Javier Fernández"
+    },
+    {
+      "number": 24,
+      "content": "Marcel Hirscher"
+    },
+    {
+      "number": 25,
+      "content": "Eddie el Águila"
+    },
+    {
+      "number": 26,
+      "content": "Esquís"
+    },
+    {
+      "number": 27,
+      "content": "Botas de esquí"
+    },
+    {
+      "number": 28,
+      "content": "Bastones de esquí"
+    },
+    {
+      "number": 29,
+      "content": "Fijaciones"
+    },
+    {
+      "number": 30,
+      "content": "Casco de esquí"
+    },
+    {
+      "number": 31,
+      "content": "Gafas de esquí"
+    },
+    {
+      "number": 32,
+      "content": "Patines de hielo"
+    },
+    {
+      "number": 33,
+      "content": "Disco de hockey"
+    },
+    {
+      "number": 34,
+      "content": "Stick de hockey"
+    },
+    {
+      "number": 35,
+      "content": "Piedra de curling"
+    },
+    {
+      "number": 36,
+      "content": "Escoba de curling"
+    },
+    {
+      "number": 37,
+      "content": "Trineo"
+    },
+    {
+      "number": 38,
+      "content": "Telesilla"
+    },
+    {
+      "number": 39,
+      "content": "Telecabina"
+    },
+    {
+      "number": 40,
+      "content": "Telesquí"
+    }
+  ]
+}

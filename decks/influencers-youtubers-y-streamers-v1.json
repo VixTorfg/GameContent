@@ -1,0 +1,178 @@
+{
+  "id": "influencers-youtubers-y-streamers",
+  "name": "Influencers, YouTubers y streamers",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Influencers, YouTubers y streamers",
+  "description": "Del botón de suscribirse a las madrugadas en directo: adivina las caras y la jerga que mandan en internet. ¡Dale al like y haz mímica!",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#6441A5",
+    "colorSecondary": "#FF4D6D",
+    "colorText": "#FFFFFF",
+    "emoji": "📱"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Ibai Llanos"
+    },
+    {
+      "number": 2,
+      "content": "El Rubius"
+    },
+    {
+      "number": 3,
+      "content": "AuronPlay"
+    },
+    {
+      "number": 4,
+      "content": "TheGrefg"
+    },
+    {
+      "number": 5,
+      "content": "Vegetta777"
+    },
+    {
+      "number": 6,
+      "content": "Willyrex"
+    },
+    {
+      "number": 7,
+      "content": "ElXokas"
+    },
+    {
+      "number": 8,
+      "content": "IlloJuan"
+    },
+    {
+      "number": 9,
+      "content": "Jordi Wild"
+    },
+    {
+      "number": 10,
+      "content": "DjMaRiiO"
+    },
+    {
+      "number": 11,
+      "content": "LuzuVlogs"
+    },
+    {
+      "number": 12,
+      "content": "Juan Guarnizo"
+    },
+    {
+      "number": 13,
+      "content": "Luisito Comunica"
+    },
+    {
+      "number": 14,
+      "content": "Germán Garmendia"
+    },
+    {
+      "number": 15,
+      "content": "Fernanfloo"
+    },
+    {
+      "number": 16,
+      "content": "Yuya"
+    },
+    {
+      "number": 17,
+      "content": "Dulceida"
+    },
+    {
+      "number": 18,
+      "content": "María Pombo"
+    },
+    {
+      "number": 19,
+      "content": "Paula Gonu"
+    },
+    {
+      "number": 20,
+      "content": "Marta Díaz"
+    },
+    {
+      "number": 21,
+      "content": "MrBeast"
+    },
+    {
+      "number": 22,
+      "content": "PewDiePie"
+    },
+    {
+      "number": 23,
+      "content": "Khaby Lame"
+    },
+    {
+      "number": 24,
+      "content": "Kim Kardashian"
+    },
+    {
+      "number": 25,
+      "content": "Streamer"
+    },
+    {
+      "number": 26,
+      "content": "Youtuber"
+    },
+    {
+      "number": 27,
+      "content": "Tiktoker"
+    },
+    {
+      "number": 28,
+      "content": "Directo de Twitch"
+    },
+    {
+      "number": 29,
+      "content": "Botón de suscribirse"
+    },
+    {
+      "number": 30,
+      "content": "Campanita de notificaciones"
+    },
+    {
+      "number": 31,
+      "content": "Botón de oro"
+    },
+    {
+      "number": 32,
+      "content": "Miniatura clickbait"
+    },
+    {
+      "number": 33,
+      "content": "Vídeo viral"
+    },
+    {
+      "number": 34,
+      "content": "Baile de TikTok"
+    },
+    {
+      "number": 35,
+      "content": "Unboxing"
+    },
+    {
+      "number": 36,
+      "content": "Tutorial de maquillaje"
+    },
+    {
+      "number": 37,
+      "content": "Reto viral"
+    },
+    {
+      "number": 38,
+      "content": "Vídeo de reacción"
+    },
+    {
+      "number": 39,
+      "content": "Vlog diario"
+    },
+    {
+      "number": 40,
+      "content": "Podcast"
+    }
+  ]
+}

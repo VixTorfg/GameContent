@@ -1,0 +1,178 @@
+{
+  "id": "futbol-y-futbolistas-historicos",
+  "name": "Futbol y futbolistas historicos",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Futbol y futbolistas historicos",
+  "description": "Leyendas del balón y lenguaje de vestuario: de la chilena imposible al pitido final. ¿Sabrás hacer adivinar a Cruyff solo con mímica?",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#0B6E3A",
+    "colorSecondary": "#F4F7F2",
+    "colorText": "#FFFFFF",
+    "emoji": "⚽"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Pelé"
+    },
+    {
+      "number": 2,
+      "content": "Diego Maradona"
+    },
+    {
+      "number": 3,
+      "content": "Johan Cruyff"
+    },
+    {
+      "number": 4,
+      "content": "Franz Beckenbauer"
+    },
+    {
+      "number": 5,
+      "content": "Alfredo Di Stéfano"
+    },
+    {
+      "number": 6,
+      "content": "Ferenc Puskás"
+    },
+    {
+      "number": 7,
+      "content": "Garrincha"
+    },
+    {
+      "number": 8,
+      "content": "Eusébio"
+    },
+    {
+      "number": 9,
+      "content": "Michel Platini"
+    },
+    {
+      "number": 10,
+      "content": "Roberto Baggio"
+    },
+    {
+      "number": 11,
+      "content": "Paolo Maldini"
+    },
+    {
+      "number": 12,
+      "content": "Ronaldo Nazário"
+    },
+    {
+      "number": 13,
+      "content": "Romário"
+    },
+    {
+      "number": 14,
+      "content": "Gabriel Batistuta"
+    },
+    {
+      "number": 15,
+      "content": "Ronaldinho"
+    },
+    {
+      "number": 16,
+      "content": "Zinedine Zidane"
+    },
+    {
+      "number": 17,
+      "content": "David Beckham"
+    },
+    {
+      "number": 18,
+      "content": "Luís Figo"
+    },
+    {
+      "number": 19,
+      "content": "Thierry Henry"
+    },
+    {
+      "number": 20,
+      "content": "Lionel Messi"
+    },
+    {
+      "number": 21,
+      "content": "Cristiano Ronaldo"
+    },
+    {
+      "number": 22,
+      "content": "Andrés Iniesta"
+    },
+    {
+      "number": 23,
+      "content": "Iker Casillas"
+    },
+    {
+      "number": 24,
+      "content": "Gianluigi Buffon"
+    },
+    {
+      "number": 25,
+      "content": "Zlatan Ibrahimović"
+    },
+    {
+      "number": 26,
+      "content": "Kylian Mbappé"
+    },
+    {
+      "number": 27,
+      "content": "Penalti"
+    },
+    {
+      "number": 28,
+      "content": "Fuera de juego"
+    },
+    {
+      "number": 29,
+      "content": "Tarjeta roja"
+    },
+    {
+      "number": 30,
+      "content": "Árbitro"
+    },
+    {
+      "number": 31,
+      "content": "Portero"
+    },
+    {
+      "number": 32,
+      "content": "Chilena"
+    },
+    {
+      "number": 33,
+      "content": "Vaselina"
+    },
+    {
+      "number": 34,
+      "content": "Cabezazo"
+    },
+    {
+      "number": 35,
+      "content": "Travesaño"
+    },
+    {
+      "number": 36,
+      "content": "Autogol"
+    },
+    {
+      "number": 37,
+      "content": "Saque de esquina"
+    },
+    {
+      "number": 38,
+      "content": "Hat-trick"
+    },
+    {
+      "number": 39,
+      "content": "Balón de Oro"
+    },
+    {
+      "number": 40,
+      "content": "Mundial de fútbol"
+    }
+  ]
+}

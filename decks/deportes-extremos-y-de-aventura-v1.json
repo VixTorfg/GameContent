@@ -1,0 +1,178 @@
+{
+  "id": "deportes-extremos-y-de-aventura",
+  "name": "Deportes extremos y de aventura",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Deportes extremos y de aventura",
+  "description": "Adrenalina pura en forma de carta: saltos al vacío, olas gigantes y descensos imposibles. ¿Sabrás hacer adivinar a tu equipo la locura que te ha tocado?",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B3A5B",
+    "colorSecondary": "#F26419",
+    "colorText": "#FFFFFF",
+    "emoji": "🪂"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Paracaidismo"
+    },
+    {
+      "number": 2,
+      "content": "Salto base"
+    },
+    {
+      "number": 3,
+      "content": "Puenting"
+    },
+    {
+      "number": 4,
+      "content": "Parapente"
+    },
+    {
+      "number": 5,
+      "content": "Ala delta"
+    },
+    {
+      "number": 6,
+      "content": "Traje de alas"
+    },
+    {
+      "number": 7,
+      "content": "Paracaídas"
+    },
+    {
+      "number": 8,
+      "content": "Globo aerostático"
+    },
+    {
+      "number": 9,
+      "content": "Escalada en roca"
+    },
+    {
+      "number": 10,
+      "content": "Escalada en hielo"
+    },
+    {
+      "number": 11,
+      "content": "Boulder"
+    },
+    {
+      "number": 12,
+      "content": "Vía ferrata"
+    },
+    {
+      "number": 13,
+      "content": "Rápel"
+    },
+    {
+      "number": 14,
+      "content": "Alpinismo"
+    },
+    {
+      "number": 15,
+      "content": "Barranquismo"
+    },
+    {
+      "number": 16,
+      "content": "Espeleología"
+    },
+    {
+      "number": 17,
+      "content": "Rafting"
+    },
+    {
+      "number": 18,
+      "content": "Kayak de aguas bravas"
+    },
+    {
+      "number": 19,
+      "content": "Surf"
+    },
+    {
+      "number": 20,
+      "content": "Windsurf"
+    },
+    {
+      "number": 21,
+      "content": "Kitesurf"
+    },
+    {
+      "number": 22,
+      "content": "Wakeboard"
+    },
+    {
+      "number": 23,
+      "content": "Esquí acuático"
+    },
+    {
+      "number": 24,
+      "content": "Buceo"
+    },
+    {
+      "number": 25,
+      "content": "Apnea"
+    },
+    {
+      "number": 26,
+      "content": "Motocross"
+    },
+    {
+      "number": 27,
+      "content": "Enduro"
+    },
+    {
+      "number": 28,
+      "content": "Trial"
+    },
+    {
+      "number": 29,
+      "content": "Quad"
+    },
+    {
+      "number": 30,
+      "content": "Descenso en bicicleta"
+    },
+    {
+      "number": 31,
+      "content": "BMX"
+    },
+    {
+      "number": 32,
+      "content": "Monopatín"
+    },
+    {
+      "number": 33,
+      "content": "Tirolina"
+    },
+    {
+      "number": 34,
+      "content": "Slackline"
+    },
+    {
+      "number": 35,
+      "content": "Parkour"
+    },
+    {
+      "number": 36,
+      "content": "Ultramaratón"
+    },
+    {
+      "number": 37,
+      "content": "Carrera de obstáculos"
+    },
+    {
+      "number": 38,
+      "content": "Carrera de montaña"
+    },
+    {
+      "number": 39,
+      "content": "Rodeo"
+    },
+    {
+      "number": 40,
+      "content": "Sandboard"
+    }
+  ]
+}

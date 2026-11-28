@@ -1,0 +1,178 @@
+{
+  "id": "pintores-famosos",
+  "name": "Pintores famosos",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Pintores famosos",
+  "description": "De Rembrandt a Basquiat: genios del pincel que tendrás que describir, resumir en una palabra y hasta imitar con mímica. ¡Que empiece el retrato!",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#3B2E5A",
+    "colorSecondary": "#E8A33D",
+    "colorText": "#FFF8E7",
+    "emoji": "🎨"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Pablo Picasso"
+    },
+    {
+      "number": 2,
+      "content": "Salvador Dalí"
+    },
+    {
+      "number": 3,
+      "content": "Vincent van Gogh"
+    },
+    {
+      "number": 4,
+      "content": "Claude Monet"
+    },
+    {
+      "number": 5,
+      "content": "Frida Kahlo"
+    },
+    {
+      "number": 6,
+      "content": "Rembrandt"
+    },
+    {
+      "number": 7,
+      "content": "Johannes Vermeer"
+    },
+    {
+      "number": 8,
+      "content": "Caravaggio"
+    },
+    {
+      "number": 9,
+      "content": "Pedro Pablo Rubens"
+    },
+    {
+      "number": 10,
+      "content": "Jan van Eyck"
+    },
+    {
+      "number": 11,
+      "content": "Giotto"
+    },
+    {
+      "number": 12,
+      "content": "Tintoretto"
+    },
+    {
+      "number": 13,
+      "content": "Brueghel el Viejo"
+    },
+    {
+      "number": 14,
+      "content": "Giuseppe Arcimboldo"
+    },
+    {
+      "number": 15,
+      "content": "Francisco de Zurbarán"
+    },
+    {
+      "number": 16,
+      "content": "Bartolomé Esteban Murillo"
+    },
+    {
+      "number": 17,
+      "content": "José de Ribera"
+    },
+    {
+      "number": 18,
+      "content": "Joaquín Sorolla"
+    },
+    {
+      "number": 19,
+      "content": "Juan Gris"
+    },
+    {
+      "number": 20,
+      "content": "Joan Miró"
+    },
+    {
+      "number": 21,
+      "content": "Antoni Tàpies"
+    },
+    {
+      "number": 22,
+      "content": "Eugène Delacroix"
+    },
+    {
+      "number": 23,
+      "content": "Jacques-Louis David"
+    },
+    {
+      "number": 24,
+      "content": "Gustave Courbet"
+    },
+    {
+      "number": 25,
+      "content": "William Turner"
+    },
+    {
+      "number": 26,
+      "content": "Édouard Manet"
+    },
+    {
+      "number": 27,
+      "content": "Auguste Renoir"
+    },
+    {
+      "number": 28,
+      "content": "Edgar Degas"
+    },
+    {
+      "number": 29,
+      "content": "Camille Pissarro"
+    },
+    {
+      "number": 30,
+      "content": "Paul Cézanne"
+    },
+    {
+      "number": 31,
+      "content": "Paul Gauguin"
+    },
+    {
+      "number": 32,
+      "content": "Henri Matisse"
+    },
+    {
+      "number": 33,
+      "content": "Toulouse-Lautrec"
+    },
+    {
+      "number": 34,
+      "content": "Georges Seurat"
+    },
+    {
+      "number": 35,
+      "content": "Henri Rousseau"
+    },
+    {
+      "number": 36,
+      "content": "Amedeo Modigliani"
+    },
+    {
+      "number": 37,
+      "content": "Marc Chagall"
+    },
+    {
+      "number": 38,
+      "content": "Wassily Kandinsky"
+    },
+    {
+      "number": 39,
+      "content": "Piet Mondrian"
+    },
+    {
+      "number": 40,
+      "content": "Paul Klee"
+    }
+  ]
+}

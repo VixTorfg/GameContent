@@ -1,0 +1,178 @@
+{
+  "id": "formula-1-y-motor",
+  "name": "Formula 1 y motor",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Formula 1 y motor",
+  "description": "Motores al límite, adelantamientos imposibles y leyendas del asfalto: ponte el casco y haz que tu equipo cruce la meta antes que nadie.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#C8102E",
+    "colorSecondary": "#1C1C1C",
+    "colorText": "#FFFFFF",
+    "emoji": "🏎️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Fernando Alonso"
+    },
+    {
+      "number": 2,
+      "content": "Michael Schumacher"
+    },
+    {
+      "number": 3,
+      "content": "Ayrton Senna"
+    },
+    {
+      "number": 4,
+      "content": "Niki Lauda"
+    },
+    {
+      "number": 5,
+      "content": "Alain Prost"
+    },
+    {
+      "number": 6,
+      "content": "Juan Manuel Fangio"
+    },
+    {
+      "number": 7,
+      "content": "Jackie Stewart"
+    },
+    {
+      "number": 8,
+      "content": "Lewis Hamilton"
+    },
+    {
+      "number": 9,
+      "content": "Max Verstappen"
+    },
+    {
+      "number": 10,
+      "content": "Sebastian Vettel"
+    },
+    {
+      "number": 11,
+      "content": "Kimi Räikkönen"
+    },
+    {
+      "number": 12,
+      "content": "Carlos Sainz"
+    },
+    {
+      "number": 13,
+      "content": "Valentino Rossi"
+    },
+    {
+      "number": 14,
+      "content": "Marc Márquez"
+    },
+    {
+      "number": 15,
+      "content": "Ángel Nieto"
+    },
+    {
+      "number": 16,
+      "content": "Jorge Lorenzo"
+    },
+    {
+      "number": 17,
+      "content": "Ferrari"
+    },
+    {
+      "number": 18,
+      "content": "McLaren"
+    },
+    {
+      "number": 19,
+      "content": "Mercedes"
+    },
+    {
+      "number": 20,
+      "content": "Red Bull"
+    },
+    {
+      "number": 21,
+      "content": "Williams"
+    },
+    {
+      "number": 22,
+      "content": "Mónaco"
+    },
+    {
+      "number": 23,
+      "content": "Monza"
+    },
+    {
+      "number": 24,
+      "content": "Silverstone"
+    },
+    {
+      "number": 25,
+      "content": "Spa-Francorchamps"
+    },
+    {
+      "number": 26,
+      "content": "Suzuka"
+    },
+    {
+      "number": 27,
+      "content": "Circuito de Montmeló"
+    },
+    {
+      "number": 28,
+      "content": "24 Horas de Le Mans"
+    },
+    {
+      "number": 29,
+      "content": "Rally Dakar"
+    },
+    {
+      "number": 30,
+      "content": "Fórmula 1"
+    },
+    {
+      "number": 31,
+      "content": "MotoGP"
+    },
+    {
+      "number": 32,
+      "content": "Fórmula E"
+    },
+    {
+      "number": 33,
+      "content": "Volante"
+    },
+    {
+      "number": 34,
+      "content": "Casco de piloto"
+    },
+    {
+      "number": 35,
+      "content": "Mono ignífugo"
+    },
+    {
+      "number": 36,
+      "content": "Neumático"
+    },
+    {
+      "number": 37,
+      "content": "Neumáticos de lluvia"
+    },
+    {
+      "number": 38,
+      "content": "Alerón trasero"
+    },
+    {
+      "number": 39,
+      "content": "Parada en boxes"
+    },
+    {
+      "number": 40,
+      "content": "Bandera a cuadros"
+    }
+  ]
+}

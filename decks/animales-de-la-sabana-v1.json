@@ -1,0 +1,178 @@
+{
+  "id": "animales-de-la-sabana",
+  "name": "Animales de la sabana",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Animales de la sabana",
+  "description": "Melena al viento y polvo dorado: cruza la gran llanura africana imitando garras, cuernos, trompas y colmillos antes de que suene el cronómetro.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#B8651B",
+    "colorSecondary": "#F2D9A0",
+    "colorText": "#FFF8EC",
+    "emoji": "🦁"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "León"
+    },
+    {
+      "number": 2,
+      "content": "Elefante africano"
+    },
+    {
+      "number": 3,
+      "content": "Jirafa"
+    },
+    {
+      "number": 4,
+      "content": "Cebra"
+    },
+    {
+      "number": 5,
+      "content": "Rinoceronte blanco"
+    },
+    {
+      "number": 6,
+      "content": "Hipopótamo"
+    },
+    {
+      "number": 7,
+      "content": "Búfalo cafre"
+    },
+    {
+      "number": 8,
+      "content": "Guepardo"
+    },
+    {
+      "number": 9,
+      "content": "Leopardo"
+    },
+    {
+      "number": 10,
+      "content": "Hiena"
+    },
+    {
+      "number": 11,
+      "content": "Chacal"
+    },
+    {
+      "number": 12,
+      "content": "Licaón"
+    },
+    {
+      "number": 13,
+      "content": "Caracal"
+    },
+    {
+      "number": 14,
+      "content": "Ñu"
+    },
+    {
+      "number": 15,
+      "content": "Impala"
+    },
+    {
+      "number": 16,
+      "content": "Gacela"
+    },
+    {
+      "number": 17,
+      "content": "Órice"
+    },
+    {
+      "number": 18,
+      "content": "Kudú"
+    },
+    {
+      "number": 19,
+      "content": "Eland"
+    },
+    {
+      "number": 20,
+      "content": "Facóquero"
+    },
+    {
+      "number": 21,
+      "content": "Cerdo hormiguero"
+    },
+    {
+      "number": 22,
+      "content": "Pangolín"
+    },
+    {
+      "number": 23,
+      "content": "Puercoespín"
+    },
+    {
+      "number": 24,
+      "content": "Suricata"
+    },
+    {
+      "number": 25,
+      "content": "Mangosta"
+    },
+    {
+      "number": 26,
+      "content": "Babuino"
+    },
+    {
+      "number": 27,
+      "content": "Murciélago"
+    },
+    {
+      "number": 28,
+      "content": "Liebre"
+    },
+    {
+      "number": 29,
+      "content": "Zorro orejudo"
+    },
+    {
+      "number": 30,
+      "content": "Avestruz"
+    },
+    {
+      "number": 31,
+      "content": "Marabú"
+    },
+    {
+      "number": 32,
+      "content": "Buitre"
+    },
+    {
+      "number": 33,
+      "content": "Pájaro secretario"
+    },
+    {
+      "number": 34,
+      "content": "Flamenco"
+    },
+    {
+      "number": 35,
+      "content": "Pelícano"
+    },
+    {
+      "number": 36,
+      "content": "Garza"
+    },
+    {
+      "number": 37,
+      "content": "Cigüeña"
+    },
+    {
+      "number": 38,
+      "content": "Pintada"
+    },
+    {
+      "number": 39,
+      "content": "Abejaruco"
+    },
+    {
+      "number": 40,
+      "content": "Cocodrilo del Nilo"
+    }
+  ]
+}

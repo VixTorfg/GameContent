@@ -1,0 +1,178 @@
+{
+  "id": "armas-armaduras-y-objetos-historicos",
+  "name": "Armas, armaduras y objetos históricos",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Armas, armaduras y objetos históricos",
+  "description": "Del gladio romano a la máquina Enigma: empuña, describe y mima los objetos que forjaron la historia. Que no se te caiga la alabarda.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#3F4A5A",
+    "colorSecondary": "#8C6A3F",
+    "colorText": "#F5ECD9",
+    "emoji": "⚔️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Arco largo"
+    },
+    {
+      "number": 2,
+      "content": "Carcaj"
+    },
+    {
+      "number": 3,
+      "content": "Honda"
+    },
+    {
+      "number": 4,
+      "content": "Alabarda"
+    },
+    {
+      "number": 5,
+      "content": "Maza de guerra"
+    },
+    {
+      "number": 6,
+      "content": "Mangual"
+    },
+    {
+      "number": 7,
+      "content": "Daga"
+    },
+    {
+      "number": 8,
+      "content": "Estoque"
+    },
+    {
+      "number": 9,
+      "content": "Cimitarra"
+    },
+    {
+      "number": 10,
+      "content": "Katana"
+    },
+    {
+      "number": 11,
+      "content": "Shuriken"
+    },
+    {
+      "number": 12,
+      "content": "Nunchaku"
+    },
+    {
+      "number": 13,
+      "content": "Tridente de gladiador"
+    },
+    {
+      "number": 14,
+      "content": "Red de gladiador"
+    },
+    {
+      "number": 15,
+      "content": "Gladio romano"
+    },
+    {
+      "number": 16,
+      "content": "Pilum"
+    },
+    {
+      "number": 17,
+      "content": "Casco romano"
+    },
+    {
+      "number": 18,
+      "content": "Coraza"
+    },
+    {
+      "number": 19,
+      "content": "Grebas"
+    },
+    {
+      "number": 20,
+      "content": "Guanteletes"
+    },
+    {
+      "number": 21,
+      "content": "Celada"
+    },
+    {
+      "number": 22,
+      "content": "Armadura samurái"
+    },
+    {
+      "number": 23,
+      "content": "Lanza de justa"
+    },
+    {
+      "number": 24,
+      "content": "Escudo de armas"
+    },
+    {
+      "number": 25,
+      "content": "Estandarte"
+    },
+    {
+      "number": 26,
+      "content": "Trebuquete"
+    },
+    {
+      "number": 27,
+      "content": "Torre de asalto"
+    },
+    {
+      "number": 28,
+      "content": "Fuego griego"
+    },
+    {
+      "number": 29,
+      "content": "Carro de guerra"
+    },
+    {
+      "number": 30,
+      "content": "Elefante de guerra"
+    },
+    {
+      "number": 31,
+      "content": "Arcabuz"
+    },
+    {
+      "number": 32,
+      "content": "Mosquete"
+    },
+    {
+      "number": 33,
+      "content": "Revólver"
+    },
+    {
+      "number": 34,
+      "content": "Granada de mano"
+    },
+    {
+      "number": 35,
+      "content": "Lanzallamas"
+    },
+    {
+      "number": 36,
+      "content": "Bomba atómica"
+    },
+    {
+      "number": 37,
+      "content": "Máquina Enigma"
+    },
+    {
+      "number": 38,
+      "content": "Tomahawk"
+    },
+    {
+      "number": 39,
+      "content": "Excálibur"
+    },
+    {
+      "number": 40,
+      "content": "Yunque"
+    }
+  ]
+}

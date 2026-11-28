@@ -1,0 +1,178 @@
+{
+  "id": "arquitectura-y-arquitectos",
+  "name": "Arquitectura y arquitectos",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Arquitectura y arquitectos",
+  "description": "Columnas, cúpulas y genios del lápiz: construye con palabras, con una sola pista o a base de mímica los edificios que todos reconocen.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#2F4858",
+    "colorSecondary": "#D9B08C",
+    "colorText": "#FFFFFF",
+    "emoji": "🏛️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Antoni Gaudí"
+    },
+    {
+      "number": 2,
+      "content": "Le Corbusier"
+    },
+    {
+      "number": 3,
+      "content": "Frank Lloyd Wright"
+    },
+    {
+      "number": 4,
+      "content": "Zaha Hadid"
+    },
+    {
+      "number": 5,
+      "content": "Norman Foster"
+    },
+    {
+      "number": 6,
+      "content": "Frank Gehry"
+    },
+    {
+      "number": 7,
+      "content": "Santiago Calatrava"
+    },
+    {
+      "number": 8,
+      "content": "Mies van der Rohe"
+    },
+    {
+      "number": 9,
+      "content": "Walter Gropius"
+    },
+    {
+      "number": 10,
+      "content": "Oscar Niemeyer"
+    },
+    {
+      "number": 11,
+      "content": "Renzo Piano"
+    },
+    {
+      "number": 12,
+      "content": "Tadao Ando"
+    },
+    {
+      "number": 13,
+      "content": "Rafael Moneo"
+    },
+    {
+      "number": 14,
+      "content": "Andrea Palladio"
+    },
+    {
+      "number": 15,
+      "content": "Gustave Eiffel"
+    },
+    {
+      "number": 16,
+      "content": "Taj Mahal"
+    },
+    {
+      "number": 17,
+      "content": "Casa Batlló"
+    },
+    {
+      "number": 18,
+      "content": "Parque Güell"
+    },
+    {
+      "number": 19,
+      "content": "Ópera de Sídney"
+    },
+    {
+      "number": 20,
+      "content": "Burj Khalifa"
+    },
+    {
+      "number": 21,
+      "content": "Torres Petronas"
+    },
+    {
+      "number": 22,
+      "content": "Gran Muralla China"
+    },
+    {
+      "number": 23,
+      "content": "Ciudad Prohibida"
+    },
+    {
+      "number": 24,
+      "content": "Palacio de Versalles"
+    },
+    {
+      "number": 25,
+      "content": "Catedral de San Basilio"
+    },
+    {
+      "number": 26,
+      "content": "Duomo de Florencia"
+    },
+    {
+      "number": 27,
+      "content": "Catedral de Burgos"
+    },
+    {
+      "number": 28,
+      "content": "Palacio de Cristal"
+    },
+    {
+      "number": 29,
+      "content": "Pirámide del Louvre"
+    },
+    {
+      "number": 30,
+      "content": "Rascacielos"
+    },
+    {
+      "number": 31,
+      "content": "Columna"
+    },
+    {
+      "number": 32,
+      "content": "Capitel"
+    },
+    {
+      "number": 33,
+      "content": "Arco de medio punto"
+    },
+    {
+      "number": 34,
+      "content": "Arco de herradura"
+    },
+    {
+      "number": 35,
+      "content": "Bóveda"
+    },
+    {
+      "number": 36,
+      "content": "Cúpula"
+    },
+    {
+      "number": 37,
+      "content": "Arbotante"
+    },
+    {
+      "number": 38,
+      "content": "Contrafuerte"
+    },
+    {
+      "number": 39,
+      "content": "Rosetón"
+    },
+    {
+      "number": 40,
+      "content": "Pórtico"
+    }
+  ]
+}

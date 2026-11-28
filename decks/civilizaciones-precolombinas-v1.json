@@ -1,0 +1,178 @@
+{
+  "id": "civilizaciones-precolombinas",
+  "name": "Civilizaciones precolombinas",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Civilizaciones precolombinas",
+  "description": "Pirámides, dioses plumados y ciudades perdidas: mazo para viajar a los imperios que florecieron en América antes de 1492.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#0F766E",
+    "colorSecondary": "#D97706",
+    "colorText": "#FFF7ED",
+    "emoji": "🗿"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Imperio azteca"
+    },
+    {
+      "number": 2,
+      "content": "Imperio inca"
+    },
+    {
+      "number": 3,
+      "content": "Mayas"
+    },
+    {
+      "number": 4,
+      "content": "Olmecas"
+    },
+    {
+      "number": 5,
+      "content": "Toltecas"
+    },
+    {
+      "number": 6,
+      "content": "Zapotecas"
+    },
+    {
+      "number": 7,
+      "content": "Cultura mochica"
+    },
+    {
+      "number": 8,
+      "content": "Taínos"
+    },
+    {
+      "number": 9,
+      "content": "Mapuches"
+    },
+    {
+      "number": 10,
+      "content": "Guaraníes"
+    },
+    {
+      "number": 11,
+      "content": "Náhuatl"
+    },
+    {
+      "number": 12,
+      "content": "Quechua"
+    },
+    {
+      "number": 13,
+      "content": "Teotihuacán"
+    },
+    {
+      "number": 14,
+      "content": "Tenochtitlán"
+    },
+    {
+      "number": 15,
+      "content": "Cuzco"
+    },
+    {
+      "number": 16,
+      "content": "Tikal"
+    },
+    {
+      "number": 17,
+      "content": "Palenque"
+    },
+    {
+      "number": 18,
+      "content": "Tulum"
+    },
+    {
+      "number": 19,
+      "content": "Monte Albán"
+    },
+    {
+      "number": 20,
+      "content": "Sacsayhuamán"
+    },
+    {
+      "number": 21,
+      "content": "Pirámide del Sol"
+    },
+    {
+      "number": 22,
+      "content": "Templo Mayor"
+    },
+    {
+      "number": 23,
+      "content": "Líneas de Nazca"
+    },
+    {
+      "number": 24,
+      "content": "Cabezas olmecas"
+    },
+    {
+      "number": 25,
+      "content": "Piedra del Sol"
+    },
+    {
+      "number": 26,
+      "content": "Camino del Inca"
+    },
+    {
+      "number": 27,
+      "content": "Moctezuma"
+    },
+    {
+      "number": 28,
+      "content": "Atahualpa"
+    },
+    {
+      "number": 29,
+      "content": "Cuauhtémoc"
+    },
+    {
+      "number": 30,
+      "content": "Pachacútec"
+    },
+    {
+      "number": 31,
+      "content": "Malinche"
+    },
+    {
+      "number": 32,
+      "content": "Francisco Pizarro"
+    },
+    {
+      "number": 33,
+      "content": "Quetzalcóatl"
+    },
+    {
+      "number": 34,
+      "content": "Huitzilopochtli"
+    },
+    {
+      "number": 35,
+      "content": "Tláloc"
+    },
+    {
+      "number": 36,
+      "content": "Inti"
+    },
+    {
+      "number": 37,
+      "content": "Viracocha"
+    },
+    {
+      "number": 38,
+      "content": "Pachamama"
+    },
+    {
+      "number": 39,
+      "content": "Sacrificio humano"
+    },
+    {
+      "number": 40,
+      "content": "Quipu"
+    }
+  ]
+}

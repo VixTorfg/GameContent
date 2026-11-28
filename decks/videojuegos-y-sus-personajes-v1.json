@@ -1,0 +1,178 @@
+{
+  "id": "videojuegos-y-sus-personajes",
+  "name": "Videojuegos y sus personajes",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Videojuegos y sus personajes",
+  "description": "De los fontaneros bigotudos a los battle royale: héroes de píxel, jefes finales y clásicos de recreativa para describir, decir en una palabra y hacer con mímica.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#4C1D95",
+    "colorSecondary": "#22D3EE",
+    "colorText": "#F5F3FF",
+    "emoji": "🎮"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Mario"
+    },
+    {
+      "number": 2,
+      "content": "Luigi"
+    },
+    {
+      "number": 3,
+      "content": "Princesa Peach"
+    },
+    {
+      "number": 4,
+      "content": "Bowser"
+    },
+    {
+      "number": 5,
+      "content": "Yoshi"
+    },
+    {
+      "number": 6,
+      "content": "Donkey Kong"
+    },
+    {
+      "number": 7,
+      "content": "Link"
+    },
+    {
+      "number": 8,
+      "content": "Princesa Zelda"
+    },
+    {
+      "number": 9,
+      "content": "Samus Aran"
+    },
+    {
+      "number": 10,
+      "content": "Kirby"
+    },
+    {
+      "number": 11,
+      "content": "Pikachu"
+    },
+    {
+      "number": 12,
+      "content": "Sonic"
+    },
+    {
+      "number": 13,
+      "content": "Doctor Eggman"
+    },
+    {
+      "number": 14,
+      "content": "Crash Bandicoot"
+    },
+    {
+      "number": 15,
+      "content": "Pac-Man"
+    },
+    {
+      "number": 16,
+      "content": "Kratos"
+    },
+    {
+      "number": 17,
+      "content": "Master Chief"
+    },
+    {
+      "number": 18,
+      "content": "Solid Snake"
+    },
+    {
+      "number": 19,
+      "content": "Ryu"
+    },
+    {
+      "number": 20,
+      "content": "Sub-Zero"
+    },
+    {
+      "number": 21,
+      "content": "Creeper"
+    },
+    {
+      "number": 22,
+      "content": "Tetris"
+    },
+    {
+      "number": 23,
+      "content": "Minecraft"
+    },
+    {
+      "number": 24,
+      "content": "Fortnite"
+    },
+    {
+      "number": 25,
+      "content": "Among Us"
+    },
+    {
+      "number": 26,
+      "content": "Candy Crush"
+    },
+    {
+      "number": 27,
+      "content": "Angry Birds"
+    },
+    {
+      "number": 28,
+      "content": "Space Invaders"
+    },
+    {
+      "number": 29,
+      "content": "Street Fighter"
+    },
+    {
+      "number": 30,
+      "content": "Mortal Kombat"
+    },
+    {
+      "number": 31,
+      "content": "Call of Duty"
+    },
+    {
+      "number": 32,
+      "content": "Grand Theft Auto"
+    },
+    {
+      "number": 33,
+      "content": "Los Sims"
+    },
+    {
+      "number": 34,
+      "content": "Animal Crossing"
+    },
+    {
+      "number": 35,
+      "content": "League of Legends"
+    },
+    {
+      "number": 36,
+      "content": "World of Warcraft"
+    },
+    {
+      "number": 37,
+      "content": "Fall Guys"
+    },
+    {
+      "number": 38,
+      "content": "Mario Kart"
+    },
+    {
+      "number": 39,
+      "content": "Just Dance"
+    },
+    {
+      "number": 40,
+      "content": "Guitar Hero"
+    }
+  ]
+}

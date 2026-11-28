@@ -1,0 +1,178 @@
+{
+  "id": "esports-y-videojuegos-competitivos",
+  "name": "eSports y videojuegos competitivos",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "eSports y videojuegos competitivos",
+  "description": "Mando en mano, auriculares puestos y el estadio rugiendo: describe, resume y mímica el mundo de los eSports sin quedarte en lag.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#2B1B5A",
+    "colorSecondary": "#00E0C6",
+    "colorText": "#FFFFFF",
+    "emoji": "🎮"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Counter-Strike"
+    },
+    {
+      "number": 2,
+      "content": "Valorant"
+    },
+    {
+      "number": 3,
+      "content": "Dota 2"
+    },
+    {
+      "number": 4,
+      "content": "Overwatch"
+    },
+    {
+      "number": 5,
+      "content": "Rocket League"
+    },
+    {
+      "number": 6,
+      "content": "Clash Royale"
+    },
+    {
+      "number": 7,
+      "content": "Hearthstone"
+    },
+    {
+      "number": 8,
+      "content": "StarCraft"
+    },
+    {
+      "number": 9,
+      "content": "Apex Legends"
+    },
+    {
+      "number": 10,
+      "content": "Rainbow Six Siege"
+    },
+    {
+      "number": 11,
+      "content": "Super Smash Bros"
+    },
+    {
+      "number": 12,
+      "content": "Tekken"
+    },
+    {
+      "number": 13,
+      "content": "PUBG"
+    },
+    {
+      "number": 14,
+      "content": "Brawl Stars"
+    },
+    {
+      "number": 15,
+      "content": "FIFA"
+    },
+    {
+      "number": 16,
+      "content": "Faker"
+    },
+    {
+      "number": 17,
+      "content": "Fnatic"
+    },
+    {
+      "number": 18,
+      "content": "G2 Esports"
+    },
+    {
+      "number": 19,
+      "content": "Team Liquid"
+    },
+    {
+      "number": 20,
+      "content": "Jugador profesional"
+    },
+    {
+      "number": 21,
+      "content": "Caster"
+    },
+    {
+      "number": 22,
+      "content": "Coach"
+    },
+    {
+      "number": 23,
+      "content": "Gaming house"
+    },
+    {
+      "number": 24,
+      "content": "LAN party"
+    },
+    {
+      "number": 25,
+      "content": "Torneo mundial"
+    },
+    {
+      "number": 26,
+      "content": "Final en estadio"
+    },
+    {
+      "number": 27,
+      "content": "Premio en metálico"
+    },
+    {
+      "number": 28,
+      "content": "Patrocinador"
+    },
+    {
+      "number": 29,
+      "content": "Fichaje"
+    },
+    {
+      "number": 30,
+      "content": "Copa del campeón"
+    },
+    {
+      "number": 31,
+      "content": "Mando"
+    },
+    {
+      "number": 32,
+      "content": "Teclado mecánico"
+    },
+    {
+      "number": 33,
+      "content": "Ratón gamer"
+    },
+    {
+      "number": 34,
+      "content": "Alfombrilla"
+    },
+    {
+      "number": 35,
+      "content": "Auriculares con micrófono"
+    },
+    {
+      "number": 36,
+      "content": "Silla gamer"
+    },
+    {
+      "number": 37,
+      "content": "Monitor de 144 Hz"
+    },
+    {
+      "number": 38,
+      "content": "Ordenador gamer"
+    },
+    {
+      "number": 39,
+      "content": "Luces RGB"
+    },
+    {
+      "number": 40,
+      "content": "Palanca arcade"
+    }
+  ]
+}

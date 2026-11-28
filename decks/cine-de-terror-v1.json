@@ -1,0 +1,178 @@
+{
+  "id": "cine-de-terror",
+  "name": "Cine de terror",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Cine de terror",
+  "description": "Apaga la luz y baja la voz: títulos míticos, criaturas y objetos malditos para hacer temblar a tu equipo antes de que acabe el tiempo.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#14060B",
+    "colorSecondary": "#8E1220",
+    "colorText": "#F3E4E7",
+    "emoji": "🔪"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Nosferatu"
+    },
+    {
+      "number": 2,
+      "content": "La semilla del diablo"
+    },
+    {
+      "number": 3,
+      "content": "La matanza de Texas"
+    },
+    {
+      "number": 4,
+      "content": "Carrie"
+    },
+    {
+      "number": 5,
+      "content": "Poltergeist"
+    },
+    {
+      "number": 6,
+      "content": "La cosa"
+    },
+    {
+      "number": 7,
+      "content": "La mosca"
+    },
+    {
+      "number": 8,
+      "content": "Misery"
+    },
+    {
+      "number": 9,
+      "content": "Cementerio de animales"
+    },
+    {
+      "number": 10,
+      "content": "El sexto sentido"
+    },
+    {
+      "number": 11,
+      "content": "Los otros"
+    },
+    {
+      "number": 12,
+      "content": "El orfanato"
+    },
+    {
+      "number": 13,
+      "content": "REC"
+    },
+    {
+      "number": 14,
+      "content": "El aro"
+    },
+    {
+      "number": 15,
+      "content": "Annabelle"
+    },
+    {
+      "number": 16,
+      "content": "Hereditary"
+    },
+    {
+      "number": 17,
+      "content": "Midsommar"
+    },
+    {
+      "number": 18,
+      "content": "Déjame salir"
+    },
+    {
+      "number": 19,
+      "content": "Un lugar tranquilo"
+    },
+    {
+      "number": 20,
+      "content": "Suspiria"
+    },
+    {
+      "number": 21,
+      "content": "Tesis"
+    },
+    {
+      "number": 22,
+      "content": "La noche de los muertos vivientes"
+    },
+    {
+      "number": 23,
+      "content": "28 días después"
+    },
+    {
+      "number": 24,
+      "content": "Insidious"
+    },
+    {
+      "number": 25,
+      "content": "Sinister"
+    },
+    {
+      "number": 26,
+      "content": "Vampiro"
+    },
+    {
+      "number": 27,
+      "content": "Hombre lobo"
+    },
+    {
+      "number": 28,
+      "content": "Zombi"
+    },
+    {
+      "number": 29,
+      "content": "Fantasma"
+    },
+    {
+      "number": 30,
+      "content": "Bruja"
+    },
+    {
+      "number": 31,
+      "content": "Payaso asesino"
+    },
+    {
+      "number": 32,
+      "content": "Muñeca diabólica"
+    },
+    {
+      "number": 33,
+      "content": "Casa encantada"
+    },
+    {
+      "number": 34,
+      "content": "Lápida"
+    },
+    {
+      "number": 35,
+      "content": "Ataúd"
+    },
+    {
+      "number": 36,
+      "content": "Cripta"
+    },
+    {
+      "number": 37,
+      "content": "Manicomio abandonado"
+    },
+    {
+      "number": 38,
+      "content": "Motosierra"
+    },
+    {
+      "number": 39,
+      "content": "Exorcismo"
+    },
+    {
+      "number": 40,
+      "content": "Tablero de ouija"
+    }
+  ]
+}

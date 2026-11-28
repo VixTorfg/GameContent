@@ -1,0 +1,178 @@
+{
+  "id": "historia-de-espana",
+  "name": "Historia de España",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Historia de España",
+  "description": "De las cuevas de Altamira al 78: siglos de reyes, batallas y cuadros famosos que tendrás que explicar, resumir en una palabra y acabar haciendo con mímica.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#8C1C13",
+    "colorSecondary": "#D4A017",
+    "colorText": "#FFF8E7",
+    "emoji": "🏰"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Cuevas de Altamira"
+    },
+    {
+      "number": 2,
+      "content": "Dama de Elche"
+    },
+    {
+      "number": 3,
+      "content": "Numancia"
+    },
+    {
+      "number": 4,
+      "content": "Viriato"
+    },
+    {
+      "number": 5,
+      "content": "Hispania romana"
+    },
+    {
+      "number": 6,
+      "content": "Teatro romano de Mérida"
+    },
+    {
+      "number": 7,
+      "content": "Reino visigodo"
+    },
+    {
+      "number": 8,
+      "content": "Al-Ándalus"
+    },
+    {
+      "number": 9,
+      "content": "Califato de Córdoba"
+    },
+    {
+      "number": 10,
+      "content": "Almanzor"
+    },
+    {
+      "number": 11,
+      "content": "Reinos de taifas"
+    },
+    {
+      "number": 12,
+      "content": "Don Pelayo"
+    },
+    {
+      "number": 13,
+      "content": "Batalla de Covadonga"
+    },
+    {
+      "number": 14,
+      "content": "Reconquista"
+    },
+    {
+      "number": 15,
+      "content": "El Cid Campeador"
+    },
+    {
+      "number": 16,
+      "content": "Camino de Santiago"
+    },
+    {
+      "number": 17,
+      "content": "Alfonso X el Sabio"
+    },
+    {
+      "number": 18,
+      "content": "Corona de Aragón"
+    },
+    {
+      "number": 19,
+      "content": "Reyes Católicos"
+    },
+    {
+      "number": 20,
+      "content": "Isabel la Católica"
+    },
+    {
+      "number": 21,
+      "content": "Toma de Granada"
+    },
+    {
+      "number": 22,
+      "content": "Boabdil"
+    },
+    {
+      "number": 23,
+      "content": "Descubrimiento de América"
+    },
+    {
+      "number": 24,
+      "content": "Carabela"
+    },
+    {
+      "number": 25,
+      "content": "Tratado de Tordesillas"
+    },
+    {
+      "number": 26,
+      "content": "Juan Sebastián Elcano"
+    },
+    {
+      "number": 27,
+      "content": "Hernán Cortés"
+    },
+    {
+      "number": 28,
+      "content": "Francisco Pizarro"
+    },
+    {
+      "number": 29,
+      "content": "Carlos V"
+    },
+    {
+      "number": 30,
+      "content": "Felipe II"
+    },
+    {
+      "number": 31,
+      "content": "Monasterio de El Escorial"
+    },
+    {
+      "number": 32,
+      "content": "Armada Invencible"
+    },
+    {
+      "number": 33,
+      "content": "Tercios de Flandes"
+    },
+    {
+      "number": 34,
+      "content": "Siglo de Oro"
+    },
+    {
+      "number": 35,
+      "content": "Diego Velázquez"
+    },
+    {
+      "number": 36,
+      "content": "Las meninas"
+    },
+    {
+      "number": 37,
+      "content": "Guerra de Sucesión"
+    },
+    {
+      "number": 38,
+      "content": "Blas de Lezo"
+    },
+    {
+      "number": 39,
+      "content": "Francisco de Goya"
+    },
+    {
+      "number": 40,
+      "content": "Guerra de la Independencia"
+    }
+  ]
+}

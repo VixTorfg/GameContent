@@ -1,0 +1,178 @@
+{
+  "id": "futbol-clubes-y-competiciones",
+  "name": "Fútbol: clubes y competiciones",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Fútbol: clubes y competiciones",
+  "description": "Escudos legendarios, ligas de oro y noches de Champions: saca pecho por tu equipo y haz que los tuyos lo adivinen antes del pitido final.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B7F4B",
+    "colorSecondary": "#F2E04C",
+    "colorText": "#FFFFFF",
+    "emoji": "⚽"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Real Madrid"
+    },
+    {
+      "number": 2,
+      "content": "FC Barcelona"
+    },
+    {
+      "number": 3,
+      "content": "Atlético de Madrid"
+    },
+    {
+      "number": 4,
+      "content": "Sevilla FC"
+    },
+    {
+      "number": 5,
+      "content": "Valencia CF"
+    },
+    {
+      "number": 6,
+      "content": "Athletic Club"
+    },
+    {
+      "number": 7,
+      "content": "Real Betis"
+    },
+    {
+      "number": 8,
+      "content": "Real Sociedad"
+    },
+    {
+      "number": 9,
+      "content": "Villarreal CF"
+    },
+    {
+      "number": 10,
+      "content": "Celta de Vigo"
+    },
+    {
+      "number": 11,
+      "content": "Manchester United"
+    },
+    {
+      "number": 12,
+      "content": "Manchester City"
+    },
+    {
+      "number": 13,
+      "content": "Liverpool FC"
+    },
+    {
+      "number": 14,
+      "content": "Arsenal"
+    },
+    {
+      "number": 15,
+      "content": "Chelsea"
+    },
+    {
+      "number": 16,
+      "content": "Tottenham"
+    },
+    {
+      "number": 17,
+      "content": "Juventus"
+    },
+    {
+      "number": 18,
+      "content": "AC Milan"
+    },
+    {
+      "number": 19,
+      "content": "Inter de Milán"
+    },
+    {
+      "number": 20,
+      "content": "Nápoles"
+    },
+    {
+      "number": 21,
+      "content": "AS Roma"
+    },
+    {
+      "number": 22,
+      "content": "Bayern de Múnich"
+    },
+    {
+      "number": 23,
+      "content": "Borussia Dortmund"
+    },
+    {
+      "number": 24,
+      "content": "Paris Saint-Germain"
+    },
+    {
+      "number": 25,
+      "content": "Olympique de Marsella"
+    },
+    {
+      "number": 26,
+      "content": "Ajax de Ámsterdam"
+    },
+    {
+      "number": 27,
+      "content": "Benfica"
+    },
+    {
+      "number": 28,
+      "content": "Oporto"
+    },
+    {
+      "number": 29,
+      "content": "Celtic de Glasgow"
+    },
+    {
+      "number": 30,
+      "content": "Boca Juniors"
+    },
+    {
+      "number": 31,
+      "content": "River Plate"
+    },
+    {
+      "number": 32,
+      "content": "Flamengo"
+    },
+    {
+      "number": 33,
+      "content": "Champions League"
+    },
+    {
+      "number": 34,
+      "content": "Europa League"
+    },
+    {
+      "number": 35,
+      "content": "LaLiga"
+    },
+    {
+      "number": 36,
+      "content": "Premier League"
+    },
+    {
+      "number": 37,
+      "content": "Serie A"
+    },
+    {
+      "number": 38,
+      "content": "Bundesliga"
+    },
+    {
+      "number": 39,
+      "content": "Ligue 1"
+    },
+    {
+      "number": 40,
+      "content": "Copa del Rey"
+    }
+  ]
+}

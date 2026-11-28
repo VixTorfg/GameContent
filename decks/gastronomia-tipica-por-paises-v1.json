@@ -1,0 +1,178 @@
+{
+  "id": "gastronomia-tipica-por-paises",
+  "name": "Gastronomía típica por países",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Gastronomía típica por países",
+  "description": "Un viaje por el mundo a bocados: platos que cruzan fronteras y se adivinan solo con el gesto de llevárselos a la boca.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#D1442F",
+    "colorSecondary": "#F2C14E",
+    "colorText": "#FFF7E8",
+    "emoji": "🍽️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Paella"
+    },
+    {
+      "number": 2,
+      "content": "Tortilla de patatas"
+    },
+    {
+      "number": 3,
+      "content": "Gazpacho"
+    },
+    {
+      "number": 4,
+      "content": "Jamón ibérico"
+    },
+    {
+      "number": 5,
+      "content": "Pizza"
+    },
+    {
+      "number": 6,
+      "content": "Lasaña"
+    },
+    {
+      "number": 7,
+      "content": "Risotto"
+    },
+    {
+      "number": 8,
+      "content": "Tiramisú"
+    },
+    {
+      "number": 9,
+      "content": "Croissant"
+    },
+    {
+      "number": 10,
+      "content": "Crepe"
+    },
+    {
+      "number": 11,
+      "content": "Quiche lorraine"
+    },
+    {
+      "number": 12,
+      "content": "Fondue"
+    },
+    {
+      "number": 13,
+      "content": "Gofre belga"
+    },
+    {
+      "number": 14,
+      "content": "Salchicha alemana"
+    },
+    {
+      "number": 15,
+      "content": "Pretzel"
+    },
+    {
+      "number": 16,
+      "content": "Chucrut"
+    },
+    {
+      "number": 17,
+      "content": "Gulash"
+    },
+    {
+      "number": 18,
+      "content": "Pastel de nata"
+    },
+    {
+      "number": 19,
+      "content": "Bacalao a la portuguesa"
+    },
+    {
+      "number": 20,
+      "content": "Fish and chips"
+    },
+    {
+      "number": 21,
+      "content": "Moussaka"
+    },
+    {
+      "number": 22,
+      "content": "Tzatziki"
+    },
+    {
+      "number": 23,
+      "content": "Kebab"
+    },
+    {
+      "number": 24,
+      "content": "Baklava"
+    },
+    {
+      "number": 25,
+      "content": "Cuscús"
+    },
+    {
+      "number": 26,
+      "content": "Tayín"
+    },
+    {
+      "number": 27,
+      "content": "Hummus"
+    },
+    {
+      "number": 28,
+      "content": "Falafel"
+    },
+    {
+      "number": 29,
+      "content": "Caviar"
+    },
+    {
+      "number": 30,
+      "content": "Borsch"
+    },
+    {
+      "number": 31,
+      "content": "Albóndigas suecas"
+    },
+    {
+      "number": 32,
+      "content": "Sushi"
+    },
+    {
+      "number": 33,
+      "content": "Ramen"
+    },
+    {
+      "number": 34,
+      "content": "Tempura"
+    },
+    {
+      "number": 35,
+      "content": "Pato laqueado"
+    },
+    {
+      "number": 36,
+      "content": "Dim sum"
+    },
+    {
+      "number": 37,
+      "content": "Rollito de primavera"
+    },
+    {
+      "number": 38,
+      "content": "Curri"
+    },
+    {
+      "number": 39,
+      "content": "Pan naan"
+    },
+    {
+      "number": 40,
+      "content": "Pad thai"
+    }
+  ]
+}

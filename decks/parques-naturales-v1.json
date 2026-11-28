@@ -1,0 +1,178 @@
+{
+  "id": "parques-naturales",
+  "name": "Parques naturales",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Parques naturales",
+  "description": "De Doñana al Serengeti: senderos, miradores y prismáticos para adivinar los rincones salvajes más famosos del planeta.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B5E20",
+    "colorSecondary": "#A5D6A7",
+    "colorText": "#FFFFFF",
+    "emoji": "🏞️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Doñana"
+    },
+    {
+      "number": 2,
+      "content": "Ordesa y Monte Perdido"
+    },
+    {
+      "number": 3,
+      "content": "Timanfaya"
+    },
+    {
+      "number": 4,
+      "content": "Garajonay"
+    },
+    {
+      "number": 5,
+      "content": "Monfragüe"
+    },
+    {
+      "number": 6,
+      "content": "Cabañeros"
+    },
+    {
+      "number": 7,
+      "content": "Tablas de Daimiel"
+    },
+    {
+      "number": 8,
+      "content": "Aigüestortes"
+    },
+    {
+      "number": 9,
+      "content": "Caldera de Taburiente"
+    },
+    {
+      "number": 10,
+      "content": "Sierra de Guadarrama"
+    },
+    {
+      "number": 11,
+      "content": "Islas Cíes"
+    },
+    {
+      "number": 12,
+      "content": "Somiedo"
+    },
+    {
+      "number": 13,
+      "content": "Bardenas Reales"
+    },
+    {
+      "number": 14,
+      "content": "Lago de Sanabria"
+    },
+    {
+      "number": 15,
+      "content": "Ruta del Cares"
+    },
+    {
+      "number": 16,
+      "content": "Yellowstone"
+    },
+    {
+      "number": 17,
+      "content": "Yosemite"
+    },
+    {
+      "number": 18,
+      "content": "Serengeti"
+    },
+    {
+      "number": 19,
+      "content": "Kruger"
+    },
+    {
+      "number": 20,
+      "content": "Masái Mara"
+    },
+    {
+      "number": 21,
+      "content": "Ngorongoro"
+    },
+    {
+      "number": 22,
+      "content": "Galápagos"
+    },
+    {
+      "number": 23,
+      "content": "Torres del Paine"
+    },
+    {
+      "number": 24,
+      "content": "Iguazú"
+    },
+    {
+      "number": 25,
+      "content": "Banff"
+    },
+    {
+      "number": 26,
+      "content": "Everglades"
+    },
+    {
+      "number": 27,
+      "content": "Lagos de Plitvice"
+    },
+    {
+      "number": 28,
+      "content": "Komodo"
+    },
+    {
+      "number": 29,
+      "content": "Delta del Okavango"
+    },
+    {
+      "number": 30,
+      "content": "Cataratas Victoria"
+    },
+    {
+      "number": 31,
+      "content": "Guarda forestal"
+    },
+    {
+      "number": 32,
+      "content": "Sendero señalizado"
+    },
+    {
+      "number": 33,
+      "content": "Mirador"
+    },
+    {
+      "number": 34,
+      "content": "Refugio de montaña"
+    },
+    {
+      "number": 35,
+      "content": "Centro de visitantes"
+    },
+    {
+      "number": 36,
+      "content": "Zona de acampada"
+    },
+    {
+      "number": 37,
+      "content": "Observación de aves"
+    },
+    {
+      "number": 38,
+      "content": "Prismáticos"
+    },
+    {
+      "number": 39,
+      "content": "Mochila"
+    },
+    {
+      "number": 40,
+      "content": "Bastón de senderismo"
+    }
+  ]
+}

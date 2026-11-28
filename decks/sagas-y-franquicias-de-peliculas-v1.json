@@ -1,0 +1,178 @@
+{
+  "id": "sagas-y-franquicias-de-peliculas",
+  "name": "Sagas y franquicias de películas",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Sagas y franquicias de películas",
+  "description": "Secuelas, precuelas y universos que nunca se acaban: describe, resume en una palabra y mima las grandes sagas del cine. ¡Luces, cámara y acción!",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B1B2F",
+    "colorSecondary": "#E94560",
+    "colorText": "#FFD166",
+    "emoji": "🎬"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Harry Potter"
+    },
+    {
+      "number": 2,
+      "content": "El señor de los anillos"
+    },
+    {
+      "number": 3,
+      "content": "El hobbit"
+    },
+    {
+      "number": 4,
+      "content": "Las crónicas de Narnia"
+    },
+    {
+      "number": 5,
+      "content": "Piratas del Caribe"
+    },
+    {
+      "number": 6,
+      "content": "Parque Jurásico"
+    },
+    {
+      "number": 7,
+      "content": "Matrix"
+    },
+    {
+      "number": 8,
+      "content": "Terminator"
+    },
+    {
+      "number": 9,
+      "content": "Mad Max"
+    },
+    {
+      "number": 10,
+      "content": "Misión imposible"
+    },
+    {
+      "number": 11,
+      "content": "James Bond"
+    },
+    {
+      "number": 12,
+      "content": "Jason Bourne"
+    },
+    {
+      "number": 13,
+      "content": "Fast and Furious"
+    },
+    {
+      "number": 14,
+      "content": "John Wick"
+    },
+    {
+      "number": 15,
+      "content": "Los juegos del hambre"
+    },
+    {
+      "number": 16,
+      "content": "Crepúsculo"
+    },
+    {
+      "number": 17,
+      "content": "El planeta de los simios"
+    },
+    {
+      "number": 18,
+      "content": "Star Trek"
+    },
+    {
+      "number": 19,
+      "content": "Transformers"
+    },
+    {
+      "number": 20,
+      "content": "King Kong"
+    },
+    {
+      "number": 21,
+      "content": "Godzilla"
+    },
+    {
+      "number": 22,
+      "content": "Avatar"
+    },
+    {
+      "number": 23,
+      "content": "Dune"
+    },
+    {
+      "number": 24,
+      "content": "Depredador"
+    },
+    {
+      "number": 25,
+      "content": "Robocop"
+    },
+    {
+      "number": 26,
+      "content": "La momia"
+    },
+    {
+      "number": 27,
+      "content": "Tomb Raider"
+    },
+    {
+      "number": 28,
+      "content": "Resident Evil"
+    },
+    {
+      "number": 29,
+      "content": "Hombres de negro"
+    },
+    {
+      "number": 30,
+      "content": "Rambo"
+    },
+    {
+      "number": 31,
+      "content": "Karate Kid"
+    },
+    {
+      "number": 32,
+      "content": "Scream"
+    },
+    {
+      "number": 33,
+      "content": "Viernes 13"
+    },
+    {
+      "number": 34,
+      "content": "Chucky"
+    },
+    {
+      "number": 35,
+      "content": "Saw"
+    },
+    {
+      "number": 36,
+      "content": "El conjuro"
+    },
+    {
+      "number": 37,
+      "content": "Halloween"
+    },
+    {
+      "number": 38,
+      "content": "Toy Story"
+    },
+    {
+      "number": 39,
+      "content": "Cars"
+    },
+    {
+      "number": 40,
+      "content": "Buscando a Nemo"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "imperios-asiaticos",
+  "name": "Imperios asiáticos",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Imperios asiáticos",
+  "description": "De la estepa mongola a los palacios de Pekín, Estambul y Persépolis: kanes, samuráis, sultanes y emperadores esperan a que alguien los adivine.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#7B1E22",
+    "colorSecondary": "#D4A24C",
+    "colorText": "#FDF4E3",
+    "emoji": "🏯"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Imperio mongol"
+    },
+    {
+      "number": 2,
+      "content": "Gengis Kan"
+    },
+    {
+      "number": 3,
+      "content": "Kublai Kan"
+    },
+    {
+      "number": 4,
+      "content": "Arquero a caballo"
+    },
+    {
+      "number": 5,
+      "content": "Yurta"
+    },
+    {
+      "number": 6,
+      "content": "Ruta de la Seda"
+    },
+    {
+      "number": 7,
+      "content": "Marco Polo"
+    },
+    {
+      "number": 8,
+      "content": "Gran Muralla China"
+    },
+    {
+      "number": 9,
+      "content": "Ciudad Prohibida"
+    },
+    {
+      "number": 10,
+      "content": "Ejército de terracota"
+    },
+    {
+      "number": 11,
+      "content": "Qin Shi Huang"
+    },
+    {
+      "number": 12,
+      "content": "Dinastía Ming"
+    },
+    {
+      "number": 13,
+      "content": "Dinastía Qing"
+    },
+    {
+      "number": 14,
+      "content": "Trono del Dragón"
+    },
+    {
+      "number": 15,
+      "content": "Confucio"
+    },
+    {
+      "number": 16,
+      "content": "Sun Tzu"
+    },
+    {
+      "number": 17,
+      "content": "El arte de la guerra"
+    },
+    {
+      "number": 18,
+      "content": "Porcelana china"
+    },
+    {
+      "number": 19,
+      "content": "Seda"
+    },
+    {
+      "number": 20,
+      "content": "Pólvora"
+    },
+    {
+      "number": 21,
+      "content": "Pagoda"
+    },
+    {
+      "number": 22,
+      "content": "Guerras del Opio"
+    },
+    {
+      "number": 23,
+      "content": "Último emperador"
+    },
+    {
+      "number": 24,
+      "content": "Imperio japonés"
+    },
+    {
+      "number": 25,
+      "content": "Samurái"
+    },
+    {
+      "number": 26,
+      "content": "Shogun"
+    },
+    {
+      "number": 27,
+      "content": "Daimio"
+    },
+    {
+      "number": 28,
+      "content": "Ninja"
+    },
+    {
+      "number": 29,
+      "content": "Katana"
+    },
+    {
+      "number": 30,
+      "content": "Bushido"
+    },
+    {
+      "number": 31,
+      "content": "Castillo de Himeji"
+    },
+    {
+      "number": 32,
+      "content": "Geisha"
+    },
+    {
+      "number": 33,
+      "content": "Era Meiji"
+    },
+    {
+      "number": 34,
+      "content": "Imperio otomano"
+    },
+    {
+      "number": 35,
+      "content": "Solimán el Magnífico"
+    },
+    {
+      "number": 36,
+      "content": "Jenízaro"
+    },
+    {
+      "number": 37,
+      "content": "Sultán"
+    },
+    {
+      "number": 38,
+      "content": "Palacio de Topkapi"
+    },
+    {
+      "number": 39,
+      "content": "Cimitarra"
+    },
+    {
+      "number": 40,
+      "content": "Imperio persa"
+    }
+  ]
+}

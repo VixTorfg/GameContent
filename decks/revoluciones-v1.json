@@ -1,0 +1,178 @@
+{
+  "id": "revoluciones",
+  "name": "Revoluciones",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Revoluciones",
+  "description": "Barricadas, pancartas y cabezas coronadas rodando: sube al escenario de las revoluciones que cambiaron el mundo y haz que tu equipo lo adivine.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#B3202C",
+    "colorSecondary": "#F2D3A0",
+    "colorText": "#FFF7EC",
+    "emoji": "✊"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Revolución francesa"
+    },
+    {
+      "number": 2,
+      "content": "Toma de la Bastilla"
+    },
+    {
+      "number": 3,
+      "content": "Guillotina"
+    },
+    {
+      "number": 4,
+      "content": "María Antonieta"
+    },
+    {
+      "number": 5,
+      "content": "Luis XVI"
+    },
+    {
+      "number": 6,
+      "content": "Robespierre"
+    },
+    {
+      "number": 7,
+      "content": "Marsellesa"
+    },
+    {
+      "number": 8,
+      "content": "Gorro frigio"
+    },
+    {
+      "number": 9,
+      "content": "Libertad, igualdad, fraternidad"
+    },
+    {
+      "number": 10,
+      "content": "Estados Generales"
+    },
+    {
+      "number": 11,
+      "content": "Derechos del Hombre"
+    },
+    {
+      "number": 12,
+      "content": "Napoleón Bonaparte"
+    },
+    {
+      "number": 13,
+      "content": "Revolución industrial"
+    },
+    {
+      "number": 14,
+      "content": "Máquina de vapor"
+    },
+    {
+      "number": 15,
+      "content": "Telar mecánico"
+    },
+    {
+      "number": 16,
+      "content": "Chimenea de fábrica"
+    },
+    {
+      "number": 17,
+      "content": "Locomotora de vapor"
+    },
+    {
+      "number": 18,
+      "content": "Sindicato"
+    },
+    {
+      "number": 19,
+      "content": "Huelga"
+    },
+    {
+      "number": 20,
+      "content": "Revolución americana"
+    },
+    {
+      "number": 21,
+      "content": "Motín del té"
+    },
+    {
+      "number": 22,
+      "content": "George Washington"
+    },
+    {
+      "number": 23,
+      "content": "Declaración de Independencia"
+    },
+    {
+      "number": 24,
+      "content": "Revolución rusa"
+    },
+    {
+      "number": 25,
+      "content": "Lenin"
+    },
+    {
+      "number": 26,
+      "content": "Bolcheviques"
+    },
+    {
+      "number": 27,
+      "content": "Zar Nicolás II"
+    },
+    {
+      "number": 28,
+      "content": "Hoz y martillo"
+    },
+    {
+      "number": 29,
+      "content": "Palacio de Invierno"
+    },
+    {
+      "number": 30,
+      "content": "Acorazado Potemkin"
+    },
+    {
+      "number": 31,
+      "content": "Trotski"
+    },
+    {
+      "number": 32,
+      "content": "Karl Marx"
+    },
+    {
+      "number": 33,
+      "content": "Manifiesto comunista"
+    },
+    {
+      "number": 34,
+      "content": "Revolución cubana"
+    },
+    {
+      "number": 35,
+      "content": "Che Guevara"
+    },
+    {
+      "number": 36,
+      "content": "Fidel Castro"
+    },
+    {
+      "number": 37,
+      "content": "Sierra Maestra"
+    },
+    {
+      "number": 38,
+      "content": "Revolución mexicana"
+    },
+    {
+      "number": 39,
+      "content": "Pancho Villa"
+    },
+    {
+      "number": 40,
+      "content": "Emiliano Zapata"
+    }
+  ]
+}

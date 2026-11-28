@@ -1,0 +1,178 @@
+{
+  "id": "personajes-iconicos-de-ficcion",
+  "name": "Personajes icónicos de ficción",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Personajes icónicos de ficción",
+  "description": "Héroes, villanos y criaturas que nunca existieron pero todos conocemos. Descríbelos, resúmelos en una palabra y después… ¡interprétalos!",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#2E1A47",
+    "colorSecondary": "#F2C14E",
+    "colorText": "#FFF8E7",
+    "emoji": "🎭"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Don Quijote"
+    },
+    {
+      "number": 2,
+      "content": "Sancho Panza"
+    },
+    {
+      "number": 3,
+      "content": "Drácula"
+    },
+    {
+      "number": 4,
+      "content": "Frankenstein"
+    },
+    {
+      "number": 5,
+      "content": "Robin Hood"
+    },
+    {
+      "number": 6,
+      "content": "Caperucita Roja"
+    },
+    {
+      "number": 7,
+      "content": "Pulgarcito"
+    },
+    {
+      "number": 8,
+      "content": "Pippi Calzaslargas"
+    },
+    {
+      "number": 9,
+      "content": "Heidi"
+    },
+    {
+      "number": 10,
+      "content": "Papá Noel"
+    },
+    {
+      "number": 11,
+      "content": "Ratoncito Pérez"
+    },
+    {
+      "number": 12,
+      "content": "Campanilla"
+    },
+    {
+      "number": 13,
+      "content": "Capitán Garfio"
+    },
+    {
+      "number": 14,
+      "content": "Sombrerero Loco"
+    },
+    {
+      "number": 15,
+      "content": "Gato de Cheshire"
+    },
+    {
+      "number": 16,
+      "content": "Rey Arturo"
+    },
+    {
+      "number": 17,
+      "content": "Merlín"
+    },
+    {
+      "number": 18,
+      "content": "Hércules"
+    },
+    {
+      "number": 19,
+      "content": "Ulises"
+    },
+    {
+      "number": 20,
+      "content": "Minotauro"
+    },
+    {
+      "number": 21,
+      "content": "Romeo y Julieta"
+    },
+    {
+      "number": 22,
+      "content": "Robinson Crusoe"
+    },
+    {
+      "number": 23,
+      "content": "Gulliver"
+    },
+    {
+      "number": 24,
+      "content": "Moby Dick"
+    },
+    {
+      "number": 25,
+      "content": "Capitán Nemo"
+    },
+    {
+      "number": 26,
+      "content": "Doctor Jekyll"
+    },
+    {
+      "number": 27,
+      "content": "Mickey Mouse"
+    },
+    {
+      "number": 28,
+      "content": "Pato Donald"
+    },
+    {
+      "number": 29,
+      "content": "Tío Gilito"
+    },
+    {
+      "number": 30,
+      "content": "Bugs Bunny"
+    },
+    {
+      "number": 31,
+      "content": "Pato Lucas"
+    },
+    {
+      "number": 32,
+      "content": "Piolín"
+    },
+    {
+      "number": 33,
+      "content": "Tom y Jerry"
+    },
+    {
+      "number": 34,
+      "content": "Pantera Rosa"
+    },
+    {
+      "number": 35,
+      "content": "Scooby-Doo"
+    },
+    {
+      "number": 36,
+      "content": "Pedro Picapiedra"
+    },
+    {
+      "number": 37,
+      "content": "Popeye"
+    },
+    {
+      "number": 38,
+      "content": "Garfield"
+    },
+    {
+      "number": 39,
+      "content": "Snoopy"
+    },
+    {
+      "number": 40,
+      "content": "Bob Esponja"
+    }
+  ]
+}

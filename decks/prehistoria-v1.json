@@ -1,0 +1,178 @@
+{
+  "id": "prehistoria",
+  "name": "Prehistoria",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Prehistoria",
+  "description": "Del primer fuego a los dólmenes: pinta bisontes, caza mamuts e invéntate la rueda antes de que se acabe el tiempo.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#6B4A2F",
+    "colorSecondary": "#D9A468",
+    "colorText": "#FFF4E3",
+    "emoji": "🦴"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Homo sapiens"
+    },
+    {
+      "number": 2,
+      "content": "Neandertal"
+    },
+    {
+      "number": 3,
+      "content": "Australopithecus"
+    },
+    {
+      "number": 4,
+      "content": "Homo erectus"
+    },
+    {
+      "number": 5,
+      "content": "Lucy"
+    },
+    {
+      "number": 6,
+      "content": "Atapuerca"
+    },
+    {
+      "number": 7,
+      "content": "Hombre de Cromañón"
+    },
+    {
+      "number": 8,
+      "content": "Paleolítico"
+    },
+    {
+      "number": 9,
+      "content": "Neolítico"
+    },
+    {
+      "number": 10,
+      "content": "Edad de Piedra"
+    },
+    {
+      "number": 11,
+      "content": "Edad de Bronce"
+    },
+    {
+      "number": 12,
+      "content": "Edad de Hierro"
+    },
+    {
+      "number": 13,
+      "content": "Evolución humana"
+    },
+    {
+      "number": 14,
+      "content": "Eslabón perdido"
+    },
+    {
+      "number": 15,
+      "content": "Bipedismo"
+    },
+    {
+      "number": 16,
+      "content": "Cazadores recolectores"
+    },
+    {
+      "number": 17,
+      "content": "Tribu nómada"
+    },
+    {
+      "number": 18,
+      "content": "Caza del mamut"
+    },
+    {
+      "number": 19,
+      "content": "Mamut"
+    },
+    {
+      "number": 20,
+      "content": "Tigre de dientes de sable"
+    },
+    {
+      "number": 21,
+      "content": "Rinoceronte lanudo"
+    },
+    {
+      "number": 22,
+      "content": "Oso de las cavernas"
+    },
+    {
+      "number": 23,
+      "content": "Uro"
+    },
+    {
+      "number": 24,
+      "content": "Descubrimiento del fuego"
+    },
+    {
+      "number": 25,
+      "content": "Chispa de pedernal"
+    },
+    {
+      "number": 26,
+      "content": "Sílex"
+    },
+    {
+      "number": 27,
+      "content": "Bifaz"
+    },
+    {
+      "number": 28,
+      "content": "Hacha de piedra"
+    },
+    {
+      "number": 29,
+      "content": "Punta de flecha"
+    },
+    {
+      "number": 30,
+      "content": "Arpón de hueso"
+    },
+    {
+      "number": 31,
+      "content": "Lanza de madera"
+    },
+    {
+      "number": 32,
+      "content": "Raspador de piedra"
+    },
+    {
+      "number": 33,
+      "content": "Garrote"
+    },
+    {
+      "number": 34,
+      "content": "Pintura rupestre"
+    },
+    {
+      "number": 35,
+      "content": "Mano pintada"
+    },
+    {
+      "number": 36,
+      "content": "Bisonte pintado"
+    },
+    {
+      "number": 37,
+      "content": "Venus prehistórica"
+    },
+    {
+      "number": 38,
+      "content": "Cueva habitada"
+    },
+    {
+      "number": 39,
+      "content": "Ropa de pieles"
+    },
+    {
+      "number": 40,
+      "content": "Collar de dientes"
+    }
+  ]
+}

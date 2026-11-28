@@ -1,0 +1,178 @@
+{
+  "id": "cine-de-animacion",
+  "name": "Cine de animación",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Cine de animación",
+  "description": "Princesas, monstruos, dragones y mascotas parlanchinas: dibuja, susurra y haz el payaso para que tu equipo adivine los clásicos de la animación.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#2E1A47",
+    "colorSecondary": "#FFC93C",
+    "colorText": "#FFF4E0",
+    "emoji": "🎞️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "El rey león"
+    },
+    {
+      "number": 2,
+      "content": "La bella y la bestia"
+    },
+    {
+      "number": 3,
+      "content": "Blancanieves"
+    },
+    {
+      "number": 4,
+      "content": "Cenicienta"
+    },
+    {
+      "number": 5,
+      "content": "La sirenita"
+    },
+    {
+      "number": 6,
+      "content": "Aladdín"
+    },
+    {
+      "number": 7,
+      "content": "Pinocho"
+    },
+    {
+      "number": 8,
+      "content": "Bambi"
+    },
+    {
+      "number": 9,
+      "content": "Dumbo"
+    },
+    {
+      "number": 10,
+      "content": "El libro de la selva"
+    },
+    {
+      "number": 11,
+      "content": "Peter Pan"
+    },
+    {
+      "number": 12,
+      "content": "101 dálmatas"
+    },
+    {
+      "number": 13,
+      "content": "Mulán"
+    },
+    {
+      "number": 14,
+      "content": "Tarzán"
+    },
+    {
+      "number": 15,
+      "content": "Pocahontas"
+    },
+    {
+      "number": 16,
+      "content": "El jorobado de Notre Dame"
+    },
+    {
+      "number": 17,
+      "content": "Frozen"
+    },
+    {
+      "number": 18,
+      "content": "Enredados"
+    },
+    {
+      "number": 19,
+      "content": "Vaiana"
+    },
+    {
+      "number": 20,
+      "content": "Zootrópolis"
+    },
+    {
+      "number": 21,
+      "content": "Encanto"
+    },
+    {
+      "number": 22,
+      "content": "Lilo y Stitch"
+    },
+    {
+      "number": 23,
+      "content": "Monstruos S.A."
+    },
+    {
+      "number": 24,
+      "content": "Los increíbles"
+    },
+    {
+      "number": 25,
+      "content": "Up"
+    },
+    {
+      "number": 26,
+      "content": "Wall-E"
+    },
+    {
+      "number": 27,
+      "content": "Ratatouille"
+    },
+    {
+      "number": 28,
+      "content": "Del revés"
+    },
+    {
+      "number": 29,
+      "content": "Coco"
+    },
+    {
+      "number": 30,
+      "content": "Shrek"
+    },
+    {
+      "number": 31,
+      "content": "Kung Fu Panda"
+    },
+    {
+      "number": 32,
+      "content": "Ice Age"
+    },
+    {
+      "number": 33,
+      "content": "Hotel Transilvania"
+    },
+    {
+      "number": 34,
+      "content": "Gru, mi villano favorito"
+    },
+    {
+      "number": 35,
+      "content": "Minions"
+    },
+    {
+      "number": 36,
+      "content": "Cómo entrenar a tu dragón"
+    },
+    {
+      "number": 37,
+      "content": "El viaje de Chihiro"
+    },
+    {
+      "number": 38,
+      "content": "Mi vecino Totoro"
+    },
+    {
+      "number": 39,
+      "content": "La princesa Mononoke"
+    },
+    {
+      "number": 40,
+      "content": "Los Simpson"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "moda-y-disenadores",
+  "name": "Moda y diseñadores",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Moda y diseñadores",
+  "description": "De la aguja a la pasarela: diseñadores legendarios, prendas icónicas y todo el glamour del mundo de la moda esperando que lo adivines.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1F1B24",
+    "colorSecondary": "#D9A3B3",
+    "colorText": "#F7ECE1",
+    "emoji": "👗"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Coco Chanel"
+    },
+    {
+      "number": 2,
+      "content": "Christian Dior"
+    },
+    {
+      "number": 3,
+      "content": "Yves Saint Laurent"
+    },
+    {
+      "number": 4,
+      "content": "Giorgio Armani"
+    },
+    {
+      "number": 5,
+      "content": "Gianni Versace"
+    },
+    {
+      "number": 6,
+      "content": "Valentino"
+    },
+    {
+      "number": 7,
+      "content": "Karl Lagerfeld"
+    },
+    {
+      "number": 8,
+      "content": "Jean Paul Gaultier"
+    },
+    {
+      "number": 9,
+      "content": "Vivienne Westwood"
+    },
+    {
+      "number": 10,
+      "content": "Alexander McQueen"
+    },
+    {
+      "number": 11,
+      "content": "Ralph Lauren"
+    },
+    {
+      "number": 12,
+      "content": "Calvin Klein"
+    },
+    {
+      "number": 13,
+      "content": "Tom Ford"
+    },
+    {
+      "number": 14,
+      "content": "Cristóbal Balenciaga"
+    },
+    {
+      "number": 15,
+      "content": "Hubert de Givenchy"
+    },
+    {
+      "number": 16,
+      "content": "Manolo Blahnik"
+    },
+    {
+      "number": 17,
+      "content": "Paco Rabanne"
+    },
+    {
+      "number": 18,
+      "content": "Carolina Herrera"
+    },
+    {
+      "number": 19,
+      "content": "Agatha Ruiz de la Prada"
+    },
+    {
+      "number": 20,
+      "content": "Christian Louboutin"
+    },
+    {
+      "number": 21,
+      "content": "Louis Vuitton"
+    },
+    {
+      "number": 22,
+      "content": "Miuccia Prada"
+    },
+    {
+      "number": 23,
+      "content": "Pasarela"
+    },
+    {
+      "number": 24,
+      "content": "Desfile de moda"
+    },
+    {
+      "number": 25,
+      "content": "Alta costura"
+    },
+    {
+      "number": 26,
+      "content": "Prêt-à-porter"
+    },
+    {
+      "number": 27,
+      "content": "Semana de la Moda de París"
+    },
+    {
+      "number": 28,
+      "content": "Met Gala"
+    },
+    {
+      "number": 29,
+      "content": "Revista Vogue"
+    },
+    {
+      "number": 30,
+      "content": "Top model"
+    },
+    {
+      "number": 31,
+      "content": "Sastre"
+    },
+    {
+      "number": 32,
+      "content": "Modista"
+    },
+    {
+      "number": 33,
+      "content": "Estilista"
+    },
+    {
+      "number": 34,
+      "content": "Maniquí"
+    },
+    {
+      "number": 35,
+      "content": "Máquina de coser"
+    },
+    {
+      "number": 36,
+      "content": "Cinta métrica"
+    },
+    {
+      "number": 37,
+      "content": "Alfiler"
+    },
+    {
+      "number": 38,
+      "content": "Dedal"
+    },
+    {
+      "number": 39,
+      "content": "Patrón de costura"
+    },
+    {
+      "number": 40,
+      "content": "Percha"
+    }
+  ]
+}

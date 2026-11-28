@@ -1,0 +1,178 @@
+{
+  "id": "desiertos-selvas-y-otros-paisajes",
+  "name": "Desiertos, selvas y otros paisajes",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Desiertos, selvas y otros paisajes",
+  "description": "Del mar de dunas del Sáhara a la selva más húmeda: cruza los paisajes más salvajes del planeta describiendo, con una palabra o a base de mímica.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#C8873C",
+    "colorSecondary": "#1F6F4A",
+    "colorText": "#FFF8EC",
+    "emoji": "🏞️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Desierto del Sáhara"
+    },
+    {
+      "number": 2,
+      "content": "Desierto de Atacama"
+    },
+    {
+      "number": 3,
+      "content": "Desierto del Gobi"
+    },
+    {
+      "number": 4,
+      "content": "Desierto de Kalahari"
+    },
+    {
+      "number": 5,
+      "content": "Valle de la Muerte"
+    },
+    {
+      "number": 6,
+      "content": "Duna"
+    },
+    {
+      "number": 7,
+      "content": "Oasis"
+    },
+    {
+      "number": 8,
+      "content": "Espejismo"
+    },
+    {
+      "number": 9,
+      "content": "Tormenta de arena"
+    },
+    {
+      "number": 10,
+      "content": "Caravana de camellos"
+    },
+    {
+      "number": 11,
+      "content": "Selva amazónica"
+    },
+    {
+      "number": 12,
+      "content": "Jungla"
+    },
+    {
+      "number": 13,
+      "content": "Bosque de niebla"
+    },
+    {
+      "number": 14,
+      "content": "Manglar"
+    },
+    {
+      "number": 15,
+      "content": "Sabana"
+    },
+    {
+      "number": 16,
+      "content": "Pradera"
+    },
+    {
+      "number": 17,
+      "content": "Estepa"
+    },
+    {
+      "number": 18,
+      "content": "Tundra"
+    },
+    {
+      "number": 19,
+      "content": "Taiga"
+    },
+    {
+      "number": 20,
+      "content": "Dehesa"
+    },
+    {
+      "number": 21,
+      "content": "Páramo"
+    },
+    {
+      "number": 22,
+      "content": "Matorral"
+    },
+    {
+      "number": 23,
+      "content": "Bosque mediterráneo"
+    },
+    {
+      "number": 24,
+      "content": "Marisma"
+    },
+    {
+      "number": 25,
+      "content": "Pantano"
+    },
+    {
+      "number": 26,
+      "content": "Turbera"
+    },
+    {
+      "number": 27,
+      "content": "Delta del río"
+    },
+    {
+      "number": 28,
+      "content": "Cañón"
+    },
+    {
+      "number": 29,
+      "content": "Desfiladero"
+    },
+    {
+      "number": 30,
+      "content": "Meseta"
+    },
+    {
+      "number": 31,
+      "content": "Altiplano"
+    },
+    {
+      "number": 32,
+      "content": "Valle"
+    },
+    {
+      "number": 33,
+      "content": "Llanura"
+    },
+    {
+      "number": 34,
+      "content": "Colina"
+    },
+    {
+      "number": 35,
+      "content": "Acantilado"
+    },
+    {
+      "number": 36,
+      "content": "Playa"
+    },
+    {
+      "number": 37,
+      "content": "Istmo"
+    },
+    {
+      "number": 38,
+      "content": "Península"
+    },
+    {
+      "number": 39,
+      "content": "Cabo"
+    },
+    {
+      "number": 40,
+      "content": "Bahía"
+    }
+  ]
+}

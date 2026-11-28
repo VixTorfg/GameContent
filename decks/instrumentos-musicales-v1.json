@@ -1,0 +1,178 @@
+{
+  "id": "instrumentos-musicales",
+  "name": "Instrumentos musicales",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Instrumentos musicales",
+  "description": "Cuerdas, viento y percusión en estado puro: describe, resume en una palabra y luego hazlo sonar solo con las manos.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#4A2B6B",
+    "colorSecondary": "#E0A82E",
+    "colorText": "#FFF6E5",
+    "emoji": "🎻"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Piano"
+    },
+    {
+      "number": 2,
+      "content": "Guitarra española"
+    },
+    {
+      "number": 3,
+      "content": "Guitarra eléctrica"
+    },
+    {
+      "number": 4,
+      "content": "Bajo eléctrico"
+    },
+    {
+      "number": 5,
+      "content": "Violín"
+    },
+    {
+      "number": 6,
+      "content": "Viola"
+    },
+    {
+      "number": 7,
+      "content": "Violonchelo"
+    },
+    {
+      "number": 8,
+      "content": "Contrabajo"
+    },
+    {
+      "number": 9,
+      "content": "Arpa"
+    },
+    {
+      "number": 10,
+      "content": "Flauta travesera"
+    },
+    {
+      "number": 11,
+      "content": "Flauta dulce"
+    },
+    {
+      "number": 12,
+      "content": "Clarinete"
+    },
+    {
+      "number": 13,
+      "content": "Oboe"
+    },
+    {
+      "number": 14,
+      "content": "Fagot"
+    },
+    {
+      "number": 15,
+      "content": "Saxofón"
+    },
+    {
+      "number": 16,
+      "content": "Trompeta"
+    },
+    {
+      "number": 17,
+      "content": "Trombón"
+    },
+    {
+      "number": 18,
+      "content": "Tuba"
+    },
+    {
+      "number": 19,
+      "content": "Trompa"
+    },
+    {
+      "number": 20,
+      "content": "Corneta"
+    },
+    {
+      "number": 21,
+      "content": "Gaita"
+    },
+    {
+      "number": 22,
+      "content": "Acordeón"
+    },
+    {
+      "number": 23,
+      "content": "Armónica"
+    },
+    {
+      "number": 24,
+      "content": "Órgano"
+    },
+    {
+      "number": 25,
+      "content": "Clavicémbalo"
+    },
+    {
+      "number": 26,
+      "content": "Batería"
+    },
+    {
+      "number": 27,
+      "content": "Bombo"
+    },
+    {
+      "number": 28,
+      "content": "Platillos"
+    },
+    {
+      "number": 29,
+      "content": "Timbales"
+    },
+    {
+      "number": 30,
+      "content": "Pandereta"
+    },
+    {
+      "number": 31,
+      "content": "Castañuelas"
+    },
+    {
+      "number": 32,
+      "content": "Triángulo"
+    },
+    {
+      "number": 33,
+      "content": "Maracas"
+    },
+    {
+      "number": 34,
+      "content": "Bongos"
+    },
+    {
+      "number": 35,
+      "content": "Djembé"
+    },
+    {
+      "number": 36,
+      "content": "Xilófono"
+    },
+    {
+      "number": 37,
+      "content": "Marimba"
+    },
+    {
+      "number": 38,
+      "content": "Vibráfono"
+    },
+    {
+      "number": 39,
+      "content": "Campana"
+    },
+    {
+      "number": 40,
+      "content": "Gong"
+    }
+  ]
+}

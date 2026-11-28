@@ -1,0 +1,178 @@
+{
+  "id": "series-de-television",
+  "name": "Series de televisión",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Series de televisión",
+  "description": "Del sofá al escenario: títulos que han marcado generaciones de sobremesas y maratones nocturnos. ¿Sabrás hacer adivinar tu serie favorita sin decir su nombre?",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#2E1A47",
+    "colorSecondary": "#F2C14E",
+    "colorText": "#FFFFFF",
+    "emoji": "📺"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Juego de Tronos"
+    },
+    {
+      "number": 2,
+      "content": "Breaking Bad"
+    },
+    {
+      "number": 3,
+      "content": "La casa de papel"
+    },
+    {
+      "number": 4,
+      "content": "Friends"
+    },
+    {
+      "number": 5,
+      "content": "Los Serrano"
+    },
+    {
+      "number": 6,
+      "content": "Aquí no hay quien viva"
+    },
+    {
+      "number": 7,
+      "content": "La que se avecina"
+    },
+    {
+      "number": 8,
+      "content": "Cuéntame cómo pasó"
+    },
+    {
+      "number": 9,
+      "content": "Médico de familia"
+    },
+    {
+      "number": 10,
+      "content": "Farmacia de guardia"
+    },
+    {
+      "number": 11,
+      "content": "Verano azul"
+    },
+    {
+      "number": 12,
+      "content": "Curro Jiménez"
+    },
+    {
+      "number": 13,
+      "content": "Hospital Central"
+    },
+    {
+      "number": 14,
+      "content": "Águila Roja"
+    },
+    {
+      "number": 15,
+      "content": "El Ministerio del Tiempo"
+    },
+    {
+      "number": 16,
+      "content": "Élite"
+    },
+    {
+      "number": 17,
+      "content": "Paquita Salas"
+    },
+    {
+      "number": 18,
+      "content": "Stranger Things"
+    },
+    {
+      "number": 19,
+      "content": "The Walking Dead"
+    },
+    {
+      "number": 20,
+      "content": "Perdidos"
+    },
+    {
+      "number": 21,
+      "content": "Prison Break"
+    },
+    {
+      "number": 22,
+      "content": "CSI"
+    },
+    {
+      "number": 23,
+      "content": "House"
+    },
+    {
+      "number": 24,
+      "content": "Urgencias"
+    },
+    {
+      "number": 25,
+      "content": "Anatomía de Grey"
+    },
+    {
+      "number": 26,
+      "content": "Los Soprano"
+    },
+    {
+      "number": 27,
+      "content": "The Wire"
+    },
+    {
+      "number": 28,
+      "content": "Mad Men"
+    },
+    {
+      "number": 29,
+      "content": "Dexter"
+    },
+    {
+      "number": 30,
+      "content": "Narcos"
+    },
+    {
+      "number": 31,
+      "content": "Peaky Blinders"
+    },
+    {
+      "number": 32,
+      "content": "Black Mirror"
+    },
+    {
+      "number": 33,
+      "content": "The Crown"
+    },
+    {
+      "number": 34,
+      "content": "Vikingos"
+    },
+    {
+      "number": 35,
+      "content": "Sherlock"
+    },
+    {
+      "number": 36,
+      "content": "Doctor Who"
+    },
+    {
+      "number": 37,
+      "content": "Expediente X"
+    },
+    {
+      "number": 38,
+      "content": "Twin Peaks"
+    },
+    {
+      "number": 39,
+      "content": "Chernobyl"
+    },
+    {
+      "number": 40,
+      "content": "El juego del calamar"
+    }
+  ]
+}

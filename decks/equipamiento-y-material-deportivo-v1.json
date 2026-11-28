@@ -1,0 +1,178 @@
+{
+  "id": "equipamiento-y-material-deportivo",
+  "name": "Equipamiento y material deportivo",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Equipamiento y material deportivo",
+  "description": "Del silbato a los guantes de boxeo: vacía la bolsa de deporte y haz que tu equipo adivine cada objeto antes de que suene el cronómetro.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B5E20",
+    "colorSecondary": "#FFC107",
+    "colorText": "#FFFFFF",
+    "emoji": "🏅"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Balón de fútbol"
+    },
+    {
+      "number": 2,
+      "content": "Botas de fútbol"
+    },
+    {
+      "number": 3,
+      "content": "Espinilleras"
+    },
+    {
+      "number": 4,
+      "content": "Guantes de portero"
+    },
+    {
+      "number": 5,
+      "content": "Brazalete de capitán"
+    },
+    {
+      "number": 6,
+      "content": "Peto de entrenamiento"
+    },
+    {
+      "number": 7,
+      "content": "Conos de entrenamiento"
+    },
+    {
+      "number": 8,
+      "content": "Balón de baloncesto"
+    },
+    {
+      "number": 9,
+      "content": "Canasta de baloncesto"
+    },
+    {
+      "number": 10,
+      "content": "Zapatillas de running"
+    },
+    {
+      "number": 11,
+      "content": "Dorsal"
+    },
+    {
+      "number": 12,
+      "content": "Cronómetro"
+    },
+    {
+      "number": 13,
+      "content": "Silbato"
+    },
+    {
+      "number": 14,
+      "content": "Tacos de salida"
+    },
+    {
+      "number": 15,
+      "content": "Mancuernas"
+    },
+    {
+      "number": 16,
+      "content": "Barra de pesas"
+    },
+    {
+      "number": 17,
+      "content": "Cinta de correr"
+    },
+    {
+      "number": 18,
+      "content": "Bicicleta estática"
+    },
+    {
+      "number": 19,
+      "content": "Comba"
+    },
+    {
+      "number": 20,
+      "content": "Esterilla de yoga"
+    },
+    {
+      "number": 21,
+      "content": "Gomas elásticas"
+    },
+    {
+      "number": 22,
+      "content": "Guantes de boxeo"
+    },
+    {
+      "number": 23,
+      "content": "Saco de boxeo"
+    },
+    {
+      "number": 24,
+      "content": "Ring de boxeo"
+    },
+    {
+      "number": 25,
+      "content": "Kimono"
+    },
+    {
+      "number": 26,
+      "content": "Cinturón negro"
+    },
+    {
+      "number": 27,
+      "content": "Tatami"
+    },
+    {
+      "number": 28,
+      "content": "Casco de ciclista"
+    },
+    {
+      "number": 29,
+      "content": "Bicicleta de carretera"
+    },
+    {
+      "number": 30,
+      "content": "Maillot"
+    },
+    {
+      "number": 31,
+      "content": "Bomba de aire"
+    },
+    {
+      "number": 32,
+      "content": "Gafas de natación"
+    },
+    {
+      "number": 33,
+      "content": "Gorro de natación"
+    },
+    {
+      "number": 34,
+      "content": "Bañador"
+    },
+    {
+      "number": 35,
+      "content": "Flotador"
+    },
+    {
+      "number": 36,
+      "content": "Aletas"
+    },
+    {
+      "number": 37,
+      "content": "Tubo de buceo"
+    },
+    {
+      "number": 38,
+      "content": "Botella de buceo"
+    },
+    {
+      "number": 39,
+      "content": "Traje de neopreno"
+    },
+    {
+      "number": 40,
+      "content": "Tabla de surf"
+    }
+  ]
+}

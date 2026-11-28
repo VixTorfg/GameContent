@@ -1,0 +1,178 @@
+{
+  "id": "pop-internacional",
+  "name": "Pop internacional",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Pop internacional",
+  "description": "Estrellas, himnos y coreografías que todo el mundo ha cantado alguna vez: sube al escenario y haz que tu equipo lo adivine antes de que acabe la canción.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#E91E8C",
+    "colorSecondary": "#2B1A4A",
+    "colorText": "#FFFFFF",
+    "emoji": "🎤"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Michael Jackson"
+    },
+    {
+      "number": 2,
+      "content": "Madonna"
+    },
+    {
+      "number": 3,
+      "content": "Prince"
+    },
+    {
+      "number": 4,
+      "content": "Elvis Presley"
+    },
+    {
+      "number": 5,
+      "content": "Freddie Mercury"
+    },
+    {
+      "number": 6,
+      "content": "David Bowie"
+    },
+    {
+      "number": 7,
+      "content": "Elton John"
+    },
+    {
+      "number": 8,
+      "content": "Whitney Houston"
+    },
+    {
+      "number": 9,
+      "content": "Tina Turner"
+    },
+    {
+      "number": 10,
+      "content": "Cher"
+    },
+    {
+      "number": 11,
+      "content": "Stevie Wonder"
+    },
+    {
+      "number": 12,
+      "content": "George Michael"
+    },
+    {
+      "number": 13,
+      "content": "Amy Winehouse"
+    },
+    {
+      "number": 14,
+      "content": "Lady Gaga"
+    },
+    {
+      "number": 15,
+      "content": "Beyoncé"
+    },
+    {
+      "number": 16,
+      "content": "Britney Spears"
+    },
+    {
+      "number": 17,
+      "content": "Rihanna"
+    },
+    {
+      "number": 18,
+      "content": "Taylor Swift"
+    },
+    {
+      "number": 19,
+      "content": "Adele"
+    },
+    {
+      "number": 20,
+      "content": "Shakira"
+    },
+    {
+      "number": 21,
+      "content": "Katy Perry"
+    },
+    {
+      "number": 22,
+      "content": "Justin Bieber"
+    },
+    {
+      "number": 23,
+      "content": "Ed Sheeran"
+    },
+    {
+      "number": 24,
+      "content": "Bruno Mars"
+    },
+    {
+      "number": 25,
+      "content": "Dua Lipa"
+    },
+    {
+      "number": 26,
+      "content": "Billie Eilish"
+    },
+    {
+      "number": 27,
+      "content": "Ariana Grande"
+    },
+    {
+      "number": 28,
+      "content": "The Weeknd"
+    },
+    {
+      "number": 29,
+      "content": "Harry Styles"
+    },
+    {
+      "number": 30,
+      "content": "Miley Cyrus"
+    },
+    {
+      "number": 31,
+      "content": "Lana Del Rey"
+    },
+    {
+      "number": 32,
+      "content": "Jennifer Lopez"
+    },
+    {
+      "number": 33,
+      "content": "The Beatles"
+    },
+    {
+      "number": 34,
+      "content": "ABBA"
+    },
+    {
+      "number": 35,
+      "content": "Spice Girls"
+    },
+    {
+      "number": 36,
+      "content": "Backstreet Boys"
+    },
+    {
+      "number": 37,
+      "content": "One Direction"
+    },
+    {
+      "number": 38,
+      "content": "Bee Gees"
+    },
+    {
+      "number": 39,
+      "content": "Coldplay"
+    },
+    {
+      "number": 40,
+      "content": "BTS"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "piratas-y-corsarios",
+  "name": "Piratas y corsarios",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Piratas y corsarios",
+  "description": "Iza la bandera negra y afila el ingenio: tesoros, abordajes y leyendas del mar en un mazo para tripulaciones sin miedo.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B2A41",
+    "colorSecondary": "#C8A24A",
+    "colorText": "#F7ECD2",
+    "emoji": "🏴‍☠️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Pirata"
+    },
+    {
+      "number": 2,
+      "content": "Corsario"
+    },
+    {
+      "number": 3,
+      "content": "Bucanero"
+    },
+    {
+      "number": 4,
+      "content": "Filibustero"
+    },
+    {
+      "number": 5,
+      "content": "Barbanegra"
+    },
+    {
+      "number": 6,
+      "content": "Francis Drake"
+    },
+    {
+      "number": 7,
+      "content": "Henry Morgan"
+    },
+    {
+      "number": 8,
+      "content": "Anne Bonny"
+    },
+    {
+      "number": 9,
+      "content": "Mary Read"
+    },
+    {
+      "number": 10,
+      "content": "Long John Silver"
+    },
+    {
+      "number": 11,
+      "content": "La isla del tesoro"
+    },
+    {
+      "number": 12,
+      "content": "Holandés Errante"
+    },
+    {
+      "number": 13,
+      "content": "Barco fantasma"
+    },
+    {
+      "number": 14,
+      "content": "Galeón"
+    },
+    {
+      "number": 15,
+      "content": "Fragata"
+    },
+    {
+      "number": 16,
+      "content": "Bandera pirata"
+    },
+    {
+      "number": 17,
+      "content": "Calavera y huesos"
+    },
+    {
+      "number": 18,
+      "content": "Parche en el ojo"
+    },
+    {
+      "number": 19,
+      "content": "Pata de palo"
+    },
+    {
+      "number": 20,
+      "content": "Loro en el hombro"
+    },
+    {
+      "number": 21,
+      "content": "Sombrero de tricornio"
+    },
+    {
+      "number": 22,
+      "content": "Catalejo"
+    },
+    {
+      "number": 23,
+      "content": "Sextante"
+    },
+    {
+      "number": 24,
+      "content": "Carta náutica"
+    },
+    {
+      "number": 25,
+      "content": "Mapa del tesoro"
+    },
+    {
+      "number": 26,
+      "content": "Cofre del tesoro"
+    },
+    {
+      "number": 27,
+      "content": "Tesoro enterrado"
+    },
+    {
+      "number": 28,
+      "content": "Doblón de oro"
+    },
+    {
+      "number": 29,
+      "content": "Botín"
+    },
+    {
+      "number": 30,
+      "content": "Ron"
+    },
+    {
+      "number": 31,
+      "content": "Barril de pólvora"
+    },
+    {
+      "number": 32,
+      "content": "Bala de cañón"
+    },
+    {
+      "number": 33,
+      "content": "Sable"
+    },
+    {
+      "number": 34,
+      "content": "Trabuco"
+    },
+    {
+      "number": 35,
+      "content": "Timón"
+    },
+    {
+      "number": 36,
+      "content": "Ancla"
+    },
+    {
+      "number": 37,
+      "content": "Palo mayor"
+    },
+    {
+      "number": 38,
+      "content": "Cofa"
+    },
+    {
+      "number": 39,
+      "content": "Nudo marinero"
+    },
+    {
+      "number": 40,
+      "content": "Caminar por la tabla"
+    }
+  ]
+}

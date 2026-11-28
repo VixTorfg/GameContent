@@ -1,0 +1,178 @@
+{
+  "id": "escultura",
+  "name": "Escultura",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Escultura",
+  "description": "Del mármol al bronce: cincela con palabras, con una sola pista y con mímica todo lo que da forma al mundo de la escultura.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#5A5147",
+    "colorSecondary": "#C9A227",
+    "colorText": "#F7F2E7",
+    "emoji": "🗿"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Mármol"
+    },
+    {
+      "number": 2,
+      "content": "Mármol de Carrara"
+    },
+    {
+      "number": 3,
+      "content": "Bronce"
+    },
+    {
+      "number": 4,
+      "content": "Arcilla"
+    },
+    {
+      "number": 5,
+      "content": "Escayola"
+    },
+    {
+      "number": 6,
+      "content": "Granito"
+    },
+    {
+      "number": 7,
+      "content": "Alabastro"
+    },
+    {
+      "number": 8,
+      "content": "Madera tallada"
+    },
+    {
+      "number": 9,
+      "content": "Hierro forjado"
+    },
+    {
+      "number": 10,
+      "content": "Acero inoxidable"
+    },
+    {
+      "number": 11,
+      "content": "Marfil"
+    },
+    {
+      "number": 12,
+      "content": "Cera perdida"
+    },
+    {
+      "number": 13,
+      "content": "Fundición"
+    },
+    {
+      "number": 14,
+      "content": "Molde"
+    },
+    {
+      "number": 15,
+      "content": "Modelado"
+    },
+    {
+      "number": 16,
+      "content": "Tallado en piedra"
+    },
+    {
+      "number": 17,
+      "content": "Soldadura"
+    },
+    {
+      "number": 18,
+      "content": "Pátina"
+    },
+    {
+      "number": 19,
+      "content": "Gubia"
+    },
+    {
+      "number": 20,
+      "content": "Mazo de madera"
+    },
+    {
+      "number": 21,
+      "content": "Maqueta"
+    },
+    {
+      "number": 22,
+      "content": "Peana"
+    },
+    {
+      "number": 23,
+      "content": "Cantera"
+    },
+    {
+      "number": 24,
+      "content": "Busto"
+    },
+    {
+      "number": 25,
+      "content": "Torso"
+    },
+    {
+      "number": 26,
+      "content": "Estatua ecuestre"
+    },
+    {
+      "number": 27,
+      "content": "Bajorrelieve"
+    },
+    {
+      "number": 28,
+      "content": "Altorrelieve"
+    },
+    {
+      "number": 29,
+      "content": "Friso"
+    },
+    {
+      "number": 30,
+      "content": "Cariátide"
+    },
+    {
+      "number": 31,
+      "content": "Tótem"
+    },
+    {
+      "number": 32,
+      "content": "Escultura de hielo"
+    },
+    {
+      "number": 33,
+      "content": "Escultura de arena"
+    },
+    {
+      "number": 34,
+      "content": "Figura de cera"
+    },
+    {
+      "number": 35,
+      "content": "Estatua yacente"
+    },
+    {
+      "number": 36,
+      "content": "Mausoleo"
+    },
+    {
+      "number": 37,
+      "content": "Auguste Rodin"
+    },
+    {
+      "number": 38,
+      "content": "Camille Claudel"
+    },
+    {
+      "number": 39,
+      "content": "Bernini"
+    },
+    {
+      "number": 40,
+      "content": "Antonio Canova"
+    }
+  ]
+}

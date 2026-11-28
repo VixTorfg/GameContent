@@ -1,0 +1,178 @@
+{
+  "id": "obras-de-arte-celebres",
+  "name": "Obras de arte célebres",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Obras de arte célebres",
+  "description": "Lienzos, mármoles y grafitis que todo el mundo ha visto alguna vez: descríbelos, resúmelos en una palabra y atrévete a posar como ellos.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1F3A5F",
+    "colorSecondary": "#C9A227",
+    "colorText": "#FFF8E7",
+    "emoji": "🖼️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Guernica"
+    },
+    {
+      "number": 2,
+      "content": "El grito"
+    },
+    {
+      "number": 3,
+      "content": "La noche estrellada"
+    },
+    {
+      "number": 4,
+      "content": "Los girasoles de Van Gogh"
+    },
+    {
+      "number": 5,
+      "content": "Los comedores de patatas"
+    },
+    {
+      "number": 6,
+      "content": "La habitación de Arlés"
+    },
+    {
+      "number": 7,
+      "content": "La persistencia de la memoria"
+    },
+    {
+      "number": 8,
+      "content": "Cristo de San Juan de la Cruz"
+    },
+    {
+      "number": 9,
+      "content": "El beso de Klimt"
+    },
+    {
+      "number": 10,
+      "content": "El beso de Rodin"
+    },
+    {
+      "number": 11,
+      "content": "El pensador"
+    },
+    {
+      "number": 12,
+      "content": "La joven de la perla"
+    },
+    {
+      "number": 13,
+      "content": "La lechera de Vermeer"
+    },
+    {
+      "number": 14,
+      "content": "La ronda de noche"
+    },
+    {
+      "number": 15,
+      "content": "El matrimonio Arnolfini"
+    },
+    {
+      "number": 16,
+      "content": "El jardín de las delicias"
+    },
+    {
+      "number": 17,
+      "content": "La torre de Babel"
+    },
+    {
+      "number": 18,
+      "content": "Los fusilamientos del 3 de mayo"
+    },
+    {
+      "number": 19,
+      "content": "La maja desnuda"
+    },
+    {
+      "number": 20,
+      "content": "La maja vestida"
+    },
+    {
+      "number": 21,
+      "content": "Saturno devorando a su hijo"
+    },
+    {
+      "number": 22,
+      "content": "El perro semihundido"
+    },
+    {
+      "number": 23,
+      "content": "El entierro del señor de Orgaz"
+    },
+    {
+      "number": 24,
+      "content": "El caballero de la mano en el pecho"
+    },
+    {
+      "number": 25,
+      "content": "La rendición de Breda"
+    },
+    {
+      "number": 26,
+      "content": "La Venus del espejo"
+    },
+    {
+      "number": 27,
+      "content": "La primavera de Botticelli"
+    },
+    {
+      "number": 28,
+      "content": "El Moisés de Miguel Ángel"
+    },
+    {
+      "number": 29,
+      "content": "Venus de Milo"
+    },
+    {
+      "number": 30,
+      "content": "Victoria de Samotracia"
+    },
+    {
+      "number": 31,
+      "content": "Discóbolo"
+    },
+    {
+      "number": 32,
+      "content": "Laocoonte"
+    },
+    {
+      "number": 33,
+      "content": "Guerreros de terracota"
+    },
+    {
+      "number": 34,
+      "content": "El éxtasis de Santa Teresa"
+    },
+    {
+      "number": 35,
+      "content": "La balsa de la Medusa"
+    },
+    {
+      "number": 36,
+      "content": "La libertad guiando al pueblo"
+    },
+    {
+      "number": 37,
+      "content": "La muerte de Marat"
+    },
+    {
+      "number": 38,
+      "content": "La coronación de Napoleón"
+    },
+    {
+      "number": 39,
+      "content": "Las tres gracias"
+    },
+    {
+      "number": 40,
+      "content": "El almuerzo campestre"
+    }
+  ]
+}

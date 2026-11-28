@@ -1,0 +1,178 @@
+{
+  "id": "espacio-y-astronomia",
+  "name": "Espacio y astronomía",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Espacio y astronomía",
+  "description": "Del despegue al agujero negro: describe, resume en una palabra y mímica el universo entero sin salir del salón.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#0B1B3F",
+    "colorSecondary": "#F2A93B",
+    "colorText": "#FFFFFF",
+    "emoji": "🪐"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Sol"
+    },
+    {
+      "number": 2,
+      "content": "Luna"
+    },
+    {
+      "number": 3,
+      "content": "Tierra"
+    },
+    {
+      "number": 4,
+      "content": "Mercurio"
+    },
+    {
+      "number": 5,
+      "content": "Venus"
+    },
+    {
+      "number": 6,
+      "content": "Marte"
+    },
+    {
+      "number": 7,
+      "content": "Júpiter"
+    },
+    {
+      "number": 8,
+      "content": "Saturno"
+    },
+    {
+      "number": 9,
+      "content": "Urano"
+    },
+    {
+      "number": 10,
+      "content": "Neptuno"
+    },
+    {
+      "number": 11,
+      "content": "Plutón"
+    },
+    {
+      "number": 12,
+      "content": "Sistema solar"
+    },
+    {
+      "number": 13,
+      "content": "Universo"
+    },
+    {
+      "number": 14,
+      "content": "Galaxia"
+    },
+    {
+      "number": 15,
+      "content": "Vía Láctea"
+    },
+    {
+      "number": 16,
+      "content": "Estrella"
+    },
+    {
+      "number": 17,
+      "content": "Estrella polar"
+    },
+    {
+      "number": 18,
+      "content": "Constelación"
+    },
+    {
+      "number": 19,
+      "content": "Osa Mayor"
+    },
+    {
+      "number": 20,
+      "content": "Nebulosa"
+    },
+    {
+      "number": 21,
+      "content": "Supernova"
+    },
+    {
+      "number": 22,
+      "content": "Agujero negro"
+    },
+    {
+      "number": 23,
+      "content": "Big Bang"
+    },
+    {
+      "number": 24,
+      "content": "Materia oscura"
+    },
+    {
+      "number": 25,
+      "content": "Año luz"
+    },
+    {
+      "number": 26,
+      "content": "Órbita"
+    },
+    {
+      "number": 27,
+      "content": "Gravedad"
+    },
+    {
+      "number": 28,
+      "content": "Ingravidez"
+    },
+    {
+      "number": 29,
+      "content": "Eclipse solar"
+    },
+    {
+      "number": 30,
+      "content": "Luna llena"
+    },
+    {
+      "number": 31,
+      "content": "Cráter lunar"
+    },
+    {
+      "number": 32,
+      "content": "Anillos de Saturno"
+    },
+    {
+      "number": 33,
+      "content": "Cometa"
+    },
+    {
+      "number": 34,
+      "content": "Meteorito"
+    },
+    {
+      "number": 35,
+      "content": "Asteroide"
+    },
+    {
+      "number": 36,
+      "content": "Lluvia de estrellas"
+    },
+    {
+      "number": 37,
+      "content": "Aurora boreal"
+    },
+    {
+      "number": 38,
+      "content": "Telescopio"
+    },
+    {
+      "number": 39,
+      "content": "Observatorio"
+    },
+    {
+      "number": 40,
+      "content": "Cohete"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "quimica-y-tabla-periodica",
+  "name": "Química y tabla periódica",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Química y tabla periódica",
+  "description": "Del átomo al matraz: elementos, reacciones y cacharros de laboratorio para describir, resumir en una palabra y acabar haciendo mímica de una explosión.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#0E5C63",
+    "colorSecondary": "#F2B541",
+    "colorText": "#FFFFFF",
+    "emoji": "⚗️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Tabla periódica"
+    },
+    {
+      "number": 2,
+      "content": "Átomo"
+    },
+    {
+      "number": 3,
+      "content": "Molécula"
+    },
+    {
+      "number": 4,
+      "content": "Electrón"
+    },
+    {
+      "number": 5,
+      "content": "Protón"
+    },
+    {
+      "number": 6,
+      "content": "Neutrón"
+    },
+    {
+      "number": 7,
+      "content": "Enlace químico"
+    },
+    {
+      "number": 8,
+      "content": "Isótopo"
+    },
+    {
+      "number": 9,
+      "content": "Gas noble"
+    },
+    {
+      "number": 10,
+      "content": "Aleación"
+    },
+    {
+      "number": 11,
+      "content": "Reacción química"
+    },
+    {
+      "number": 12,
+      "content": "Ácido"
+    },
+    {
+      "number": 13,
+      "content": "Escala de pH"
+    },
+    {
+      "number": 14,
+      "content": "Papel tornasol"
+    },
+    {
+      "number": 15,
+      "content": "Oxidación"
+    },
+    {
+      "number": 16,
+      "content": "Combustión"
+    },
+    {
+      "number": 17,
+      "content": "Explosión"
+    },
+    {
+      "number": 18,
+      "content": "Destilación"
+    },
+    {
+      "number": 19,
+      "content": "Sublimación"
+    },
+    {
+      "number": 20,
+      "content": "Hidrógeno"
+    },
+    {
+      "number": 21,
+      "content": "Helio"
+    },
+    {
+      "number": 22,
+      "content": "Oxígeno"
+    },
+    {
+      "number": 23,
+      "content": "Carbono"
+    },
+    {
+      "number": 24,
+      "content": "Nitrógeno"
+    },
+    {
+      "number": 25,
+      "content": "Oro"
+    },
+    {
+      "number": 26,
+      "content": "Plata"
+    },
+    {
+      "number": 27,
+      "content": "Cobre"
+    },
+    {
+      "number": 28,
+      "content": "Hierro"
+    },
+    {
+      "number": 29,
+      "content": "Aluminio"
+    },
+    {
+      "number": 30,
+      "content": "Plomo"
+    },
+    {
+      "number": 31,
+      "content": "Zinc"
+    },
+    {
+      "number": 32,
+      "content": "Sodio"
+    },
+    {
+      "number": 33,
+      "content": "Potasio"
+    },
+    {
+      "number": 34,
+      "content": "Calcio"
+    },
+    {
+      "number": 35,
+      "content": "Magnesio"
+    },
+    {
+      "number": 36,
+      "content": "Azufre"
+    },
+    {
+      "number": 37,
+      "content": "Cloro"
+    },
+    {
+      "number": 38,
+      "content": "Yodo"
+    },
+    {
+      "number": 39,
+      "content": "Neón"
+    },
+    {
+      "number": 40,
+      "content": "Uranio"
+    }
+  ]
+}

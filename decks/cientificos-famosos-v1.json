@@ -1,0 +1,178 @@
+{
+  "id": "cientificos-famosos",
+  "name": "Científicos famosos",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Científicos famosos",
+  "description": "De Einstein a Marie Curie: mentes que cambiaron el mundo y que ahora tendrás que explicar con una sola palabra... o con mímica.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#0F4C5C",
+    "colorSecondary": "#FFB703",
+    "colorText": "#F2F7F5",
+    "emoji": "🔬"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Albert Einstein"
+    },
+    {
+      "number": 2,
+      "content": "Marie Curie"
+    },
+    {
+      "number": 3,
+      "content": "Charles Darwin"
+    },
+    {
+      "number": 4,
+      "content": "Stephen Hawking"
+    },
+    {
+      "number": 5,
+      "content": "Nikola Tesla"
+    },
+    {
+      "number": 6,
+      "content": "Thomas Edison"
+    },
+    {
+      "number": 7,
+      "content": "Alexander Fleming"
+    },
+    {
+      "number": 8,
+      "content": "Louis Pasteur"
+    },
+    {
+      "number": 9,
+      "content": "Arquímedes"
+    },
+    {
+      "number": 10,
+      "content": "Pitágoras"
+    },
+    {
+      "number": 11,
+      "content": "Aristóteles"
+    },
+    {
+      "number": 12,
+      "content": "Hipócrates"
+    },
+    {
+      "number": 13,
+      "content": "Leonardo da Vinci"
+    },
+    {
+      "number": 14,
+      "content": "Gregor Mendel"
+    },
+    {
+      "number": 15,
+      "content": "Dmitri Mendeléyev"
+    },
+    {
+      "number": 16,
+      "content": "Antoine Lavoisier"
+    },
+    {
+      "number": 17,
+      "content": "Michael Faraday"
+    },
+    {
+      "number": 18,
+      "content": "James Watt"
+    },
+    {
+      "number": 19,
+      "content": "Alfred Nobel"
+    },
+    {
+      "number": 20,
+      "content": "Alexander Graham Bell"
+    },
+    {
+      "number": 21,
+      "content": "Guglielmo Marconi"
+    },
+    {
+      "number": 22,
+      "content": "Wilhelm Röntgen"
+    },
+    {
+      "number": 23,
+      "content": "Niels Bohr"
+    },
+    {
+      "number": 24,
+      "content": "Max Planck"
+    },
+    {
+      "number": 25,
+      "content": "Erwin Schrödinger"
+    },
+    {
+      "number": 26,
+      "content": "Richard Feynman"
+    },
+    {
+      "number": 27,
+      "content": "Robert Oppenheimer"
+    },
+    {
+      "number": 28,
+      "content": "Enrico Fermi"
+    },
+    {
+      "number": 29,
+      "content": "Werner Heisenberg"
+    },
+    {
+      "number": 30,
+      "content": "Ada Lovelace"
+    },
+    {
+      "number": 31,
+      "content": "Alan Turing"
+    },
+    {
+      "number": 32,
+      "content": "Rosalind Franklin"
+    },
+    {
+      "number": 33,
+      "content": "Jane Goodall"
+    },
+    {
+      "number": 34,
+      "content": "Carl Sagan"
+    },
+    {
+      "number": 35,
+      "content": "Santiago Ramón y Cajal"
+    },
+    {
+      "number": 36,
+      "content": "Severo Ochoa"
+    },
+    {
+      "number": 37,
+      "content": "Margarita Salas"
+    },
+    {
+      "number": 38,
+      "content": "Edward Jenner"
+    },
+    {
+      "number": 39,
+      "content": "Sigmund Freud"
+    },
+    {
+      "number": 40,
+      "content": "Iván Pávlov"
+    }
+  ]
+}

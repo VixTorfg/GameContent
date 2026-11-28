@@ -1,0 +1,178 @@
+{
+  "id": "monumentos-y-lugares-emblematicos",
+  "name": "Monumentos y lugares emblemáticos",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Monumentos y lugares emblemáticos",
+  "description": "Da la vuelta al mundo sin salir del salón: torres inclinadas, pirámides y cataratas que tendrás que describir, resumir en una palabra y hasta dibujar en el aire.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1F4E6B",
+    "colorSecondary": "#E3B04B",
+    "colorText": "#FFFFFF",
+    "emoji": "🗽"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Torre Eiffel"
+    },
+    {
+      "number": 2,
+      "content": "Museo del Louvre"
+    },
+    {
+      "number": 3,
+      "content": "Catedral de Notre Dame"
+    },
+    {
+      "number": 4,
+      "content": "Arco de Triunfo"
+    },
+    {
+      "number": 5,
+      "content": "Monte Saint-Michel"
+    },
+    {
+      "number": 6,
+      "content": "Coliseo romano"
+    },
+    {
+      "number": 7,
+      "content": "Torre de Pisa"
+    },
+    {
+      "number": 8,
+      "content": "Fontana de Trevi"
+    },
+    {
+      "number": 9,
+      "content": "Basílica de San Pedro"
+    },
+    {
+      "number": 10,
+      "content": "Canales de Venecia"
+    },
+    {
+      "number": 11,
+      "content": "Sagrada Familia"
+    },
+    {
+      "number": 12,
+      "content": "Alhambra"
+    },
+    {
+      "number": 13,
+      "content": "Mezquita de Córdoba"
+    },
+    {
+      "number": 14,
+      "content": "Acueducto de Segovia"
+    },
+    {
+      "number": 15,
+      "content": "Catedral de Santiago"
+    },
+    {
+      "number": 16,
+      "content": "Giralda"
+    },
+    {
+      "number": 17,
+      "content": "Puerta de Alcalá"
+    },
+    {
+      "number": 18,
+      "content": "Museo Guggenheim"
+    },
+    {
+      "number": 19,
+      "content": "Torre de Belém"
+    },
+    {
+      "number": 20,
+      "content": "Big Ben"
+    },
+    {
+      "number": 21,
+      "content": "Stonehenge"
+    },
+    {
+      "number": 22,
+      "content": "Torre de Londres"
+    },
+    {
+      "number": 23,
+      "content": "Partenón"
+    },
+    {
+      "number": 24,
+      "content": "Puerta de Brandeburgo"
+    },
+    {
+      "number": 25,
+      "content": "Muro de Berlín"
+    },
+    {
+      "number": 26,
+      "content": "Castillo de Neuschwanstein"
+    },
+    {
+      "number": 27,
+      "content": "Kremlin"
+    },
+    {
+      "number": 28,
+      "content": "Estatua de la Libertad"
+    },
+    {
+      "number": 29,
+      "content": "Empire State"
+    },
+    {
+      "number": 30,
+      "content": "Casa Blanca"
+    },
+    {
+      "number": 31,
+      "content": "Monte Rushmore"
+    },
+    {
+      "number": 32,
+      "content": "Puente Golden Gate"
+    },
+    {
+      "number": 33,
+      "content": "Gran Cañón"
+    },
+    {
+      "number": 34,
+      "content": "Cataratas del Niágara"
+    },
+    {
+      "number": 35,
+      "content": "Chichén Itzá"
+    },
+    {
+      "number": 36,
+      "content": "Machu Picchu"
+    },
+    {
+      "number": 37,
+      "content": "Cristo Redentor"
+    },
+    {
+      "number": 38,
+      "content": "Isla de Pascua"
+    },
+    {
+      "number": 39,
+      "content": "Pirámides de Guiza"
+    },
+    {
+      "number": 40,
+      "content": "Templo de Abu Simbel"
+    }
+  ]
+}

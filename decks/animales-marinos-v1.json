@@ -1,0 +1,178 @@
+{
+  "id": "animales-marinos",
+  "name": "Animales marinos",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Animales marinos",
+  "description": "Del delfín al pez globo: sumérgete y haz que tu equipo adivine lo que nada, flota y repta en el fondo del mar.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#0A4D68",
+    "colorSecondary": "#4ECDC4",
+    "colorText": "#F2FBFF",
+    "emoji": "🐙"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Delfín"
+    },
+    {
+      "number": 2,
+      "content": "Ballena azul"
+    },
+    {
+      "number": 3,
+      "content": "Tiburón blanco"
+    },
+    {
+      "number": 4,
+      "content": "Orca"
+    },
+    {
+      "number": 5,
+      "content": "Cachalote"
+    },
+    {
+      "number": 6,
+      "content": "Narval"
+    },
+    {
+      "number": 7,
+      "content": "Pulpo"
+    },
+    {
+      "number": 8,
+      "content": "Calamar gigante"
+    },
+    {
+      "number": 9,
+      "content": "Nautilo"
+    },
+    {
+      "number": 10,
+      "content": "Medusa"
+    },
+    {
+      "number": 11,
+      "content": "Estrella de mar"
+    },
+    {
+      "number": 12,
+      "content": "Erizo de mar"
+    },
+    {
+      "number": 13,
+      "content": "Pepino de mar"
+    },
+    {
+      "number": 14,
+      "content": "Caballito de mar"
+    },
+    {
+      "number": 15,
+      "content": "Tortuga marina"
+    },
+    {
+      "number": 16,
+      "content": "Foca"
+    },
+    {
+      "number": 17,
+      "content": "León marino"
+    },
+    {
+      "number": 18,
+      "content": "Morsa"
+    },
+    {
+      "number": 19,
+      "content": "Manatí"
+    },
+    {
+      "number": 20,
+      "content": "Nutria marina"
+    },
+    {
+      "number": 21,
+      "content": "Pingüino emperador"
+    },
+    {
+      "number": 22,
+      "content": "Cangrejo"
+    },
+    {
+      "number": 23,
+      "content": "Langosta"
+    },
+    {
+      "number": 24,
+      "content": "Camarón"
+    },
+    {
+      "number": 25,
+      "content": "Percebe"
+    },
+    {
+      "number": 26,
+      "content": "Mejillón"
+    },
+    {
+      "number": 27,
+      "content": "Ostra"
+    },
+    {
+      "number": 28,
+      "content": "Vieira"
+    },
+    {
+      "number": 29,
+      "content": "Coral"
+    },
+    {
+      "number": 30,
+      "content": "Anémona de mar"
+    },
+    {
+      "number": 31,
+      "content": "Esponja marina"
+    },
+    {
+      "number": 32,
+      "content": "Anguila"
+    },
+    {
+      "number": 33,
+      "content": "Morena"
+    },
+    {
+      "number": 34,
+      "content": "Pez payaso"
+    },
+    {
+      "number": 35,
+      "content": "Pez globo"
+    },
+    {
+      "number": 36,
+      "content": "Pez espada"
+    },
+    {
+      "number": 37,
+      "content": "Pez martillo"
+    },
+    {
+      "number": 38,
+      "content": "Raya"
+    },
+    {
+      "number": 39,
+      "content": "Pez luna"
+    },
+    {
+      "number": 40,
+      "content": "Atún"
+    }
+  ]
+}

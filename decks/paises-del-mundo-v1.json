@@ -1,0 +1,178 @@
+{
+  "id": "paises-del-mundo",
+  "name": "Países del mundo",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Países del mundo",
+  "description": "Una vuelta al mundo en palabras: describe, resume y haz mímica de países de los cinco continentes antes de que se acabe el tiempo.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B6CA8",
+    "colorSecondary": "#F2C14E",
+    "colorText": "#FFFFFF",
+    "emoji": "🌍"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "España"
+    },
+    {
+      "number": 2,
+      "content": "Francia"
+    },
+    {
+      "number": 3,
+      "content": "Italia"
+    },
+    {
+      "number": 4,
+      "content": "Portugal"
+    },
+    {
+      "number": 5,
+      "content": "Alemania"
+    },
+    {
+      "number": 6,
+      "content": "Reino Unido"
+    },
+    {
+      "number": 7,
+      "content": "Irlanda"
+    },
+    {
+      "number": 8,
+      "content": "Países Bajos"
+    },
+    {
+      "number": 9,
+      "content": "Bélgica"
+    },
+    {
+      "number": 10,
+      "content": "Suiza"
+    },
+    {
+      "number": 11,
+      "content": "Austria"
+    },
+    {
+      "number": 12,
+      "content": "Grecia"
+    },
+    {
+      "number": 13,
+      "content": "Noruega"
+    },
+    {
+      "number": 14,
+      "content": "Suecia"
+    },
+    {
+      "number": 15,
+      "content": "Finlandia"
+    },
+    {
+      "number": 16,
+      "content": "Dinamarca"
+    },
+    {
+      "number": 17,
+      "content": "Islandia"
+    },
+    {
+      "number": 18,
+      "content": "Polonia"
+    },
+    {
+      "number": 19,
+      "content": "Rusia"
+    },
+    {
+      "number": 20,
+      "content": "Ucrania"
+    },
+    {
+      "number": 21,
+      "content": "Turquía"
+    },
+    {
+      "number": 22,
+      "content": "Marruecos"
+    },
+    {
+      "number": 23,
+      "content": "Egipto"
+    },
+    {
+      "number": 24,
+      "content": "Argelia"
+    },
+    {
+      "number": 25,
+      "content": "Túnez"
+    },
+    {
+      "number": 26,
+      "content": "Nigeria"
+    },
+    {
+      "number": 27,
+      "content": "Kenia"
+    },
+    {
+      "number": 28,
+      "content": "Etiopía"
+    },
+    {
+      "number": 29,
+      "content": "Sudáfrica"
+    },
+    {
+      "number": 30,
+      "content": "Madagascar"
+    },
+    {
+      "number": 31,
+      "content": "Israel"
+    },
+    {
+      "number": 32,
+      "content": "Arabia Saudí"
+    },
+    {
+      "number": 33,
+      "content": "India"
+    },
+    {
+      "number": 34,
+      "content": "China"
+    },
+    {
+      "number": 35,
+      "content": "Japón"
+    },
+    {
+      "number": 36,
+      "content": "Corea del Sur"
+    },
+    {
+      "number": 37,
+      "content": "Mongolia"
+    },
+    {
+      "number": 38,
+      "content": "Tailandia"
+    },
+    {
+      "number": 39,
+      "content": "Vietnam"
+    },
+    {
+      "number": 40,
+      "content": "Indonesia"
+    }
+  ]
+}

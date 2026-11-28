@@ -1,0 +1,178 @@
+{
+  "id": "rios-y-lagos",
+  "name": "Ríos y lagos",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Ríos y lagos",
+  "description": "De los grandes ríos del mundo a los lagos más legendarios: describe, resume en una palabra y mima todo lo que corre, se estanca y desemboca.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#14607F",
+    "colorSecondary": "#8FD3DE",
+    "colorText": "#FFFFFF",
+    "emoji": "🏞️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Amazonas"
+    },
+    {
+      "number": 2,
+      "content": "Nilo"
+    },
+    {
+      "number": 3,
+      "content": "Misisipi"
+    },
+    {
+      "number": 4,
+      "content": "Danubio"
+    },
+    {
+      "number": 5,
+      "content": "Rin"
+    },
+    {
+      "number": 6,
+      "content": "Sena"
+    },
+    {
+      "number": 7,
+      "content": "Támesis"
+    },
+    {
+      "number": 8,
+      "content": "Tíber"
+    },
+    {
+      "number": 9,
+      "content": "Volga"
+    },
+    {
+      "number": 10,
+      "content": "Ebro"
+    },
+    {
+      "number": 11,
+      "content": "Tajo"
+    },
+    {
+      "number": 12,
+      "content": "Duero"
+    },
+    {
+      "number": 13,
+      "content": "Guadalquivir"
+    },
+    {
+      "number": 14,
+      "content": "Guadiana"
+    },
+    {
+      "number": 15,
+      "content": "Miño"
+    },
+    {
+      "number": 16,
+      "content": "Ganges"
+    },
+    {
+      "number": 17,
+      "content": "Yangtsé"
+    },
+    {
+      "number": 18,
+      "content": "Río Amarillo"
+    },
+    {
+      "number": 19,
+      "content": "Mekong"
+    },
+    {
+      "number": 20,
+      "content": "Éufrates"
+    },
+    {
+      "number": 21,
+      "content": "Tigris"
+    },
+    {
+      "number": 22,
+      "content": "Congo"
+    },
+    {
+      "number": 23,
+      "content": "Níger"
+    },
+    {
+      "number": 24,
+      "content": "Zambeze"
+    },
+    {
+      "number": 25,
+      "content": "Orinoco"
+    },
+    {
+      "number": 26,
+      "content": "Paraná"
+    },
+    {
+      "number": 27,
+      "content": "Río de la Plata"
+    },
+    {
+      "number": 28,
+      "content": "Río Colorado"
+    },
+    {
+      "number": 29,
+      "content": "Yukón"
+    },
+    {
+      "number": 30,
+      "content": "Lago Titicaca"
+    },
+    {
+      "number": 31,
+      "content": "Mar Caspio"
+    },
+    {
+      "number": 32,
+      "content": "Lago Baikal"
+    },
+    {
+      "number": 33,
+      "content": "Mar Muerto"
+    },
+    {
+      "number": 34,
+      "content": "Lago Victoria"
+    },
+    {
+      "number": 35,
+      "content": "Lago Tanganica"
+    },
+    {
+      "number": 36,
+      "content": "Lago Ness"
+    },
+    {
+      "number": 37,
+      "content": "Lago de Como"
+    },
+    {
+      "number": 38,
+      "content": "Lago Ginebra"
+    },
+    {
+      "number": 39,
+      "content": "Lagos de Covadonga"
+    },
+    {
+      "number": 40,
+      "content": "Grandes Lagos"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "futbol-americano-y-beisbol",
+  "name": "Fútbol americano y béisbol",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Fútbol americano y béisbol",
+  "description": "Cascos, bates y touchdowns: los dos grandes deportes de Estados Unidos aterrizan en tu salón. ¿Sabrás explicar un ponche sin decir \"béisbol\"?",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#14532D",
+    "colorSecondary": "#B45309",
+    "colorText": "#F8FAFC",
+    "emoji": "🏈"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Fútbol americano"
+    },
+    {
+      "number": 2,
+      "content": "NFL"
+    },
+    {
+      "number": 3,
+      "content": "Super Bowl"
+    },
+    {
+      "number": 4,
+      "content": "Touchdown"
+    },
+    {
+      "number": 5,
+      "content": "Quarterback"
+    },
+    {
+      "number": 6,
+      "content": "Placaje"
+    },
+    {
+      "number": 7,
+      "content": "Balón ovalado"
+    },
+    {
+      "number": 8,
+      "content": "Casco de fútbol americano"
+    },
+    {
+      "number": 9,
+      "content": "Hombreras"
+    },
+    {
+      "number": 10,
+      "content": "Protector dental"
+    },
+    {
+      "number": 11,
+      "content": "Zona de anotación"
+    },
+    {
+      "number": 12,
+      "content": "Yarda"
+    },
+    {
+      "number": 13,
+      "content": "Field goal"
+    },
+    {
+      "number": 14,
+      "content": "Patada inicial"
+    },
+    {
+      "number": 15,
+      "content": "Intercepción"
+    },
+    {
+      "number": 16,
+      "content": "Balón suelto"
+    },
+    {
+      "number": 17,
+      "content": "Pase largo"
+    },
+    {
+      "number": 18,
+      "content": "Pañuelo de falta"
+    },
+    {
+      "number": 19,
+      "content": "Primer down"
+    },
+    {
+      "number": 20,
+      "content": "Animadoras"
+    },
+    {
+      "number": 21,
+      "content": "Espectáculo del descanso"
+    },
+    {
+      "number": 22,
+      "content": "Trofeo Vince Lombardi"
+    },
+    {
+      "number": 23,
+      "content": "Tom Brady"
+    },
+    {
+      "number": 24,
+      "content": "Joe Montana"
+    },
+    {
+      "number": 25,
+      "content": "Patrick Mahomes"
+    },
+    {
+      "number": 26,
+      "content": "Dallas Cowboys"
+    },
+    {
+      "number": 27,
+      "content": "Green Bay Packers"
+    },
+    {
+      "number": 28,
+      "content": "Béisbol"
+    },
+    {
+      "number": 29,
+      "content": "MLB"
+    },
+    {
+      "number": 30,
+      "content": "Serie Mundial"
+    },
+    {
+      "number": 31,
+      "content": "Bate de béisbol"
+    },
+    {
+      "number": 32,
+      "content": "Guante de béisbol"
+    },
+    {
+      "number": 33,
+      "content": "Pelota de béisbol"
+    },
+    {
+      "number": 34,
+      "content": "Gorra de béisbol"
+    },
+    {
+      "number": 35,
+      "content": "Casco de bateador"
+    },
+    {
+      "number": 36,
+      "content": "Careta de receptor"
+    },
+    {
+      "number": 37,
+      "content": "Bateador"
+    },
+    {
+      "number": 38,
+      "content": "Lanzador"
+    },
+    {
+      "number": 39,
+      "content": "Receptor"
+    },
+    {
+      "number": 40,
+      "content": "Jardinero"
+    }
+  ]
+}

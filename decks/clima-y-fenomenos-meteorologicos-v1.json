@@ -1,0 +1,178 @@
+{
+  "id": "clima-y-fenomenos-meteorologicos",
+  "name": "Clima y fenómenos meteorológicos",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Clima y fenómenos meteorológicos",
+  "description": "Del arco iris al huracán: describe, resume en una palabra y haz mímica de todo lo que pasa cuando miras al cielo.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1E6FA8",
+    "colorSecondary": "#BFE3F5",
+    "colorText": "#FFFFFF",
+    "emoji": "🌦️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Lluvia"
+    },
+    {
+      "number": 2,
+      "content": "Llovizna"
+    },
+    {
+      "number": 3,
+      "content": "Chubasco"
+    },
+    {
+      "number": 4,
+      "content": "Nieve"
+    },
+    {
+      "number": 5,
+      "content": "Copo de nieve"
+    },
+    {
+      "number": 6,
+      "content": "Granizo"
+    },
+    {
+      "number": 7,
+      "content": "Niebla"
+    },
+    {
+      "number": 8,
+      "content": "Viento"
+    },
+    {
+      "number": 9,
+      "content": "Brisa"
+    },
+    {
+      "number": 10,
+      "content": "Ventisca"
+    },
+    {
+      "number": 11,
+      "content": "Tornado"
+    },
+    {
+      "number": 12,
+      "content": "Huracán"
+    },
+    {
+      "number": 13,
+      "content": "Tifón"
+    },
+    {
+      "number": 14,
+      "content": "Trueno"
+    },
+    {
+      "number": 15,
+      "content": "Relámpago"
+    },
+    {
+      "number": 16,
+      "content": "Tormenta eléctrica"
+    },
+    {
+      "number": 17,
+      "content": "Arco iris"
+    },
+    {
+      "number": 18,
+      "content": "Nube"
+    },
+    {
+      "number": 19,
+      "content": "Monzón"
+    },
+    {
+      "number": 20,
+      "content": "Sequía"
+    },
+    {
+      "number": 21,
+      "content": "Inundación"
+    },
+    {
+      "number": 22,
+      "content": "Ola de calor"
+    },
+    {
+      "number": 23,
+      "content": "Ola de frío"
+    },
+    {
+      "number": 24,
+      "content": "Helada"
+    },
+    {
+      "number": 25,
+      "content": "Escarcha"
+    },
+    {
+      "number": 26,
+      "content": "Rocío"
+    },
+    {
+      "number": 27,
+      "content": "Carámbano"
+    },
+    {
+      "number": 28,
+      "content": "Avalancha"
+    },
+    {
+      "number": 29,
+      "content": "Bochorno"
+    },
+    {
+      "number": 30,
+      "content": "Humedad"
+    },
+    {
+      "number": 31,
+      "content": "Remolino de viento"
+    },
+    {
+      "number": 32,
+      "content": "Anticiclón"
+    },
+    {
+      "number": 33,
+      "content": "Borrasca"
+    },
+    {
+      "number": 34,
+      "content": "Frente frío"
+    },
+    {
+      "number": 35,
+      "content": "Barómetro"
+    },
+    {
+      "number": 36,
+      "content": "Veleta"
+    },
+    {
+      "number": 37,
+      "content": "Pluviómetro"
+    },
+    {
+      "number": 38,
+      "content": "Anemómetro"
+    },
+    {
+      "number": 39,
+      "content": "Estación meteorológica"
+    },
+    {
+      "number": 40,
+      "content": "Hombre del tiempo"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "montanas-y-volcanes",
+  "name": "Montañas y volcanes",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Montañas y volcanes",
+  "description": "Cumbres heladas, cráteres humeantes y ríos de lava: trepa, describe y haz mímica por las montañas y volcanes más famosos del planeta.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#3B4A5A",
+    "colorSecondary": "#E07A3F",
+    "colorText": "#FFF8F0",
+    "emoji": "🌋"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Everest"
+    },
+    {
+      "number": 2,
+      "content": "K2"
+    },
+    {
+      "number": 3,
+      "content": "Mont Blanc"
+    },
+    {
+      "number": 4,
+      "content": "Cervino"
+    },
+    {
+      "number": 5,
+      "content": "Kilimanjaro"
+    },
+    {
+      "number": 6,
+      "content": "Aconcagua"
+    },
+    {
+      "number": 7,
+      "content": "Denali"
+    },
+    {
+      "number": 8,
+      "content": "Monte Fuji"
+    },
+    {
+      "number": 9,
+      "content": "Teide"
+    },
+    {
+      "number": 10,
+      "content": "Mulhacén"
+    },
+    {
+      "number": 11,
+      "content": "Aneto"
+    },
+    {
+      "number": 12,
+      "content": "Montserrat"
+    },
+    {
+      "number": 13,
+      "content": "Picos de Europa"
+    },
+    {
+      "number": 14,
+      "content": "Himalaya"
+    },
+    {
+      "number": 15,
+      "content": "Alpes"
+    },
+    {
+      "number": 16,
+      "content": "Andes"
+    },
+    {
+      "number": 17,
+      "content": "Pirineos"
+    },
+    {
+      "number": 18,
+      "content": "Montes Rocosos"
+    },
+    {
+      "number": 19,
+      "content": "Urales"
+    },
+    {
+      "number": 20,
+      "content": "Cáucaso"
+    },
+    {
+      "number": 21,
+      "content": "Sierra Nevada"
+    },
+    {
+      "number": 22,
+      "content": "Monte Olimpo"
+    },
+    {
+      "number": 23,
+      "content": "Monte Ararat"
+    },
+    {
+      "number": 24,
+      "content": "Monte Sinaí"
+    },
+    {
+      "number": 25,
+      "content": "Vesubio"
+    },
+    {
+      "number": 26,
+      "content": "Etna"
+    },
+    {
+      "number": 27,
+      "content": "Estrómboli"
+    },
+    {
+      "number": 28,
+      "content": "Krakatoa"
+    },
+    {
+      "number": 29,
+      "content": "Popocatépetl"
+    },
+    {
+      "number": 30,
+      "content": "Cotopaxi"
+    },
+    {
+      "number": 31,
+      "content": "Mauna Loa"
+    },
+    {
+      "number": 32,
+      "content": "Santorini"
+    },
+    {
+      "number": 33,
+      "content": "Volcán"
+    },
+    {
+      "number": 34,
+      "content": "Lava"
+    },
+    {
+      "number": 35,
+      "content": "Magma"
+    },
+    {
+      "number": 36,
+      "content": "Cráter"
+    },
+    {
+      "number": 37,
+      "content": "Caldera"
+    },
+    {
+      "number": 38,
+      "content": "Erupción"
+    },
+    {
+      "number": 39,
+      "content": "Fumarola"
+    },
+    {
+      "number": 40,
+      "content": "Ceniza volcánica"
+    }
+  ]
+}

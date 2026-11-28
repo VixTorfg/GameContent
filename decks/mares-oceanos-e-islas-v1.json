@@ -1,0 +1,178 @@
+{
+  "id": "mares-oceanos-e-islas",
+  "name": "Mares, océanos e islas",
+  "version": 1,
+  "theme": "Geografía",
+  "subtheme": "Mares, océanos e islas",
+  "description": "Del Mediterráneo a los atolones del Pacífico: navega entre mares, estrechos e islas que todo el mundo cree conocer… hasta que toca explicarlos con mímica.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#0B5E8C",
+    "colorSecondary": "#F2C879",
+    "colorText": "#FFFFFF",
+    "emoji": "🌊"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Océano Atlántico"
+    },
+    {
+      "number": 2,
+      "content": "Océano Pacífico"
+    },
+    {
+      "number": 3,
+      "content": "Océano Índico"
+    },
+    {
+      "number": 4,
+      "content": "Océano Ártico"
+    },
+    {
+      "number": 5,
+      "content": "Mar Mediterráneo"
+    },
+    {
+      "number": 6,
+      "content": "Mar Rojo"
+    },
+    {
+      "number": 7,
+      "content": "Mar Negro"
+    },
+    {
+      "number": 8,
+      "content": "Mar Báltico"
+    },
+    {
+      "number": 9,
+      "content": "Mar del Norte"
+    },
+    {
+      "number": 10,
+      "content": "Mar Cantábrico"
+    },
+    {
+      "number": 11,
+      "content": "Mar Egeo"
+    },
+    {
+      "number": 12,
+      "content": "Mar Adriático"
+    },
+    {
+      "number": 13,
+      "content": "Mar Caribe"
+    },
+    {
+      "number": 14,
+      "content": "Mar de los Sargazos"
+    },
+    {
+      "number": 15,
+      "content": "Mar de China Meridional"
+    },
+    {
+      "number": 16,
+      "content": "Golfo de México"
+    },
+    {
+      "number": 17,
+      "content": "Estrecho de Gibraltar"
+    },
+    {
+      "number": 18,
+      "content": "Canal de la Mancha"
+    },
+    {
+      "number": 19,
+      "content": "Canal de Suez"
+    },
+    {
+      "number": 20,
+      "content": "Canal de Panamá"
+    },
+    {
+      "number": 21,
+      "content": "Fosa de las Marianas"
+    },
+    {
+      "number": 22,
+      "content": "Gran Barrera de Coral"
+    },
+    {
+      "number": 23,
+      "content": "Corriente del Golfo"
+    },
+    {
+      "number": 24,
+      "content": "Archipiélago"
+    },
+    {
+      "number": 25,
+      "content": "Atolón"
+    },
+    {
+      "number": 26,
+      "content": "Islas Canarias"
+    },
+    {
+      "number": 27,
+      "content": "Islas Baleares"
+    },
+    {
+      "number": 28,
+      "content": "Mallorca"
+    },
+    {
+      "number": 29,
+      "content": "Ibiza"
+    },
+    {
+      "number": 30,
+      "content": "Tenerife"
+    },
+    {
+      "number": 31,
+      "content": "Lanzarote"
+    },
+    {
+      "number": 32,
+      "content": "Sicilia"
+    },
+    {
+      "number": 33,
+      "content": "Cerdeña"
+    },
+    {
+      "number": 34,
+      "content": "Córcega"
+    },
+    {
+      "number": 35,
+      "content": "Creta"
+    },
+    {
+      "number": 36,
+      "content": "Chipre"
+    },
+    {
+      "number": 37,
+      "content": "Malta"
+    },
+    {
+      "number": 38,
+      "content": "Groenlandia"
+    },
+    {
+      "number": 39,
+      "content": "Hawái"
+    },
+    {
+      "number": 40,
+      "content": "Bali"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "baloncesto-y-nba",
+  "name": "Baloncesto y NBA",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Baloncesto y NBA",
+  "description": "Bota, finta y machaca el aro: leyendas de la NBA, equipos míticos y jugadas de escándalo para hacer vibrar a tu equipo desde la línea de tres.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#D1612A",
+    "colorSecondary": "#1B2430",
+    "colorText": "#FFF8F0",
+    "emoji": "🏀"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Michael Jordan"
+    },
+    {
+      "number": 2,
+      "content": "LeBron James"
+    },
+    {
+      "number": 3,
+      "content": "Kobe Bryant"
+    },
+    {
+      "number": 4,
+      "content": "Magic Johnson"
+    },
+    {
+      "number": 5,
+      "content": "Larry Bird"
+    },
+    {
+      "number": 6,
+      "content": "Shaquille O'Neal"
+    },
+    {
+      "number": 7,
+      "content": "Kareem Abdul-Jabbar"
+    },
+    {
+      "number": 8,
+      "content": "Wilt Chamberlain"
+    },
+    {
+      "number": 9,
+      "content": "Scottie Pippen"
+    },
+    {
+      "number": 10,
+      "content": "Dennis Rodman"
+    },
+    {
+      "number": 11,
+      "content": "Charles Barkley"
+    },
+    {
+      "number": 12,
+      "content": "Tim Duncan"
+    },
+    {
+      "number": 13,
+      "content": "Dirk Nowitzki"
+    },
+    {
+      "number": 14,
+      "content": "Allen Iverson"
+    },
+    {
+      "number": 15,
+      "content": "Stephen Curry"
+    },
+    {
+      "number": 16,
+      "content": "Giannis Antetokounmpo"
+    },
+    {
+      "number": 17,
+      "content": "Yao Ming"
+    },
+    {
+      "number": 18,
+      "content": "Pau Gasol"
+    },
+    {
+      "number": 19,
+      "content": "Ricky Rubio"
+    },
+    {
+      "number": 20,
+      "content": "Phil Jackson"
+    },
+    {
+      "number": 21,
+      "content": "Chicago Bulls"
+    },
+    {
+      "number": 22,
+      "content": "Los Angeles Lakers"
+    },
+    {
+      "number": 23,
+      "content": "Boston Celtics"
+    },
+    {
+      "number": 24,
+      "content": "Golden State Warriors"
+    },
+    {
+      "number": 25,
+      "content": "Harlem Globetrotters"
+    },
+    {
+      "number": 26,
+      "content": "Mate"
+    },
+    {
+      "number": 27,
+      "content": "Triple"
+    },
+    {
+      "number": 28,
+      "content": "Tiro libre"
+    },
+    {
+      "number": 29,
+      "content": "Bandeja"
+    },
+    {
+      "number": 30,
+      "content": "Tiro en suspensión"
+    },
+    {
+      "number": 31,
+      "content": "Alley-oop"
+    },
+    {
+      "number": 32,
+      "content": "Rebote"
+    },
+    {
+      "number": 33,
+      "content": "Asistencia"
+    },
+    {
+      "number": 34,
+      "content": "Tapón"
+    },
+    {
+      "number": 35,
+      "content": "Robo de balón"
+    },
+    {
+      "number": 36,
+      "content": "Bote de balón"
+    },
+    {
+      "number": 37,
+      "content": "Pasos"
+    },
+    {
+      "number": 38,
+      "content": "Contraataque"
+    },
+    {
+      "number": 39,
+      "content": "Defensa en zona"
+    },
+    {
+      "number": 40,
+      "content": "Triple-doble"
+    }
+  ]
+}

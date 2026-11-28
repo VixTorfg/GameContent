@@ -1,0 +1,178 @@
+{
+  "id": "peliculas-clasicas",
+  "name": "Películas clásicas",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Películas clásicas",
+  "description": "Luces, cámara… ¡y mímica! Los grandes títulos que todo el mundo ha visto, listos para describir, resumir en una palabra y actuar sin hablar.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B1B2F",
+    "colorSecondary": "#C9A227",
+    "colorText": "#F7F3E8",
+    "emoji": "🎬"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Casablanca"
+    },
+    {
+      "number": 2,
+      "content": "El padrino"
+    },
+    {
+      "number": 3,
+      "content": "Lo que el viento se llevó"
+    },
+    {
+      "number": 4,
+      "content": "Cantando bajo la lluvia"
+    },
+    {
+      "number": 5,
+      "content": "El mago de Oz"
+    },
+    {
+      "number": 6,
+      "content": "Psicosis"
+    },
+    {
+      "number": 7,
+      "content": "Los pájaros"
+    },
+    {
+      "number": 8,
+      "content": "Tiburón"
+    },
+    {
+      "number": 9,
+      "content": "El exorcista"
+    },
+    {
+      "number": 10,
+      "content": "La guerra de las galaxias"
+    },
+    {
+      "number": 11,
+      "content": "E.T. el extraterrestre"
+    },
+    {
+      "number": 12,
+      "content": "Indiana Jones"
+    },
+    {
+      "number": 13,
+      "content": "Rocky"
+    },
+    {
+      "number": 14,
+      "content": "Grease"
+    },
+    {
+      "number": 15,
+      "content": "Titanic"
+    },
+    {
+      "number": 16,
+      "content": "Ben-Hur"
+    },
+    {
+      "number": 17,
+      "content": "Espartaco"
+    },
+    {
+      "number": 18,
+      "content": "Mary Poppins"
+    },
+    {
+      "number": 19,
+      "content": "Sonrisas y lágrimas"
+    },
+    {
+      "number": 20,
+      "content": "West Side Story"
+    },
+    {
+      "number": 21,
+      "content": "Desayuno con diamantes"
+    },
+    {
+      "number": 22,
+      "content": "Vacaciones en Roma"
+    },
+    {
+      "number": 23,
+      "content": "Con faldas y a lo loco"
+    },
+    {
+      "number": 24,
+      "content": "Taxi Driver"
+    },
+    {
+      "number": 25,
+      "content": "Apocalypse Now"
+    },
+    {
+      "number": 26,
+      "content": "2001: Odisea del espacio"
+    },
+    {
+      "number": 27,
+      "content": "La naranja mecánica"
+    },
+    {
+      "number": 28,
+      "content": "El resplandor"
+    },
+    {
+      "number": 29,
+      "content": "Alien"
+    },
+    {
+      "number": 30,
+      "content": "Blade Runner"
+    },
+    {
+      "number": 31,
+      "content": "Regreso al futuro"
+    },
+    {
+      "number": 32,
+      "content": "Los cazafantasmas"
+    },
+    {
+      "number": 33,
+      "content": "Gremlins"
+    },
+    {
+      "number": 34,
+      "content": "La historia interminable"
+    },
+    {
+      "number": 35,
+      "content": "Doctor Zhivago"
+    },
+    {
+      "number": 36,
+      "content": "Memorias de África"
+    },
+    {
+      "number": 37,
+      "content": "Dirty Dancing"
+    },
+    {
+      "number": 38,
+      "content": "Pretty Woman"
+    },
+    {
+      "number": 39,
+      "content": "El silencio de los corderos"
+    },
+    {
+      "number": 40,
+      "content": "Forrest Gump"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "antiguo-egipto",
+  "name": "Antiguo Egipto",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Antiguo Egipto",
+  "description": "Faraones, dioses con cabeza de animal y tumbas selladas: descifra el enigma del Nilo antes de que se agote el tiempo.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1C3F94",
+    "colorSecondary": "#D4AF37",
+    "colorText": "#FFF8E1",
+    "emoji": "𓂀"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Faraón"
+    },
+    {
+      "number": 2,
+      "content": "Tutankamón"
+    },
+    {
+      "number": 3,
+      "content": "Cleopatra"
+    },
+    {
+      "number": 4,
+      "content": "Ramsés II"
+    },
+    {
+      "number": 5,
+      "content": "Nefertiti"
+    },
+    {
+      "number": 6,
+      "content": "Keops"
+    },
+    {
+      "number": 7,
+      "content": "Akenatón"
+    },
+    {
+      "number": 8,
+      "content": "Hatshepsut"
+    },
+    {
+      "number": 9,
+      "content": "Esfinge de Guiza"
+    },
+    {
+      "number": 10,
+      "content": "Valle de los Reyes"
+    },
+    {
+      "number": 11,
+      "content": "Templo de Karnak"
+    },
+    {
+      "number": 12,
+      "content": "Obelisco"
+    },
+    {
+      "number": 13,
+      "content": "Jeroglíficos"
+    },
+    {
+      "number": 14,
+      "content": "Piedra de Rosetta"
+    },
+    {
+      "number": 15,
+      "content": "Papiro"
+    },
+    {
+      "number": 16,
+      "content": "Escriba"
+    },
+    {
+      "number": 17,
+      "content": "Sarcófago"
+    },
+    {
+      "number": 18,
+      "content": "Cámara funeraria"
+    },
+    {
+      "number": 19,
+      "content": "Máscara funeraria"
+    },
+    {
+      "number": 20,
+      "content": "Vasos canopos"
+    },
+    {
+      "number": 21,
+      "content": "Embalsamamiento"
+    },
+    {
+      "number": 22,
+      "content": "Libro de los Muertos"
+    },
+    {
+      "number": 23,
+      "content": "Escarabajo sagrado"
+    },
+    {
+      "number": 24,
+      "content": "Ojo de Horus"
+    },
+    {
+      "number": 25,
+      "content": "Anj"
+    },
+    {
+      "number": 26,
+      "content": "Ra"
+    },
+    {
+      "number": 27,
+      "content": "Osiris"
+    },
+    {
+      "number": 28,
+      "content": "Isis"
+    },
+    {
+      "number": 29,
+      "content": "Anubis"
+    },
+    {
+      "number": 30,
+      "content": "Horus"
+    },
+    {
+      "number": 31,
+      "content": "Thot"
+    },
+    {
+      "number": 32,
+      "content": "Bastet"
+    },
+    {
+      "number": 33,
+      "content": "Cayado y mayal"
+    },
+    {
+      "number": 34,
+      "content": "Nemes"
+    },
+    {
+      "number": 35,
+      "content": "Visir"
+    },
+    {
+      "number": 36,
+      "content": "Barca solar"
+    },
+    {
+      "number": 37,
+      "content": "Crecida del Nilo"
+    },
+    {
+      "number": 38,
+      "content": "Pirámide escalonada"
+    },
+    {
+      "number": 39,
+      "content": "Mastaba"
+    },
+    {
+      "number": 40,
+      "content": "Maldición del faraón"
+    }
+  ]
+}

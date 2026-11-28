@@ -1,0 +1,178 @@
+{
+  "id": "programas-de-tv-y-concursos",
+  "name": "Programas de TV y concursos",
+  "version": 1,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Programas de TV y concursos",
+  "description": "Luces, cámara y pulsador: del rosco a la isla de las tentaciones, revive los programas y concursos que han pegado a todo el país al sofá.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#2E1A4A",
+    "colorSecondary": "#FFC94D",
+    "colorText": "#FFFFFF",
+    "emoji": "📺"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Pasapalabra"
+    },
+    {
+      "number": 2,
+      "content": "Saber y ganar"
+    },
+    {
+      "number": 3,
+      "content": "El rosco"
+    },
+    {
+      "number": 4,
+      "content": "Un, dos, tres"
+    },
+    {
+      "number": 5,
+      "content": "Grand Prix"
+    },
+    {
+      "number": 6,
+      "content": "Gran Hermano"
+    },
+    {
+      "number": 7,
+      "content": "Operación Triunfo"
+    },
+    {
+      "number": 8,
+      "content": "MasterChef"
+    },
+    {
+      "number": 9,
+      "content": "El Hormiguero"
+    },
+    {
+      "number": 10,
+      "content": "Eurovisión"
+    },
+    {
+      "number": 11,
+      "content": "La ruleta de la suerte"
+    },
+    {
+      "number": 12,
+      "content": "¿Quién quiere ser millonario?"
+    },
+    {
+      "number": 13,
+      "content": "Atrapa un millón"
+    },
+    {
+      "number": 14,
+      "content": "Ahora caigo"
+    },
+    {
+      "number": 15,
+      "content": "El precio justo"
+    },
+    {
+      "number": 16,
+      "content": "Humor amarillo"
+    },
+    {
+      "number": 17,
+      "content": "Supervivientes"
+    },
+    {
+      "number": 18,
+      "content": "La isla de las tentaciones"
+    },
+    {
+      "number": 19,
+      "content": "First Dates"
+    },
+    {
+      "number": 20,
+      "content": "Tu cara me suena"
+    },
+    {
+      "number": 21,
+      "content": "La Voz"
+    },
+    {
+      "number": 22,
+      "content": "Got Talent"
+    },
+    {
+      "number": 23,
+      "content": "Maestros de la costura"
+    },
+    {
+      "number": 24,
+      "content": "Pekín Express"
+    },
+    {
+      "number": 25,
+      "content": "Crónicas marcianas"
+    },
+    {
+      "number": 26,
+      "content": "Sálvame"
+    },
+    {
+      "number": 27,
+      "content": "El club de la comedia"
+    },
+    {
+      "number": 28,
+      "content": "Cuarto Milenio"
+    },
+    {
+      "number": 29,
+      "content": "Españoles en el mundo"
+    },
+    {
+      "number": 30,
+      "content": "El desafío"
+    },
+    {
+      "number": 31,
+      "content": "Juego de niños"
+    },
+    {
+      "number": 32,
+      "content": "Telediario"
+    },
+    {
+      "number": 33,
+      "content": "Informe Semanal"
+    },
+    {
+      "number": 34,
+      "content": "Teletienda"
+    },
+    {
+      "number": 35,
+      "content": "Debate electoral"
+    },
+    {
+      "number": 36,
+      "content": "Campanadas de fin de año"
+    },
+    {
+      "number": 37,
+      "content": "Sorteo de Navidad"
+    },
+    {
+      "number": 38,
+      "content": "Presentador"
+    },
+    {
+      "number": 39,
+      "content": "Concursante"
+    },
+    {
+      "number": 40,
+      "content": "Jurado"
+    }
+  ]
+}

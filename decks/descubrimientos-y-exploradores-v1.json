@@ -1,0 +1,178 @@
+{
+  "id": "descubrimientos-y-exploradores",
+  "name": "Descubrimientos y exploradores",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Descubrimientos y exploradores",
+  "description": "Iza velas, ajusta el sextante y lánzate a lo desconocido: navegantes, hielos polares, rutas legendarias y tesoros por descubrir.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B3A5C",
+    "colorSecondary": "#C9A227",
+    "colorText": "#F5E8C7",
+    "emoji": "🧭"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Cristóbal Colón"
+    },
+    {
+      "number": 2,
+      "content": "Fernando de Magallanes"
+    },
+    {
+      "number": 3,
+      "content": "Juan Sebastián Elcano"
+    },
+    {
+      "number": 4,
+      "content": "Vasco da Gama"
+    },
+    {
+      "number": 5,
+      "content": "Marco Polo"
+    },
+    {
+      "number": 6,
+      "content": "Américo Vespucio"
+    },
+    {
+      "number": 7,
+      "content": "Hernán Cortés"
+    },
+    {
+      "number": 8,
+      "content": "Francisco Pizarro"
+    },
+    {
+      "number": 9,
+      "content": "Núñez de Balboa"
+    },
+    {
+      "number": 10,
+      "content": "Francisco de Orellana"
+    },
+    {
+      "number": 11,
+      "content": "Ponce de León"
+    },
+    {
+      "number": 12,
+      "content": "James Cook"
+    },
+    {
+      "number": 13,
+      "content": "Roald Amundsen"
+    },
+    {
+      "number": 14,
+      "content": "Robert Scott"
+    },
+    {
+      "number": 15,
+      "content": "Ernest Shackleton"
+    },
+    {
+      "number": 16,
+      "content": "David Livingstone"
+    },
+    {
+      "number": 17,
+      "content": "Alexander von Humboldt"
+    },
+    {
+      "number": 18,
+      "content": "Ibn Battuta"
+    },
+    {
+      "number": 19,
+      "content": "Erik el Rojo"
+    },
+    {
+      "number": 20,
+      "content": "Edmund Hillary"
+    },
+    {
+      "number": 21,
+      "content": "Jacques Cousteau"
+    },
+    {
+      "number": 22,
+      "content": "Amelia Earhart"
+    },
+    {
+      "number": 23,
+      "content": "Charles Lindbergh"
+    },
+    {
+      "number": 24,
+      "content": "Howard Carter"
+    },
+    {
+      "number": 25,
+      "content": "Carabela"
+    },
+    {
+      "number": 26,
+      "content": "Nao Santa María"
+    },
+    {
+      "number": 27,
+      "content": "Astrolabio"
+    },
+    {
+      "number": 28,
+      "content": "Sextante"
+    },
+    {
+      "number": 29,
+      "content": "Catalejo"
+    },
+    {
+      "number": 30,
+      "content": "Rosa de los vientos"
+    },
+    {
+      "number": 31,
+      "content": "Cuaderno de bitácora"
+    },
+    {
+      "number": 32,
+      "content": "Globo terráqueo"
+    },
+    {
+      "number": 33,
+      "content": "Mapa antiguo"
+    },
+    {
+      "number": 34,
+      "content": "Cartógrafo"
+    },
+    {
+      "number": 35,
+      "content": "Grumete"
+    },
+    {
+      "number": 36,
+      "content": "Naufragio"
+    },
+    {
+      "number": 37,
+      "content": "Tierra a la vista"
+    },
+    {
+      "number": 38,
+      "content": "Nuevo Mundo"
+    },
+    {
+      "number": 39,
+      "content": "Vuelta al mundo"
+    },
+    {
+      "number": 40,
+      "content": "Ruta de la Seda"
+    }
+  ]
+}

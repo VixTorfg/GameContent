@@ -1,0 +1,178 @@
+{
+  "id": "ciclismo",
+  "name": "Ciclismo",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Ciclismo",
+  "description": "Leyendas del pedal, maillots de colores, puertos míticos y mucha jerga de pelotón: pedalea, describe y mímica hasta cruzar la meta.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#F2C200",
+    "colorSecondary": "#1B5E20",
+    "colorText": "#1A1A1A",
+    "emoji": "🚴"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Tour de Francia"
+    },
+    {
+      "number": 2,
+      "content": "Giro de Italia"
+    },
+    {
+      "number": 3,
+      "content": "Vuelta a España"
+    },
+    {
+      "number": 4,
+      "content": "París-Roubaix"
+    },
+    {
+      "number": 5,
+      "content": "Milán-San Remo"
+    },
+    {
+      "number": 6,
+      "content": "Miguel Induráin"
+    },
+    {
+      "number": 7,
+      "content": "Eddy Merckx"
+    },
+    {
+      "number": 8,
+      "content": "Marco Pantani"
+    },
+    {
+      "number": 9,
+      "content": "Bernard Hinault"
+    },
+    {
+      "number": 10,
+      "content": "Fausto Coppi"
+    },
+    {
+      "number": 11,
+      "content": "Pedro Delgado"
+    },
+    {
+      "number": 12,
+      "content": "Federico Bahamontes"
+    },
+    {
+      "number": 13,
+      "content": "Luis Ocaña"
+    },
+    {
+      "number": 14,
+      "content": "Alberto Contador"
+    },
+    {
+      "number": 15,
+      "content": "Alejandro Valverde"
+    },
+    {
+      "number": 16,
+      "content": "Chris Froome"
+    },
+    {
+      "number": 17,
+      "content": "Tadej Pogačar"
+    },
+    {
+      "number": 18,
+      "content": "Jonas Vingegaard"
+    },
+    {
+      "number": 19,
+      "content": "Mark Cavendish"
+    },
+    {
+      "number": 20,
+      "content": "Peter Sagan"
+    },
+    {
+      "number": 21,
+      "content": "Nairo Quintana"
+    },
+    {
+      "number": 22,
+      "content": "Maillot amarillo"
+    },
+    {
+      "number": 23,
+      "content": "Maillot rosa"
+    },
+    {
+      "number": 24,
+      "content": "Maillot de lunares"
+    },
+    {
+      "number": 25,
+      "content": "Maillot verde"
+    },
+    {
+      "number": 26,
+      "content": "Culote"
+    },
+    {
+      "number": 27,
+      "content": "Casco de ciclista"
+    },
+    {
+      "number": 28,
+      "content": "Zapatillas de clip"
+    },
+    {
+      "number": 29,
+      "content": "Bidón"
+    },
+    {
+      "number": 30,
+      "content": "Gel energético"
+    },
+    {
+      "number": 31,
+      "content": "Manillar"
+    },
+    {
+      "number": 32,
+      "content": "Sillín"
+    },
+    {
+      "number": 33,
+      "content": "Pedal"
+    },
+    {
+      "number": 34,
+      "content": "Cadena de bicicleta"
+    },
+    {
+      "number": 35,
+      "content": "Piñón"
+    },
+    {
+      "number": 36,
+      "content": "Timbre de bicicleta"
+    },
+    {
+      "number": 37,
+      "content": "Bomba de aire"
+    },
+    {
+      "number": 38,
+      "content": "Pinchazo"
+    },
+    {
+      "number": 39,
+      "content": "Cambio de marchas"
+    },
+    {
+      "number": 40,
+      "content": "Pelotón"
+    }
+  ]
+}

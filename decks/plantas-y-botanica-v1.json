@@ -1,0 +1,178 @@
+{
+  "id": "plantas-y-botanica",
+  "name": "Plantas y botánica",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Plantas y botánica",
+  "description": "Del diente de león a la secuoya: un mazo verde lleno de raíces, pétalos y fotosíntesis para que tu equipo adivine cómo funciona el mundo vegetal.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#2E7D32",
+    "colorSecondary": "#A5D6A7",
+    "colorText": "#FFFFFF",
+    "emoji": "🌿"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Roble"
+    },
+    {
+      "number": 2,
+      "content": "Pino"
+    },
+    {
+      "number": 3,
+      "content": "Olivo"
+    },
+    {
+      "number": 4,
+      "content": "Palmera"
+    },
+    {
+      "number": 5,
+      "content": "Secuoya"
+    },
+    {
+      "number": 6,
+      "content": "Baobab"
+    },
+    {
+      "number": 7,
+      "content": "Sauce llorón"
+    },
+    {
+      "number": 8,
+      "content": "Eucalipto"
+    },
+    {
+      "number": 9,
+      "content": "Ciprés"
+    },
+    {
+      "number": 10,
+      "content": "Bambú"
+    },
+    {
+      "number": 11,
+      "content": "Rosa"
+    },
+    {
+      "number": 12,
+      "content": "Girasol"
+    },
+    {
+      "number": 13,
+      "content": "Tulipán"
+    },
+    {
+      "number": 14,
+      "content": "Orquídea"
+    },
+    {
+      "number": 15,
+      "content": "Amapola"
+    },
+    {
+      "number": 16,
+      "content": "Margarita"
+    },
+    {
+      "number": 17,
+      "content": "Diente de león"
+    },
+    {
+      "number": 18,
+      "content": "Lavanda"
+    },
+    {
+      "number": 19,
+      "content": "Nenúfar"
+    },
+    {
+      "number": 20,
+      "content": "Trébol"
+    },
+    {
+      "number": 21,
+      "content": "Cactus"
+    },
+    {
+      "number": 22,
+      "content": "Helecho"
+    },
+    {
+      "number": 23,
+      "content": "Musgo"
+    },
+    {
+      "number": 24,
+      "content": "Alga"
+    },
+    {
+      "number": 25,
+      "content": "Hiedra"
+    },
+    {
+      "number": 26,
+      "content": "Ortiga"
+    },
+    {
+      "number": 27,
+      "content": "Cardo"
+    },
+    {
+      "number": 28,
+      "content": "Muérdago"
+    },
+    {
+      "number": 29,
+      "content": "Planta carnívora"
+    },
+    {
+      "number": 30,
+      "content": "Bonsái"
+    },
+    {
+      "number": 31,
+      "content": "Raíz"
+    },
+    {
+      "number": 32,
+      "content": "Tallo"
+    },
+    {
+      "number": 33,
+      "content": "Hoja"
+    },
+    {
+      "number": 34,
+      "content": "Semilla"
+    },
+    {
+      "number": 35,
+      "content": "Fruto"
+    },
+    {
+      "number": 36,
+      "content": "Pétalo"
+    },
+    {
+      "number": 37,
+      "content": "Espina"
+    },
+    {
+      "number": 38,
+      "content": "Corteza"
+    },
+    {
+      "number": 39,
+      "content": "Rama"
+    },
+    {
+      "number": 40,
+      "content": "Polen"
+    }
+  ]
+}

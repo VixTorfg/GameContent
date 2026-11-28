@@ -1,0 +1,178 @@
+{
+  "id": "rock-y-heavy-metal",
+  "name": "Rock y heavy metal",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Rock y heavy metal",
+  "description": "Sube el volumen: grupos legendarios, guitarristas míticos, gestos de concierto y toda la parafernalia del rock y el metal. ¿Listo para hacer los cuernos?",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1A1A1D",
+    "colorSecondary": "#C1121F",
+    "colorText": "#F5F5F5",
+    "emoji": "🤘"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Queen"
+    },
+    {
+      "number": 2,
+      "content": "The Rolling Stones"
+    },
+    {
+      "number": 3,
+      "content": "Led Zeppelin"
+    },
+    {
+      "number": 4,
+      "content": "Pink Floyd"
+    },
+    {
+      "number": 5,
+      "content": "AC/DC"
+    },
+    {
+      "number": 6,
+      "content": "Black Sabbath"
+    },
+    {
+      "number": 7,
+      "content": "Iron Maiden"
+    },
+    {
+      "number": 8,
+      "content": "Metallica"
+    },
+    {
+      "number": 9,
+      "content": "Guns N' Roses"
+    },
+    {
+      "number": 10,
+      "content": "Nirvana"
+    },
+    {
+      "number": 11,
+      "content": "Deep Purple"
+    },
+    {
+      "number": 12,
+      "content": "Judas Priest"
+    },
+    {
+      "number": 13,
+      "content": "Motörhead"
+    },
+    {
+      "number": 14,
+      "content": "Scorpions"
+    },
+    {
+      "number": 15,
+      "content": "Kiss"
+    },
+    {
+      "number": 16,
+      "content": "Aerosmith"
+    },
+    {
+      "number": 17,
+      "content": "Red Hot Chili Peppers"
+    },
+    {
+      "number": 18,
+      "content": "Rammstein"
+    },
+    {
+      "number": 19,
+      "content": "Bon Jovi"
+    },
+    {
+      "number": 20,
+      "content": "Van Halen"
+    },
+    {
+      "number": 21,
+      "content": "Héroes del Silencio"
+    },
+    {
+      "number": 22,
+      "content": "Mägo de Oz"
+    },
+    {
+      "number": 23,
+      "content": "Jimi Hendrix"
+    },
+    {
+      "number": 24,
+      "content": "Ozzy Osbourne"
+    },
+    {
+      "number": 25,
+      "content": "Mick Jagger"
+    },
+    {
+      "number": 26,
+      "content": "Keith Richards"
+    },
+    {
+      "number": 27,
+      "content": "Robert Plant"
+    },
+    {
+      "number": 28,
+      "content": "Slash"
+    },
+    {
+      "number": 29,
+      "content": "Angus Young"
+    },
+    {
+      "number": 30,
+      "content": "Bruce Dickinson"
+    },
+    {
+      "number": 31,
+      "content": "Kurt Cobain"
+    },
+    {
+      "number": 32,
+      "content": "Axl Rose"
+    },
+    {
+      "number": 33,
+      "content": "Alice Cooper"
+    },
+    {
+      "number": 34,
+      "content": "Eric Clapton"
+    },
+    {
+      "number": 35,
+      "content": "Janis Joplin"
+    },
+    {
+      "number": 36,
+      "content": "Bruce Springsteen"
+    },
+    {
+      "number": 37,
+      "content": "Riff"
+    },
+    {
+      "number": 38,
+      "content": "Solo de guitarra"
+    },
+    {
+      "number": 39,
+      "content": "Púa"
+    },
+    {
+      "number": 40,
+      "content": "Amplificador"
+    }
+  ]
+}

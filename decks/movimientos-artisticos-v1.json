@@ -1,0 +1,178 @@
+{
+  "id": "movimientos-artisticos",
+  "name": "Movimientos artísticos",
+  "version": 1,
+  "theme": "Arte y música",
+  "subtheme": "Movimientos artísticos",
+  "description": "Del románico al arte digital: describe, resume en una palabra y mímica los grandes movimientos que cambiaron la historia del arte.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#6D3B8E",
+    "colorSecondary": "#F2C14E",
+    "colorText": "#FFFFFF",
+    "emoji": "🎨"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Arte románico"
+    },
+    {
+      "number": 2,
+      "content": "Arte gótico"
+    },
+    {
+      "number": 3,
+      "content": "Arte bizantino"
+    },
+    {
+      "number": 4,
+      "content": "Renacimiento"
+    },
+    {
+      "number": 5,
+      "content": "Manierismo"
+    },
+    {
+      "number": 6,
+      "content": "Barroco"
+    },
+    {
+      "number": 7,
+      "content": "Rococó"
+    },
+    {
+      "number": 8,
+      "content": "Neoclasicismo"
+    },
+    {
+      "number": 9,
+      "content": "Romanticismo"
+    },
+    {
+      "number": 10,
+      "content": "Realismo"
+    },
+    {
+      "number": 11,
+      "content": "Naturalismo"
+    },
+    {
+      "number": 12,
+      "content": "Academicismo"
+    },
+    {
+      "number": 13,
+      "content": "Impresionismo"
+    },
+    {
+      "number": 14,
+      "content": "Postimpresionismo"
+    },
+    {
+      "number": 15,
+      "content": "Puntillismo"
+    },
+    {
+      "number": 16,
+      "content": "Simbolismo"
+    },
+    {
+      "number": 17,
+      "content": "Prerrafaelismo"
+    },
+    {
+      "number": 18,
+      "content": "Modernismo"
+    },
+    {
+      "number": 19,
+      "content": "Art nouveau"
+    },
+    {
+      "number": 20,
+      "content": "Fauvismo"
+    },
+    {
+      "number": 21,
+      "content": "Expresionismo"
+    },
+    {
+      "number": 22,
+      "content": "Cubismo"
+    },
+    {
+      "number": 23,
+      "content": "Futurismo"
+    },
+    {
+      "number": 24,
+      "content": "Dadaísmo"
+    },
+    {
+      "number": 25,
+      "content": "Surrealismo"
+    },
+    {
+      "number": 26,
+      "content": "Constructivismo"
+    },
+    {
+      "number": 27,
+      "content": "Suprematismo"
+    },
+    {
+      "number": 28,
+      "content": "Neoplasticismo"
+    },
+    {
+      "number": 29,
+      "content": "Bauhaus"
+    },
+    {
+      "number": 30,
+      "content": "Art déco"
+    },
+    {
+      "number": 31,
+      "content": "Abstracción geométrica"
+    },
+    {
+      "number": 32,
+      "content": "Expresionismo abstracto"
+    },
+    {
+      "number": 33,
+      "content": "Informalismo"
+    },
+    {
+      "number": 34,
+      "content": "Action painting"
+    },
+    {
+      "number": 35,
+      "content": "Pop art"
+    },
+    {
+      "number": 36,
+      "content": "Op art"
+    },
+    {
+      "number": 37,
+      "content": "Arte cinético"
+    },
+    {
+      "number": 38,
+      "content": "Minimalismo"
+    },
+    {
+      "number": 39,
+      "content": "Arte conceptual"
+    },
+    {
+      "number": 40,
+      "content": "Arte povera"
+    }
+  ]
+}

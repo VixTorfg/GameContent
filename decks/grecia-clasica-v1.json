@@ -1,0 +1,178 @@
+{
+  "id": "grecia-clasica",
+  "name": "Grecia clásica",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Grecia clásica",
+  "description": "Dioses, héroes y hoplitas: baja al Egeo y haz que tu equipo adivine la cuna de la filosofía, el teatro y la democracia.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B5E8C",
+    "colorSecondary": "#E8DCC0",
+    "colorText": "#FFFFFF",
+    "emoji": "🏛️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Esparta"
+    },
+    {
+      "number": 2,
+      "content": "Acrópolis"
+    },
+    {
+      "number": 3,
+      "content": "Ágora"
+    },
+    {
+      "number": 4,
+      "content": "Sócrates"
+    },
+    {
+      "number": 5,
+      "content": "Platón"
+    },
+    {
+      "number": 6,
+      "content": "Alejandro Magno"
+    },
+    {
+      "number": 7,
+      "content": "Pericles"
+    },
+    {
+      "number": 8,
+      "content": "Leónidas"
+    },
+    {
+      "number": 9,
+      "content": "Homero"
+    },
+    {
+      "number": 10,
+      "content": "Ilíada"
+    },
+    {
+      "number": 11,
+      "content": "Odisea"
+    },
+    {
+      "number": 12,
+      "content": "Troya"
+    },
+    {
+      "number": 13,
+      "content": "Caballo de Troya"
+    },
+    {
+      "number": 14,
+      "content": "Aquiles"
+    },
+    {
+      "number": 15,
+      "content": "Helena de Troya"
+    },
+    {
+      "number": 16,
+      "content": "Termópilas"
+    },
+    {
+      "number": 17,
+      "content": "Zeus"
+    },
+    {
+      "number": 18,
+      "content": "Hera"
+    },
+    {
+      "number": 19,
+      "content": "Poseidón"
+    },
+    {
+      "number": 20,
+      "content": "Atenea"
+    },
+    {
+      "number": 21,
+      "content": "Apolo"
+    },
+    {
+      "number": 22,
+      "content": "Afrodita"
+    },
+    {
+      "number": 23,
+      "content": "Ares"
+    },
+    {
+      "number": 24,
+      "content": "Artemisa"
+    },
+    {
+      "number": 25,
+      "content": "Hermes"
+    },
+    {
+      "number": 26,
+      "content": "Hades"
+    },
+    {
+      "number": 27,
+      "content": "Dioniso"
+    },
+    {
+      "number": 28,
+      "content": "Hefesto"
+    },
+    {
+      "number": 29,
+      "content": "Oráculo de Delfos"
+    },
+    {
+      "number": 30,
+      "content": "Titanes"
+    },
+    {
+      "number": 31,
+      "content": "Prometeo"
+    },
+    {
+      "number": 32,
+      "content": "Caja de Pandora"
+    },
+    {
+      "number": 33,
+      "content": "Centauro"
+    },
+    {
+      "number": 34,
+      "content": "Cíclope"
+    },
+    {
+      "number": 35,
+      "content": "Pegaso"
+    },
+    {
+      "number": 36,
+      "content": "Hidra de Lerna"
+    },
+    {
+      "number": 37,
+      "content": "Cerbero"
+    },
+    {
+      "number": 38,
+      "content": "Sirenas"
+    },
+    {
+      "number": 39,
+      "content": "Teseo"
+    },
+    {
+      "number": 40,
+      "content": "Perseo"
+    }
+  ]
+}

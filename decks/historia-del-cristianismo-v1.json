@@ -1,0 +1,178 @@
+{
+  "id": "historia-del-cristianismo",
+  "name": "Historia del cristianismo",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Historia del cristianismo",
+  "description": "De las catacumbas al cónclave: dos mil años de santos, concilios, cismas y procesiones para describir, decir en una palabra y hacer con mímica.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#4A2C6B",
+    "colorSecondary": "#C9A227",
+    "colorText": "#FFF8E7",
+    "emoji": "✝️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Jesús de Nazaret"
+    },
+    {
+      "number": 2,
+      "content": "Virgen María"
+    },
+    {
+      "number": 3,
+      "content": "Apóstol Pedro"
+    },
+    {
+      "number": 4,
+      "content": "Apóstol Pablo"
+    },
+    {
+      "number": 5,
+      "content": "Judas Iscariote"
+    },
+    {
+      "number": 6,
+      "content": "María Magdalena"
+    },
+    {
+      "number": 7,
+      "content": "Juan el Bautista"
+    },
+    {
+      "number": 8,
+      "content": "Anunciación"
+    },
+    {
+      "number": 9,
+      "content": "Reyes Magos"
+    },
+    {
+      "number": 10,
+      "content": "Crucifixión"
+    },
+    {
+      "number": 11,
+      "content": "Resurrección"
+    },
+    {
+      "number": 12,
+      "content": "Santo Sepulcro"
+    },
+    {
+      "number": 13,
+      "content": "Evangelio"
+    },
+    {
+      "number": 14,
+      "content": "Biblia"
+    },
+    {
+      "number": 15,
+      "content": "Catacumbas romanas"
+    },
+    {
+      "number": 16,
+      "content": "Mártir cristiano"
+    },
+    {
+      "number": 17,
+      "content": "Emperador Constantino"
+    },
+    {
+      "number": 18,
+      "content": "Edicto de Milán"
+    },
+    {
+      "number": 19,
+      "content": "Concilio de Nicea"
+    },
+    {
+      "number": 20,
+      "content": "San Agustín"
+    },
+    {
+      "number": 21,
+      "content": "Biblia Vulgata"
+    },
+    {
+      "number": 22,
+      "content": "Papa"
+    },
+    {
+      "number": 23,
+      "content": "Vaticano"
+    },
+    {
+      "number": 24,
+      "content": "Cónclave"
+    },
+    {
+      "number": 25,
+      "content": "Humo blanco"
+    },
+    {
+      "number": 26,
+      "content": "Cisma de Oriente"
+    },
+    {
+      "number": 27,
+      "content": "Iglesia ortodoxa"
+    },
+    {
+      "number": 28,
+      "content": "Icono bizantino"
+    },
+    {
+      "number": 29,
+      "content": "Santa Sofía"
+    },
+    {
+      "number": 30,
+      "content": "San Benito"
+    },
+    {
+      "number": 31,
+      "content": "Claustro"
+    },
+    {
+      "number": 32,
+      "content": "Canto gregoriano"
+    },
+    {
+      "number": 33,
+      "content": "San Francisco de Asís"
+    },
+    {
+      "number": 34,
+      "content": "Tomás de Aquino"
+    },
+    {
+      "number": 35,
+      "content": "Jesuitas"
+    },
+    {
+      "number": 36,
+      "content": "San Ignacio de Loyola"
+    },
+    {
+      "number": 37,
+      "content": "Noventa y cinco tesis"
+    },
+    {
+      "number": 38,
+      "content": "Reforma protestante"
+    },
+    {
+      "number": 39,
+      "content": "Juan Calvino"
+    },
+    {
+      "number": 40,
+      "content": "Enrique VIII"
+    }
+  ]
+}

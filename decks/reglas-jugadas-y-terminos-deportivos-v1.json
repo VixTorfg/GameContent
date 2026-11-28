@@ -1,0 +1,178 @@
+{
+  "id": "reglas-jugadas-y-terminos-deportivos",
+  "name": "Reglas, jugadas y términos deportivos",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Reglas, jugadas y términos deportivos",
+  "description": "Pitido inicial: faltas, jugadas y palabras de vestuario que todo aficionado conoce. Descríbelas, resúmelas en una palabra y luego... ¡mímica de árbitro!",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#1B6B3A",
+    "colorSecondary": "#F2A13B",
+    "colorText": "#FFFFFF",
+    "emoji": "🏟️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Tarjeta amarilla"
+    },
+    {
+      "number": 2,
+      "content": "Saque de banda"
+    },
+    {
+      "number": 3,
+      "content": "Saque de centro"
+    },
+    {
+      "number": 4,
+      "content": "Barrera"
+    },
+    {
+      "number": 5,
+      "content": "Regate"
+    },
+    {
+      "number": 6,
+      "content": "Caño"
+    },
+    {
+      "number": 7,
+      "content": "Pared"
+    },
+    {
+      "number": 8,
+      "content": "Paradón"
+    },
+    {
+      "number": 9,
+      "content": "Despeje"
+    },
+    {
+      "number": 10,
+      "content": "Tanda de penaltis"
+    },
+    {
+      "number": 11,
+      "content": "Prórroga"
+    },
+    {
+      "number": 12,
+      "content": "Muerte súbita"
+    },
+    {
+      "number": 13,
+      "content": "Empate"
+    },
+    {
+      "number": 14,
+      "content": "Marcador"
+    },
+    {
+      "number": 15,
+      "content": "Tiempo muerto"
+    },
+    {
+      "number": 16,
+      "content": "Banquillo"
+    },
+    {
+      "number": 17,
+      "content": "Alineación"
+    },
+    {
+      "number": 18,
+      "content": "Sustitución"
+    },
+    {
+      "number": 19,
+      "content": "Entrenador"
+    },
+    {
+      "number": 20,
+      "content": "Juez de línea"
+    },
+    {
+      "number": 21,
+      "content": "VAR"
+    },
+    {
+      "number": 22,
+      "content": "Descalificación"
+    },
+    {
+      "number": 23,
+      "content": "Dopaje"
+    },
+    {
+      "number": 24,
+      "content": "Salida en falso"
+    },
+    {
+      "number": 25,
+      "content": "Fotofinish"
+    },
+    {
+      "number": 26,
+      "content": "Récord del mundo"
+    },
+    {
+      "number": 27,
+      "content": "Línea de meta"
+    },
+    {
+      "number": 28,
+      "content": "Vuelta de honor"
+    },
+    {
+      "number": 29,
+      "content": "Calentamiento"
+    },
+    {
+      "number": 30,
+      "content": "Estiramientos"
+    },
+    {
+      "number": 31,
+      "content": "Pretemporada"
+    },
+    {
+      "number": 32,
+      "content": "Derbi"
+    },
+    {
+      "number": 33,
+      "content": "Partido amistoso"
+    },
+    {
+      "number": 34,
+      "content": "Ascenso de categoría"
+    },
+    {
+      "number": 35,
+      "content": "Descenso de categoría"
+    },
+    {
+      "number": 36,
+      "content": "Falta personal"
+    },
+    {
+      "number": 37,
+      "content": "Doble falta"
+    },
+    {
+      "number": 38,
+      "content": "Tie-break"
+    },
+    {
+      "number": 39,
+      "content": "Punto de partido"
+    },
+    {
+      "number": 40,
+      "content": "Revés"
+    }
+  ]
+}

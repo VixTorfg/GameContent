@@ -1,0 +1,178 @@
+{
+  "id": "rugby-y-deportes-de-contacto",
+  "name": "Rugby y deportes de contacto",
+  "version": 1,
+  "theme": "Deportes",
+  "subtheme": "Rugby y deportes de contacto",
+  "description": "Melés, nocauts y terceros tiempos: un mazo para los que no temen el barro ni los golpes. Agárrate fuerte y haz adivinar sin soltar el balón.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#14532D",
+    "colorSecondary": "#B45309",
+    "colorText": "#F5F5F4",
+    "emoji": "🏉"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Rugby"
+    },
+    {
+      "number": 2,
+      "content": "Rugby a siete"
+    },
+    {
+      "number": 3,
+      "content": "Melé"
+    },
+    {
+      "number": 4,
+      "content": "Saque de lateral"
+    },
+    {
+      "number": 5,
+      "content": "Ensayo"
+    },
+    {
+      "number": 6,
+      "content": "Transformación"
+    },
+    {
+      "number": 7,
+      "content": "Golpe de castigo"
+    },
+    {
+      "number": 8,
+      "content": "Drop"
+    },
+    {
+      "number": 9,
+      "content": "Patada a seguir"
+    },
+    {
+      "number": 10,
+      "content": "Pase hacia atrás"
+    },
+    {
+      "number": 11,
+      "content": "En avant"
+    },
+    {
+      "number": 12,
+      "content": "Maul"
+    },
+    {
+      "number": 13,
+      "content": "Ruck"
+    },
+    {
+      "number": 14,
+      "content": "Palos de rugby"
+    },
+    {
+      "number": 15,
+      "content": "Tercer tiempo"
+    },
+    {
+      "number": 16,
+      "content": "Haka"
+    },
+    {
+      "number": 17,
+      "content": "All Blacks"
+    },
+    {
+      "number": 18,
+      "content": "Los Pumas"
+    },
+    {
+      "number": 19,
+      "content": "Seis Naciones"
+    },
+    {
+      "number": 20,
+      "content": "Copa del Mundo de Rugby"
+    },
+    {
+      "number": 21,
+      "content": "Jonah Lomu"
+    },
+    {
+      "number": 22,
+      "content": "Jonny Wilkinson"
+    },
+    {
+      "number": 23,
+      "content": "Talonador"
+    },
+    {
+      "number": 24,
+      "content": "Medio melé"
+    },
+    {
+      "number": 25,
+      "content": "Medio apertura"
+    },
+    {
+      "number": 26,
+      "content": "Pilar"
+    },
+    {
+      "number": 27,
+      "content": "Oreja de coliflor"
+    },
+    {
+      "number": 28,
+      "content": "Camiseta de rugby"
+    },
+    {
+      "number": 29,
+      "content": "Botas de tacos"
+    },
+    {
+      "number": 30,
+      "content": "Casco de rugby"
+    },
+    {
+      "number": 31,
+      "content": "Boxeo"
+    },
+    {
+      "number": 32,
+      "content": "Cuadrilátero"
+    },
+    {
+      "number": 33,
+      "content": "Guantes de boxeo"
+    },
+    {
+      "number": 34,
+      "content": "Saco de boxeo"
+    },
+    {
+      "number": 35,
+      "content": "Nocaut"
+    },
+    {
+      "number": 36,
+      "content": "Gancho"
+    },
+    {
+      "number": 37,
+      "content": "Campana del ring"
+    },
+    {
+      "number": 38,
+      "content": "Tirar la toalla"
+    },
+    {
+      "number": 39,
+      "content": "Cinturón de campeón"
+    },
+    {
+      "number": 40,
+      "content": "Muhammad Ali"
+    }
+  ]
+}

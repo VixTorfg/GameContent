@@ -1,0 +1,178 @@
+{
+  "id": "primera-y-segunda-guerra-mundial",
+  "name": "Primera y Segunda Guerra Mundial",
+  "version": 1,
+  "theme": "Historia",
+  "subtheme": "Primera y Segunda Guerra Mundial",
+  "description": "De las trincheras del Somme al desembarco de Normandía: mazo de batallas, inventos, líderes y símbolos de las dos grandes guerras del siglo XX.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#3F4A3C",
+    "colorSecondary": "#8C7B5A",
+    "colorText": "#F2EFE6",
+    "emoji": "🪖"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Primera Guerra Mundial"
+    },
+    {
+      "number": 2,
+      "content": "Segunda Guerra Mundial"
+    },
+    {
+      "number": 3,
+      "content": "Trinchera"
+    },
+    {
+      "number": 4,
+      "content": "Tierra de nadie"
+    },
+    {
+      "number": 5,
+      "content": "Alambre de espino"
+    },
+    {
+      "number": 6,
+      "content": "Máscara antigás"
+    },
+    {
+      "number": 7,
+      "content": "Bayoneta"
+    },
+    {
+      "number": 8,
+      "content": "Ametralladora"
+    },
+    {
+      "number": 9,
+      "content": "Tanque de guerra"
+    },
+    {
+      "number": 10,
+      "content": "Zepelín"
+    },
+    {
+      "number": 11,
+      "content": "Barón Rojo"
+    },
+    {
+      "number": 12,
+      "content": "Submarino"
+    },
+    {
+      "number": 13,
+      "content": "Torpedo"
+    },
+    {
+      "number": 14,
+      "content": "Lusitania"
+    },
+    {
+      "number": 15,
+      "content": "Batalla del Somme"
+    },
+    {
+      "number": 16,
+      "content": "Batalla de Verdún"
+    },
+    {
+      "number": 17,
+      "content": "Armisticio"
+    },
+    {
+      "number": 18,
+      "content": "Tratado de Versalles"
+    },
+    {
+      "number": 19,
+      "content": "Sociedad de Naciones"
+    },
+    {
+      "number": 20,
+      "content": "Soldado desconocido"
+    },
+    {
+      "number": 21,
+      "content": "Paloma mensajera"
+    },
+    {
+      "number": 22,
+      "content": "Casco de acero"
+    },
+    {
+      "number": 23,
+      "content": "Adolf Hitler"
+    },
+    {
+      "number": 24,
+      "content": "Winston Churchill"
+    },
+    {
+      "number": 25,
+      "content": "Franklin D. Roosevelt"
+    },
+    {
+      "number": 26,
+      "content": "Iósif Stalin"
+    },
+    {
+      "number": 27,
+      "content": "Benito Mussolini"
+    },
+    {
+      "number": 28,
+      "content": "Charles de Gaulle"
+    },
+    {
+      "number": 29,
+      "content": "Ana Frank"
+    },
+    {
+      "number": 30,
+      "content": "Oskar Schindler"
+    },
+    {
+      "number": 31,
+      "content": "Tercer Reich"
+    },
+    {
+      "number": 32,
+      "content": "Blitzkrieg"
+    },
+    {
+      "number": 33,
+      "content": "Invasión de Polonia"
+    },
+    {
+      "number": 34,
+      "content": "Batalla de Inglaterra"
+    },
+    {
+      "number": 35,
+      "content": "Pearl Harbor"
+    },
+    {
+      "number": 36,
+      "content": "Desembarco de Normandía"
+    },
+    {
+      "number": 37,
+      "content": "Batalla de Stalingrado"
+    },
+    {
+      "number": 38,
+      "content": "Mariscal Rommel"
+    },
+    {
+      "number": 39,
+      "content": "Resistencia francesa"
+    },
+    {
+      "number": 40,
+      "content": "Holocausto"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "id": "animales-de-espana",
+  "name": "Animales de España",
+  "version": 1,
+  "theme": "Ciencia",
+  "subtheme": "Animales de España",
+  "description": "Del lince del monte mediterráneo a la cigarra del verano: adivina la fauna que vive, vuela y repta por España.",
+  "language": "es",
+  "cardCount": 40,
+  "aesthetics": {
+    "colorPrimary": "#2E6B4F",
+    "colorSecondary": "#E0B64C",
+    "colorText": "#FFFFFF",
+    "emoji": "🦅"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Lince ibérico"
+    },
+    {
+      "number": 2,
+      "content": "Lobo ibérico"
+    },
+    {
+      "number": 3,
+      "content": "Oso pardo"
+    },
+    {
+      "number": 4,
+      "content": "Jabalí"
+    },
+    {
+      "number": 5,
+      "content": "Ciervo"
+    },
+    {
+      "number": 6,
+      "content": "Corzo"
+    },
+    {
+      "number": 7,
+      "content": "Cabra montés"
+    },
+    {
+      "number": 8,
+      "content": "Rebeco"
+    },
+    {
+      "number": 9,
+      "content": "Tejón"
+    },
+    {
+      "number": 10,
+      "content": "Gato montés"
+    },
+    {
+      "number": 11,
+      "content": "Ardilla roja"
+    },
+    {
+      "number": 12,
+      "content": "Conejo"
+    },
+    {
+      "number": 13,
+      "content": "Toro bravo"
+    },
+    {
+      "number": 14,
+      "content": "Gineta"
+    },
+    {
+      "number": 15,
+      "content": "Águila imperial"
+    },
+    {
+      "number": 16,
+      "content": "Quebrantahuesos"
+    },
+    {
+      "number": 17,
+      "content": "Halcón peregrino"
+    },
+    {
+      "number": 18,
+      "content": "Milano real"
+    },
+    {
+      "number": 19,
+      "content": "Búho real"
+    },
+    {
+      "number": 20,
+      "content": "Lechuza"
+    },
+    {
+      "number": 21,
+      "content": "Urraca"
+    },
+    {
+      "number": 22,
+      "content": "Golondrina"
+    },
+    {
+      "number": 23,
+      "content": "Vencejo"
+    },
+    {
+      "number": 24,
+      "content": "Gorrión"
+    },
+    {
+      "number": 25,
+      "content": "Mirlo"
+    },
+    {
+      "number": 26,
+      "content": "Petirrojo"
+    },
+    {
+      "number": 27,
+      "content": "Perdiz roja"
+    },
+    {
+      "number": 28,
+      "content": "Avutarda"
+    },
+    {
+      "number": 29,
+      "content": "Grulla"
+    },
+    {
+      "number": 30,
+      "content": "Gaviota"
+    },
+    {
+      "number": 31,
+      "content": "Abubilla"
+    },
+    {
+      "number": 32,
+      "content": "Cuco"
+    },
+    {
+      "number": 33,
+      "content": "Lagarto ocelado"
+    },
+    {
+      "number": 34,
+      "content": "Lagartija"
+    },
+    {
+      "number": 35,
+      "content": "Camaleón común"
+    },
+    {
+      "number": 36,
+      "content": "Culebra"
+    },
+    {
+      "number": 37,
+      "content": "Víbora"
+    },
+    {
+      "number": 38,
+      "content": "Salamandra"
+    },
+    {
+      "number": 39,
+      "content": "Sapo común"
+    },
+    {
+      "number": 40,
+      "content": "Rana verde"
+    }
+  ]
+}
