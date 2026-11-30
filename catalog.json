@@ -11,8 +11,8 @@
       "language": "es",
       "cardCount": 40,
       "difficulty": "medium",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 50,
       "aesthetics": {
         "colorPrimary": "#0A4D68",
         "colorSecondary": "#4ECDC4",
@@ -31,8 +31,8 @@
       "language": "es",
       "cardCount": 40,
       "difficulty": "medium",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 50,
       "aesthetics": {
         "colorPrimary": "#B8651B",
         "colorSecondary": "#F2D9A0",
@@ -51,8 +51,8 @@
       "language": "es",
       "cardCount": 40,
       "difficulty": "medium",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 50,
       "aesthetics": {
         "colorPrimary": "#2E6B4F",
         "colorSecondary": "#E0B64C",
