@@ -1,5 +1,13 @@
 {
-  "featuredDeckId": "",
-  "banner": {},
-  "offers": []
+  "featuredDeckId": null,
+  "banner": null,
+  "offers": [
+    {
+      "deckId": "animales-marinos",
+      "type": "discount",
+      "discountPct": 30,
+      "from": "2026-12-01",
+      "to": "2026-12-07"
+    }
+  ]
 }
