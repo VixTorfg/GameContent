@@ -531,7 +531,7 @@
       "language": "es",
       "cardCount": 114,
       "difficulty": "hard",
-      "premium": false,
+      "premium": true,
       "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#1B1033",
