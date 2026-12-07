@@ -6,7 +6,7 @@
   "subtheme": "Animales de la sabana",
   "description": "Melena al viento y polvo dorado: cruza la gran llanura africana imitando garras, cuernos, trompas y colmillos antes de que suene el cronómetro.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#B8651B",
     "colorSecondary": "#F2D9A0",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Cocodrilo del Nilo"
+    },
+    {
+      "number": 41,
+      "content": "Rinoceronte negro"
+    },
+    {
+      "number": 42,
+      "content": "Gorila"
+    },
+    {
+      "number": 43,
+      "content": "Chimpancé"
+    },
+    {
+      "number": 44,
+      "content": "Bonobo"
+    },
+    {
+      "number": 45,
+      "content": "Mandril"
+    },
+    {
+      "number": 46,
+      "content": "Mono colobo"
+    },
+    {
+      "number": 47,
+      "content": "Mono verde"
+    },
+    {
+      "number": 48,
+      "content": "Gálago"
+    },
+    {
+      "number": 49,
+      "content": "Lémur"
+    },
+    {
+      "number": 50,
+      "content": "Okapi"
+    },
+    {
+      "number": 51,
+      "content": "Antílope sable"
+    },
+    {
+      "number": 52,
+      "content": "Antílope acuático"
+    },
+    {
+      "number": 53,
+      "content": "Topi"
+    },
+    {
+      "number": 54,
+      "content": "Springbok"
+    },
+    {
+      "number": 55,
+      "content": "Dik-dik"
+    },
+    {
+      "number": 56,
+      "content": "Gerenuk"
+    },
+    {
+      "number": 57,
+      "content": "Nyala"
+    },
+    {
+      "number": 58,
+      "content": "Bongo"
+    },
+    {
+      "number": 59,
+      "content": "Addax"
+    },
+    {
+      "number": 60,
+      "content": "Dromedario"
+    },
+    {
+      "number": 61,
+      "content": "Potamóquero"
+    },
+    {
+      "number": 62,
+      "content": "Serval"
+    },
+    {
+      "number": 63,
+      "content": "Civeta"
+    },
+    {
+      "number": 64,
+      "content": "Jineta"
+    },
+    {
+      "number": 65,
+      "content": "Ratel"
+    },
+    {
+      "number": 66,
+      "content": "Lobo etíope"
+    },
+    {
+      "number": 67,
+      "content": "Fénec"
+    },
+    {
+      "number": 68,
+      "content": "Proteles"
+    },
+    {
+      "number": 69,
+      "content": "Damán"
+    },
+    {
+      "number": 70,
+      "content": "Musaraña elefante"
+    },
+    {
+      "number": 71,
+      "content": "Ardilla terrestre"
+    },
+    {
+      "number": 72,
+      "content": "Rata topo desnuda"
+    },
+    {
+      "number": 73,
+      "content": "Erizo africano"
+    },
+    {
+      "number": 74,
+      "content": "Jerbo"
+    },
+    {
+      "number": 75,
+      "content": "Lobo marino del Cabo"
+    },
+    {
+      "number": 76,
+      "content": "Águila marcial"
+    },
+    {
+      "number": 77,
+      "content": "Águila pescadora"
+    },
+    {
+      "number": 78,
+      "content": "Cálao"
+    },
+    {
+      "number": 79,
+      "content": "Grulla coronada"
+    },
+    {
+      "number": 80,
+      "content": "Avutarda kori"
+    },
+    {
+      "number": 81,
+      "content": "Ibis sagrado"
+    },
+    {
+      "number": 82,
+      "content": "Picozapato"
+    },
+    {
+      "number": 83,
+      "content": "Tejedor"
+    },
+    {
+      "number": 84,
+      "content": "Picabueyes"
+    },
+    {
+      "number": 85,
+      "content": "Estornino soberbio"
+    },
+    {
+      "number": 86,
+      "content": "Carraca lila"
+    },
+    {
+      "number": 87,
+      "content": "Turaco"
+    },
+    {
+      "number": 88,
+      "content": "Loro gris"
+    },
+    {
+      "number": 89,
+      "content": "Pingüino africano"
+    },
+    {
+      "number": 90,
+      "content": "Jabirú"
+    },
+    {
+      "number": 91,
+      "content": "Lechuza"
+    },
+    {
+      "number": 92,
+      "content": "Martín pescador"
+    },
+    {
+      "number": 93,
+      "content": "Mamba negra"
+    },
+    {
+      "number": 94,
+      "content": "Cobra"
+    },
+    {
+      "number": 95,
+      "content": "Pitón"
+    },
+    {
+      "number": 96,
+      "content": "Víbora bufadora"
+    },
+    {
+      "number": 97,
+      "content": "Boomslang"
+    },
+    {
+      "number": 98,
+      "content": "Varano"
+    },
+    {
+      "number": 99,
+      "content": "Camaleón"
+    },
+    {
+      "number": 100,
+      "content": "Agama"
+    },
+    {
+      "number": 101,
+      "content": "Salamanquesa"
+    },
+    {
+      "number": 102,
+      "content": "Tortuga leopardo"
+    },
+    {
+      "number": 103,
+      "content": "Rana toro africana"
+    },
+    {
+      "number": 104,
+      "content": "Tilapia"
+    },
+    {
+      "number": 105,
+      "content": "Perca del Nilo"
+    },
+    {
+      "number": 106,
+      "content": "Pez gato"
+    },
+    {
+      "number": 107,
+      "content": "Pez pulmonado"
+    },
+    {
+      "number": 108,
+      "content": "Pez tigre"
+    },
+    {
+      "number": 109,
+      "content": "Termita"
+    },
+    {
+      "number": 110,
+      "content": "Escarabajo pelotero"
+    },
+    {
+      "number": 111,
+      "content": "Escorpión"
+    },
+    {
+      "number": 112,
+      "content": "Tarántula"
+    },
+    {
+      "number": 113,
+      "content": "Mosca tsetsé"
+    },
+    {
+      "number": 114,
+      "content": "Mosquito"
+    },
+    {
+      "number": 115,
+      "content": "Langosta del desierto"
+    },
+    {
+      "number": 116,
+      "content": "Hormiga legionaria"
+    },
+    {
+      "number": 117,
+      "content": "Mantis religiosa"
+    },
+    {
+      "number": 118,
+      "content": "Milpiés gigante"
+    },
+    {
+      "number": 119,
+      "content": "Mariposa"
+    },
+    {
+      "number": 120,
+      "content": "Caracol gigante africano"
     }
   ]
 }

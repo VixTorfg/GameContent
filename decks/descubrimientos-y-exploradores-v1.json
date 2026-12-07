@@ -6,7 +6,7 @@
   "subtheme": "Descubrimientos y exploradores",
   "description": "Iza velas, ajusta el sextante y lánzate a lo desconocido: navegantes, hielos polares, rutas legendarias y tesoros por descubrir.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1B3A5C",
     "colorSecondary": "#C9A227",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Ruta de la Seda"
+    },
+    {
+      "number": 41,
+      "content": "Leif Erikson"
+    },
+    {
+      "number": 42,
+      "content": "Bartolomé Díaz"
+    },
+    {
+      "number": 43,
+      "content": "Cabeza de Vaca"
+    },
+    {
+      "number": 44,
+      "content": "Francis Drake"
+    },
+    {
+      "number": 45,
+      "content": "Henry Morton Stanley"
+    },
+    {
+      "number": 46,
+      "content": "Charles Darwin"
+    },
+    {
+      "number": 47,
+      "content": "Robert Peary"
+    },
+    {
+      "number": 48,
+      "content": "Tenzing Norgay"
+    },
+    {
+      "number": 49,
+      "content": "Yuri Gagarin"
+    },
+    {
+      "number": 50,
+      "content": "Neil Armstrong"
+    },
+    {
+      "number": 51,
+      "content": "Isabel la Católica"
+    },
+    {
+      "number": 52,
+      "content": "Enrique el Navegante"
+    },
+    {
+      "number": 53,
+      "content": "Lewis y Clark"
+    },
+    {
+      "number": 54,
+      "content": "Indiana Jones"
+    },
+    {
+      "number": 55,
+      "content": "Phileas Fogg"
+    },
+    {
+      "number": 56,
+      "content": "Polo Norte"
+    },
+    {
+      "number": 57,
+      "content": "Polo Sur"
+    },
+    {
+      "number": 58,
+      "content": "Antártida"
+    },
+    {
+      "number": 59,
+      "content": "Océano Pacífico"
+    },
+    {
+      "number": 60,
+      "content": "Estrecho de Magallanes"
+    },
+    {
+      "number": 61,
+      "content": "Cabo de Buena Esperanza"
+    },
+    {
+      "number": 62,
+      "content": "Fuentes del Nilo"
+    },
+    {
+      "number": 63,
+      "content": "Everest"
+    },
+    {
+      "number": 64,
+      "content": "Amazonas"
+    },
+    {
+      "number": 65,
+      "content": "Islas Galápagos"
+    },
+    {
+      "number": 66,
+      "content": "Machu Picchu"
+    },
+    {
+      "number": 67,
+      "content": "Tumba de Tutankamón"
+    },
+    {
+      "number": 68,
+      "content": "El Dorado"
+    },
+    {
+      "number": 69,
+      "content": "Fuente de la eterna juventud"
+    },
+    {
+      "number": 70,
+      "content": "Atlántida"
+    },
+    {
+      "number": 71,
+      "content": "Isla desierta"
+    },
+    {
+      "number": 72,
+      "content": "Luna"
+    },
+    {
+      "number": 73,
+      "content": "Especias"
+    },
+    {
+      "number": 74,
+      "content": "Brújula"
+    },
+    {
+      "number": 75,
+      "content": "Reloj de arena"
+    },
+    {
+      "number": 76,
+      "content": "Ancla"
+    },
+    {
+      "number": 77,
+      "content": "Timón"
+    },
+    {
+      "number": 78,
+      "content": "Vela"
+    },
+    {
+      "number": 79,
+      "content": "Mástil"
+    },
+    {
+      "number": 80,
+      "content": "Vigía"
+    },
+    {
+      "number": 81,
+      "content": "Capitán"
+    },
+    {
+      "number": 82,
+      "content": "Tripulación"
+    },
+    {
+      "number": 83,
+      "content": "Motín"
+    },
+    {
+      "number": 84,
+      "content": "Escorbuto"
+    },
+    {
+      "number": 85,
+      "content": "Tormenta en alta mar"
+    },
+    {
+      "number": 86,
+      "content": "Calma chicha"
+    },
+    {
+      "number": 87,
+      "content": "Polizón"
+    },
+    {
+      "number": 88,
+      "content": "Bodega"
+    },
+    {
+      "number": 89,
+      "content": "Provisiones"
+    },
+    {
+      "number": 90,
+      "content": "Barril"
+    },
+    {
+      "number": 91,
+      "content": "Bote salvavidas"
+    },
+    {
+      "number": 92,
+      "content": "Mensaje en una botella"
+    },
+    {
+      "number": 93,
+      "content": "Faro"
+    },
+    {
+      "number": 94,
+      "content": "Expedición"
+    },
+    {
+      "number": 95,
+      "content": "Trineo de perros"
+    },
+    {
+      "number": 96,
+      "content": "Iglú"
+    },
+    {
+      "number": 97,
+      "content": "Piolet"
+    },
+    {
+      "number": 98,
+      "content": "Tienda de campaña"
+    },
+    {
+      "number": 99,
+      "content": "Campamento base"
+    },
+    {
+      "number": 100,
+      "content": "Machete"
+    },
+    {
+      "number": 101,
+      "content": "Cantimplora"
+    },
+    {
+      "number": 102,
+      "content": "Salacot"
+    },
+    {
+      "number": 103,
+      "content": "Prismáticos"
+    },
+    {
+      "number": 104,
+      "content": "Lupa"
+    },
+    {
+      "number": 105,
+      "content": "Diario de viaje"
+    },
+    {
+      "number": 106,
+      "content": "Guía local"
+    },
+    {
+      "number": 107,
+      "content": "Camello"
+    },
+    {
+      "number": 108,
+      "content": "Caravana"
+    },
+    {
+      "number": 109,
+      "content": "Submarino"
+    },
+    {
+      "number": 110,
+      "content": "Globo aerostático"
+    },
+    {
+      "number": 111,
+      "content": "Avioneta"
+    },
+    {
+      "number": 112,
+      "content": "Cohete"
+    },
+    {
+      "number": 113,
+      "content": "Fósil"
+    },
+    {
+      "number": 114,
+      "content": "Excavación"
+    },
+    {
+      "number": 115,
+      "content": "Tesoro"
+    },
+    {
+      "number": 116,
+      "content": "Mapa del tesoro"
+    },
+    {
+      "number": 117,
+      "content": "Bandera"
+    },
+    {
+      "number": 118,
+      "content": "Nativos"
+    },
+    {
+      "number": 119,
+      "content": "Selva virgen"
+    },
+    {
+      "number": 120,
+      "content": "Arenas movedizas"
     }
   ]
 }

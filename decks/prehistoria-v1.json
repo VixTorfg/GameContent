@@ -6,7 +6,7 @@
   "subtheme": "Prehistoria",
   "description": "Del primer fuego a los dólmenes: pinta bisontes, caza mamuts e invéntate la rueda antes de que se acabe el tiempo.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#6B4A2F",
     "colorSecondary": "#D9A468",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Collar de dientes"
+    },
+    {
+      "number": 41,
+      "content": "Cavernícola"
+    },
+    {
+      "number": 42,
+      "content": "Cueva"
+    },
+    {
+      "number": 43,
+      "content": "Hoguera"
+    },
+    {
+      "number": 44,
+      "content": "Fuego"
+    },
+    {
+      "number": 45,
+      "content": "Piedra"
+    },
+    {
+      "number": 46,
+      "content": "Hueso"
+    },
+    {
+      "number": 47,
+      "content": "Cuerno"
+    },
+    {
+      "number": 48,
+      "content": "Taparrabos"
+    },
+    {
+      "number": 49,
+      "content": "Barba"
+    },
+    {
+      "number": 50,
+      "content": "Gruñido"
+    },
+    {
+      "number": 51,
+      "content": "Rueda"
+    },
+    {
+      "number": 52,
+      "content": "Agricultura"
+    },
+    {
+      "number": 53,
+      "content": "Ganadería"
+    },
+    {
+      "number": 54,
+      "content": "Trigo"
+    },
+    {
+      "number": 55,
+      "content": "Pan"
+    },
+    {
+      "number": 56,
+      "content": "Aldea"
+    },
+    {
+      "number": 57,
+      "content": "Cabaña"
+    },
+    {
+      "number": 58,
+      "content": "Choza"
+    },
+    {
+      "number": 59,
+      "content": "Tienda de pieles"
+    },
+    {
+      "number": 60,
+      "content": "Vasija de barro"
+    },
+    {
+      "number": 61,
+      "content": "Cesta"
+    },
+    {
+      "number": 62,
+      "content": "Aguja de hueso"
+    },
+    {
+      "number": 63,
+      "content": "Cazar"
+    },
+    {
+      "number": 64,
+      "content": "Pescar"
+    },
+    {
+      "number": 65,
+      "content": "Recolectar frutos"
+    },
+    {
+      "number": 66,
+      "content": "Pintar en la pared"
+    },
+    {
+      "number": 67,
+      "content": "Tallar piedra"
+    },
+    {
+      "number": 68,
+      "content": "Encender una antorcha"
+    },
+    {
+      "number": 69,
+      "content": "Dormir en la cueva"
+    },
+    {
+      "number": 70,
+      "content": "Correr delante de un mamut"
+    },
+    {
+      "number": 71,
+      "content": "Lanzar una piedra"
+    },
+    {
+      "number": 72,
+      "content": "Trepar a un árbol"
+    },
+    {
+      "number": 73,
+      "content": "Bailar alrededor del fuego"
+    },
+    {
+      "number": 74,
+      "content": "Arco y flechas"
+    },
+    {
+      "number": 75,
+      "content": "Honda"
+    },
+    {
+      "number": 76,
+      "content": "Cuchillo de piedra"
+    },
+    {
+      "number": 77,
+      "content": "Trampa"
+    },
+    {
+      "number": 78,
+      "content": "Canoa"
+    },
+    {
+      "number": 79,
+      "content": "Antorcha"
+    },
+    {
+      "number": 80,
+      "content": "Tambor"
+    },
+    {
+      "number": 81,
+      "content": "Flauta de hueso"
+    },
+    {
+      "number": 82,
+      "content": "Amuleto"
+    },
+    {
+      "number": 83,
+      "content": "Bisonte"
+    },
+    {
+      "number": 84,
+      "content": "Ciervo"
+    },
+    {
+      "number": 85,
+      "content": "Jabalí"
+    },
+    {
+      "number": 86,
+      "content": "Lobo"
+    },
+    {
+      "number": 87,
+      "content": "Caballo salvaje"
+    },
+    {
+      "number": 88,
+      "content": "Perro"
+    },
+    {
+      "number": 89,
+      "content": "Cabra"
+    },
+    {
+      "number": 90,
+      "content": "Conejo"
+    },
+    {
+      "number": 91,
+      "content": "Pez"
+    },
+    {
+      "number": 92,
+      "content": "Serpiente"
+    },
+    {
+      "number": 93,
+      "content": "Águila"
+    },
+    {
+      "number": 94,
+      "content": "Bayas"
+    },
+    {
+      "number": 95,
+      "content": "Setas"
+    },
+    {
+      "number": 96,
+      "content": "Miel"
+    },
+    {
+      "number": 97,
+      "content": "Carne asada"
+    },
+    {
+      "number": 98,
+      "content": "Dinosaurio"
+    },
+    {
+      "number": 99,
+      "content": "T-Rex"
+    },
+    {
+      "number": 100,
+      "content": "Meteorito"
+    },
+    {
+      "number": 101,
+      "content": "Fósil"
+    },
+    {
+      "number": 102,
+      "content": "Huella"
+    },
+    {
+      "number": 103,
+      "content": "Esqueleto"
+    },
+    {
+      "number": 104,
+      "content": "Cráneo"
+    },
+    {
+      "number": 105,
+      "content": "Arqueólogo"
+    },
+    {
+      "number": 106,
+      "content": "Excavación"
+    },
+    {
+      "number": 107,
+      "content": "Dolmen"
+    },
+    {
+      "number": 108,
+      "content": "Menhir"
+    },
+    {
+      "number": 109,
+      "content": "Stonehenge"
+    },
+    {
+      "number": 110,
+      "content": "Cuevas de Altamira"
+    },
+    {
+      "number": 111,
+      "content": "Edad del Hielo"
+    },
+    {
+      "number": 112,
+      "content": "Glaciar"
+    },
+    {
+      "number": 113,
+      "content": "Volcán"
+    },
+    {
+      "number": 114,
+      "content": "Rayo"
+    },
+    {
+      "number": 115,
+      "content": "Montaña"
+    },
+    {
+      "number": 116,
+      "content": "Nieve"
+    },
+    {
+      "number": 117,
+      "content": "Chamán"
+    },
+    {
+      "number": 118,
+      "content": "Cazador"
+    },
+    {
+      "number": 119,
+      "content": "Los Picapiedra"
+    },
+    {
+      "number": 120,
+      "content": "Ice Age"
     }
   ]
 }

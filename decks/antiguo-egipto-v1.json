@@ -6,7 +6,7 @@
   "subtheme": "Antiguo Egipto",
   "description": "Faraones, dioses con cabeza de animal y tumbas selladas: descifra el enigma del Nilo antes de que se agote el tiempo.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1C3F94",
     "colorSecondary": "#D4AF37",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Maldición del faraón"
+    },
+    {
+      "number": 41,
+      "content": "Pirámide"
+    },
+    {
+      "number": 42,
+      "content": "Momia"
+    },
+    {
+      "number": 43,
+      "content": "Río Nilo"
+    },
+    {
+      "number": 44,
+      "content": "Desierto"
+    },
+    {
+      "number": 45,
+      "content": "Oasis"
+    },
+    {
+      "number": 46,
+      "content": "Alejandría"
+    },
+    {
+      "number": 47,
+      "content": "Menfis"
+    },
+    {
+      "number": 48,
+      "content": "Tebas"
+    },
+    {
+      "number": 49,
+      "content": "Luxor"
+    },
+    {
+      "number": 50,
+      "content": "Abu Simbel"
+    },
+    {
+      "number": 51,
+      "content": "Valle de las Reinas"
+    },
+    {
+      "number": 52,
+      "content": "Biblioteca de Alejandría"
+    },
+    {
+      "number": 53,
+      "content": "Faro de Alejandría"
+    },
+    {
+      "number": 54,
+      "content": "Kefrén"
+    },
+    {
+      "number": 55,
+      "content": "Imhotep"
+    },
+    {
+      "number": 56,
+      "content": "Nefertari"
+    },
+    {
+      "number": 57,
+      "content": "Ptolomeo"
+    },
+    {
+      "number": 58,
+      "content": "Howard Carter"
+    },
+    {
+      "number": 59,
+      "content": "Champollion"
+    },
+    {
+      "number": 60,
+      "content": "Julio César"
+    },
+    {
+      "number": 61,
+      "content": "Marco Antonio"
+    },
+    {
+      "number": 62,
+      "content": "Moisés"
+    },
+    {
+      "number": 63,
+      "content": "Seth"
+    },
+    {
+      "number": 64,
+      "content": "Hathor"
+    },
+    {
+      "number": 65,
+      "content": "Amón"
+    },
+    {
+      "number": 66,
+      "content": "Atón"
+    },
+    {
+      "number": 67,
+      "content": "Sobek"
+    },
+    {
+      "number": 68,
+      "content": "Sejmet"
+    },
+    {
+      "number": 69,
+      "content": "Maat"
+    },
+    {
+      "number": 70,
+      "content": "Apofis"
+    },
+    {
+      "number": 71,
+      "content": "Juicio del alma"
+    },
+    {
+      "number": 72,
+      "content": "Balanza y pluma"
+    },
+    {
+      "number": 73,
+      "content": "Más allá"
+    },
+    {
+      "number": 74,
+      "content": "Vendas de lino"
+    },
+    {
+      "number": 75,
+      "content": "Natrón"
+    },
+    {
+      "number": 76,
+      "content": "Amuleto"
+    },
+    {
+      "number": 77,
+      "content": "Tesoro funerario"
+    },
+    {
+      "number": 78,
+      "content": "Trampa en la pirámide"
+    },
+    {
+      "number": 79,
+      "content": "Pasadizo secreto"
+    },
+    {
+      "number": 80,
+      "content": "Excavación arqueológica"
+    },
+    {
+      "number": 81,
+      "content": "Arqueólogo"
+    },
+    {
+      "number": 82,
+      "content": "Cobra"
+    },
+    {
+      "number": 83,
+      "content": "Cocodrilo"
+    },
+    {
+      "number": 84,
+      "content": "Gato sagrado"
+    },
+    {
+      "number": 85,
+      "content": "Halcón"
+    },
+    {
+      "number": 86,
+      "content": "Ibis"
+    },
+    {
+      "number": 87,
+      "content": "Camello"
+    },
+    {
+      "number": 88,
+      "content": "Hipopótamo"
+    },
+    {
+      "number": 89,
+      "content": "Chacal"
+    },
+    {
+      "number": 90,
+      "content": "Escorpión"
+    },
+    {
+      "number": 91,
+      "content": "Flor de loto"
+    },
+    {
+      "number": 92,
+      "content": "Cartucho real"
+    },
+    {
+      "number": 93,
+      "content": "Corona doble"
+    },
+    {
+      "number": 94,
+      "content": "Ureo"
+    },
+    {
+      "number": 95,
+      "content": "Barba postiza"
+    },
+    {
+      "number": 96,
+      "content": "Trono de oro"
+    },
+    {
+      "number": 97,
+      "content": "Pintura de ojos"
+    },
+    {
+      "number": 98,
+      "content": "Peluca"
+    },
+    {
+      "number": 99,
+      "content": "Sandalias"
+    },
+    {
+      "number": 100,
+      "content": "Falda de lino"
+    },
+    {
+      "number": 101,
+      "content": "Esclavo"
+    },
+    {
+      "number": 102,
+      "content": "Constructor de pirámides"
+    },
+    {
+      "number": 103,
+      "content": "Bloque de piedra"
+    },
+    {
+      "number": 104,
+      "content": "Rampa"
+    },
+    {
+      "number": 105,
+      "content": "Campesino"
+    },
+    {
+      "number": 106,
+      "content": "Sacerdote"
+    },
+    {
+      "number": 107,
+      "content": "Soldado"
+    },
+    {
+      "number": 108,
+      "content": "Carro de guerra"
+    },
+    {
+      "number": 109,
+      "content": "Arco y flecha"
+    },
+    {
+      "number": 110,
+      "content": "Falúa"
+    },
+    {
+      "number": 111,
+      "content": "Cebada"
+    },
+    {
+      "number": 112,
+      "content": "Cerveza"
+    },
+    {
+      "number": 113,
+      "content": "Pan"
+    },
+    {
+      "number": 114,
+      "content": "Senet"
+    },
+    {
+      "number": 115,
+      "content": "Arpa"
+    },
+    {
+      "number": 116,
+      "content": "Bailarina"
+    },
+    {
+      "number": 117,
+      "content": "Abanico de plumas"
+    },
+    {
+      "number": 118,
+      "content": "Perfume"
+    },
+    {
+      "number": 119,
+      "content": "Calendario solar"
+    },
+    {
+      "number": 120,
+      "content": "Las diez plagas"
     }
   ]
 }

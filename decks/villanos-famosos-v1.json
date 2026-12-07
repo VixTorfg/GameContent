@@ -6,7 +6,7 @@
   "subtheme": "Villanos famosos",
   "description": "Máscaras, risas siniestras y planes maléficos: haz que tu equipo adivine a los malos más temibles de la pantalla antes de que se acabe el tiempo.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#2B1B3D",
     "colorSecondary": "#9B2242",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Dos Caras"
+    },
+    {
+      "number": 41,
+      "content": "Joker"
+    },
+    {
+      "number": 42,
+      "content": "Thanos"
+    },
+    {
+      "number": 43,
+      "content": "Loki"
+    },
+    {
+      "number": 44,
+      "content": "Lex Luthor"
+    },
+    {
+      "number": 45,
+      "content": "Duende Verde"
+    },
+    {
+      "number": 46,
+      "content": "Magneto"
+    },
+    {
+      "number": 47,
+      "content": "Venom"
+    },
+    {
+      "number": 48,
+      "content": "Ultrón"
+    },
+    {
+      "number": 49,
+      "content": "Doctor Octopus"
+    },
+    {
+      "number": 50,
+      "content": "Harley Quinn"
+    },
+    {
+      "number": 51,
+      "content": "Pingüino"
+    },
+    {
+      "number": 52,
+      "content": "Catwoman"
+    },
+    {
+      "number": 53,
+      "content": "Capitán Garfio"
+    },
+    {
+      "number": 54,
+      "content": "Yzma"
+    },
+    {
+      "number": 55,
+      "content": "Hades"
+    },
+    {
+      "number": 56,
+      "content": "Madre Gothel"
+    },
+    {
+      "number": 57,
+      "content": "Frollo"
+    },
+    {
+      "number": 58,
+      "content": "Lotso"
+    },
+    {
+      "number": 59,
+      "content": "Síndrome"
+    },
+    {
+      "number": 60,
+      "content": "Lord Farquaad"
+    },
+    {
+      "number": 61,
+      "content": "Hada Madrina de Shrek"
+    },
+    {
+      "number": 62,
+      "content": "Tai Lung"
+    },
+    {
+      "number": 63,
+      "content": "Vector"
+    },
+    {
+      "number": 64,
+      "content": "Drácula"
+    },
+    {
+      "number": 65,
+      "content": "El lobo feroz"
+    },
+    {
+      "number": 66,
+      "content": "La bruja de Blancanieves"
+    },
+    {
+      "number": 67,
+      "content": "Gollum"
+    },
+    {
+      "number": 68,
+      "content": "Grindelwald"
+    },
+    {
+      "number": 69,
+      "content": "Dolores Umbridge"
+    },
+    {
+      "number": 70,
+      "content": "Draco Malfoy"
+    },
+    {
+      "number": 71,
+      "content": "Conde Dooku"
+    },
+    {
+      "number": 72,
+      "content": "Boba Fett"
+    },
+    {
+      "number": 73,
+      "content": "Chucky"
+    },
+    {
+      "number": 74,
+      "content": "Ghostface"
+    },
+    {
+      "number": 75,
+      "content": "Leatherface"
+    },
+    {
+      "number": 76,
+      "content": "Samara"
+    },
+    {
+      "number": 77,
+      "content": "Annabelle"
+    },
+    {
+      "number": 78,
+      "content": "Alien"
+    },
+    {
+      "number": 79,
+      "content": "Depredador"
+    },
+    {
+      "number": 80,
+      "content": "Terminator"
+    },
+    {
+      "number": 81,
+      "content": "Tiburón"
+    },
+    {
+      "number": 82,
+      "content": "Gargamel"
+    },
+    {
+      "number": 83,
+      "content": "Skeletor"
+    },
+    {
+      "number": 84,
+      "content": "Freezer"
+    },
+    {
+      "number": 85,
+      "content": "Cell"
+    },
+    {
+      "number": 86,
+      "content": "Team Rocket"
+    },
+    {
+      "number": 87,
+      "content": "Bowser"
+    },
+    {
+      "number": 88,
+      "content": "Doctor Robotnik"
+    },
+    {
+      "number": 89,
+      "content": "Señor Burns"
+    },
+    {
+      "number": 90,
+      "content": "Actor Secundario Bob"
+    },
+    {
+      "number": 91,
+      "content": "Ramsay Bolton"
+    },
+    {
+      "number": 92,
+      "content": "Joffrey Baratheon"
+    },
+    {
+      "number": 93,
+      "content": "Vecna"
+    },
+    {
+      "number": 94,
+      "content": "Negan"
+    },
+    {
+      "number": 95,
+      "content": "Biff Tannen"
+    },
+    {
+      "number": 96,
+      "content": "Doctor Maligno"
+    },
+    {
+      "number": 97,
+      "content": "Goldfinger"
+    },
+    {
+      "number": 98,
+      "content": "Miranda Priestly"
+    },
+    {
+      "number": 99,
+      "content": "Enfermera Ratched"
+    },
+    {
+      "number": 100,
+      "content": "El Grinch"
     }
   ]
 }

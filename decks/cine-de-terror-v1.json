@@ -6,7 +6,7 @@
   "subtheme": "Cine de terror",
   "description": "Apaga la luz y baja la voz: títulos míticos, criaturas y objetos malditos para hacer temblar a tu equipo antes de que acabe el tiempo.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#14060B",
     "colorSecondary": "#8E1220",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Tablero de ouija"
+    },
+    {
+      "number": 41,
+      "content": "El exorcista"
+    },
+    {
+      "number": 42,
+      "content": "Psicosis"
+    },
+    {
+      "number": 43,
+      "content": "El resplandor"
+    },
+    {
+      "number": 44,
+      "content": "Tiburón"
+    },
+    {
+      "number": 45,
+      "content": "Alien"
+    },
+    {
+      "number": 46,
+      "content": "Los pájaros"
+    },
+    {
+      "number": 47,
+      "content": "Halloween"
+    },
+    {
+      "number": 48,
+      "content": "Viernes 13"
+    },
+    {
+      "number": 49,
+      "content": "Pesadilla en Elm Street"
+    },
+    {
+      "number": 50,
+      "content": "Scream"
+    },
+    {
+      "number": 51,
+      "content": "Saw"
+    },
+    {
+      "number": 52,
+      "content": "El conjuro"
+    },
+    {
+      "number": 53,
+      "content": "La monja"
+    },
+    {
+      "number": 54,
+      "content": "It"
+    },
+    {
+      "number": 55,
+      "content": "Chucky"
+    },
+    {
+      "number": 56,
+      "content": "La profecía"
+    },
+    {
+      "number": 57,
+      "content": "Drácula"
+    },
+    {
+      "number": 58,
+      "content": "Frankenstein"
+    },
+    {
+      "number": 59,
+      "content": "La momia"
+    },
+    {
+      "number": 60,
+      "content": "El proyecto de la bruja de Blair"
+    },
+    {
+      "number": 61,
+      "content": "Paranormal Activity"
+    },
+    {
+      "number": 62,
+      "content": "Destino final"
+    },
+    {
+      "number": 63,
+      "content": "Sé lo que hicisteis el último verano"
+    },
+    {
+      "number": 64,
+      "content": "Posesión infernal"
+    },
+    {
+      "number": 65,
+      "content": "Amanecer de los muertos"
+    },
+    {
+      "number": 66,
+      "content": "Guerra Mundial Z"
+    },
+    {
+      "number": 67,
+      "content": "Resident Evil"
+    },
+    {
+      "number": 68,
+      "content": "Soy leyenda"
+    },
+    {
+      "number": 69,
+      "content": "Hostel"
+    },
+    {
+      "number": 70,
+      "content": "La huérfana"
+    },
+    {
+      "number": 71,
+      "content": "M3GAN"
+    },
+    {
+      "number": 72,
+      "content": "Smile"
+    },
+    {
+      "number": 73,
+      "content": "Terrifier"
+    },
+    {
+      "number": 74,
+      "content": "Verónica"
+    },
+    {
+      "number": 75,
+      "content": "El día de la bestia"
+    },
+    {
+      "number": 76,
+      "content": "Monstruo"
+    },
+    {
+      "number": 77,
+      "content": "Demonio"
+    },
+    {
+      "number": 78,
+      "content": "Poseído"
+    },
+    {
+      "number": 79,
+      "content": "Esqueleto"
+    },
+    {
+      "number": 80,
+      "content": "Asesino en serie"
+    },
+    {
+      "number": 81,
+      "content": "Científico loco"
+    },
+    {
+      "number": 82,
+      "content": "Hombre del saco"
+    },
+    {
+      "number": 83,
+      "content": "Cementerio"
+    },
+    {
+      "number": 84,
+      "content": "Sótano"
+    },
+    {
+      "number": 85,
+      "content": "Desván"
+    },
+    {
+      "number": 86,
+      "content": "Bosque oscuro"
+    },
+    {
+      "number": 87,
+      "content": "Cabaña en el bosque"
+    },
+    {
+      "number": 88,
+      "content": "Hotel embrujado"
+    },
+    {
+      "number": 89,
+      "content": "Castillo siniestro"
+    },
+    {
+      "number": 90,
+      "content": "Pasadizo secreto"
+    },
+    {
+      "number": 91,
+      "content": "Espejo maldito"
+    },
+    {
+      "number": 92,
+      "content": "Cinta de vídeo maldita"
+    },
+    {
+      "number": 93,
+      "content": "Muñeco vudú"
+    },
+    {
+      "number": 94,
+      "content": "Libro de hechizos"
+    },
+    {
+      "number": 95,
+      "content": "Caja de música"
+    },
+    {
+      "number": 96,
+      "content": "Mecedora que se mueve sola"
+    },
+    {
+      "number": 97,
+      "content": "Puerta que chirría"
+    },
+    {
+      "number": 98,
+      "content": "Pasos en la escalera"
+    },
+    {
+      "number": 99,
+      "content": "Llamada anónima"
+    },
+    {
+      "number": 100,
+      "content": "Grito"
+    },
+    {
+      "number": 101,
+      "content": "Pesadilla"
+    },
+    {
+      "number": 102,
+      "content": "Sangre"
+    },
+    {
+      "number": 103,
+      "content": "Colmillos"
+    },
+    {
+      "number": 104,
+      "content": "Estaca"
+    },
+    {
+      "number": 105,
+      "content": "Crucifijo"
+    },
+    {
+      "number": 106,
+      "content": "Agua bendita"
+    },
+    {
+      "number": 107,
+      "content": "Ristra de ajos"
+    },
+    {
+      "number": 108,
+      "content": "Bala de plata"
+    },
+    {
+      "number": 109,
+      "content": "Luna llena"
+    },
+    {
+      "number": 110,
+      "content": "Telaraña"
+    },
+    {
+      "number": 111,
+      "content": "Murciélago"
+    },
+    {
+      "number": 112,
+      "content": "Cuervo"
+    },
+    {
+      "number": 113,
+      "content": "Gato negro"
+    },
+    {
+      "number": 114,
+      "content": "Calabaza de Halloween"
+    },
+    {
+      "number": 115,
+      "content": "Máscara de hockey"
+    },
+    {
+      "number": 116,
+      "content": "Cuchillo"
+    },
+    {
+      "number": 117,
+      "content": "Hacha"
+    },
+    {
+      "number": 118,
+      "content": "Guante con cuchillas"
+    },
+    {
+      "number": 119,
+      "content": "Vela apagada"
+    },
+    {
+      "number": 120,
+      "content": "Susto"
     }
   ]
 }

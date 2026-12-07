@@ -6,7 +6,7 @@
   "subtheme": "Edad Media",
   "description": "Castillos, caballeros y cruzadas: mil años de espadas, monjes y pestes para describir, susurrar en una palabra y acabar haciendo mímica con armadura.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#6B1F2E",
     "colorSecondary": "#C9A227",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Feudo"
+    },
+    {
+      "number": 41,
+      "content": "Rey"
+    },
+    {
+      "number": 42,
+      "content": "Reina"
+    },
+    {
+      "number": 43,
+      "content": "Princesa"
+    },
+    {
+      "number": 44,
+      "content": "Príncipe"
+    },
+    {
+      "number": 45,
+      "content": "Escudero"
+    },
+    {
+      "number": 46,
+      "content": "Paje"
+    },
+    {
+      "number": 47,
+      "content": "Noble"
+    },
+    {
+      "number": 48,
+      "content": "Campesino"
+    },
+    {
+      "number": 49,
+      "content": "Mercader"
+    },
+    {
+      "number": 50,
+      "content": "Obispo"
+    },
+    {
+      "number": 51,
+      "content": "Papa"
+    },
+    {
+      "number": 52,
+      "content": "Monja"
+    },
+    {
+      "number": 53,
+      "content": "Fraile"
+    },
+    {
+      "number": 54,
+      "content": "Trovador"
+    },
+    {
+      "number": 55,
+      "content": "Arquero"
+    },
+    {
+      "number": 56,
+      "content": "Carcelero"
+    },
+    {
+      "number": 57,
+      "content": "Pregonero"
+    },
+    {
+      "number": 58,
+      "content": "Curandera"
+    },
+    {
+      "number": 59,
+      "content": "Bruja"
+    },
+    {
+      "number": 60,
+      "content": "Mendigo"
+    },
+    {
+      "number": 61,
+      "content": "El Cid"
+    },
+    {
+      "number": 62,
+      "content": "Juana de Arco"
+    },
+    {
+      "number": 63,
+      "content": "Carlomagno"
+    },
+    {
+      "number": 64,
+      "content": "Rey Arturo"
+    },
+    {
+      "number": 65,
+      "content": "Merlín"
+    },
+    {
+      "number": 66,
+      "content": "Robin Hood"
+    },
+    {
+      "number": 67,
+      "content": "Ricardo Corazón de León"
+    },
+    {
+      "number": 68,
+      "content": "Saladino"
+    },
+    {
+      "number": 69,
+      "content": "Marco Polo"
+    },
+    {
+      "number": 70,
+      "content": "Gengis Kan"
+    },
+    {
+      "number": 71,
+      "content": "Alfonso X el Sabio"
+    },
+    {
+      "number": 72,
+      "content": "Isabel la Católica"
+    },
+    {
+      "number": 73,
+      "content": "Don Pelayo"
+    },
+    {
+      "number": 74,
+      "content": "Almanzor"
+    },
+    {
+      "number": 75,
+      "content": "Reconquista"
+    },
+    {
+      "number": 76,
+      "content": "Al-Ándalus"
+    },
+    {
+      "number": 77,
+      "content": "Alhambra"
+    },
+    {
+      "number": 78,
+      "content": "Mezquita de Córdoba"
+    },
+    {
+      "number": 79,
+      "content": "Camino de Santiago"
+    },
+    {
+      "number": 80,
+      "content": "Peregrino"
+    },
+    {
+      "number": 81,
+      "content": "Imperio bizantino"
+    },
+    {
+      "number": 82,
+      "content": "Vikingos"
+    },
+    {
+      "number": 83,
+      "content": "Guerra de los Cien Años"
+    },
+    {
+      "number": 84,
+      "content": "Santo Grial"
+    },
+    {
+      "number": 85,
+      "content": "Mesa Redonda"
+    },
+    {
+      "number": 86,
+      "content": "Excalibur"
+    },
+    {
+      "number": 87,
+      "content": "Torneo"
+    },
+    {
+      "number": 88,
+      "content": "Justa"
+    },
+    {
+      "number": 89,
+      "content": "Duelo"
+    },
+    {
+      "number": 90,
+      "content": "Asedio"
+    },
+    {
+      "number": 91,
+      "content": "Aceite hirviendo"
+    },
+    {
+      "number": 92,
+      "content": "Aspillera"
+    },
+    {
+      "number": 93,
+      "content": "Almena"
+    },
+    {
+      "number": 94,
+      "content": "Torre vigía"
+    },
+    {
+      "number": 95,
+      "content": "Estandarte"
+    },
+    {
+      "number": 96,
+      "content": "Escudo de armas"
+    },
+    {
+      "number": 97,
+      "content": "Maza"
+    },
+    {
+      "number": 98,
+      "content": "Hacha de guerra"
+    },
+    {
+      "number": 99,
+      "content": "Armero"
+    },
+    {
+      "number": 100,
+      "content": "Caballo de guerra"
+    },
+    {
+      "number": 101,
+      "content": "Halcón de cetrería"
+    },
+    {
+      "number": 102,
+      "content": "Cepo"
+    },
+    {
+      "number": 103,
+      "content": "Potro de tortura"
+    },
+    {
+      "number": 104,
+      "content": "Hoguera"
+    },
+    {
+      "number": 105,
+      "content": "Cadenas"
+    },
+    {
+      "number": 106,
+      "content": "Posada"
+    },
+    {
+      "number": 107,
+      "content": "Gremio"
+    },
+    {
+      "number": 108,
+      "content": "Mercado medieval"
+    },
+    {
+      "number": 109,
+      "content": "Taberna"
+    },
+    {
+      "number": 110,
+      "content": "Banquete"
+    },
+    {
+      "number": 111,
+      "content": "Copa de vino"
+    },
+    {
+      "number": 112,
+      "content": "Jarra de barro"
+    },
+    {
+      "number": 113,
+      "content": "Laúd"
+    },
+    {
+      "number": 114,
+      "content": "Reloj de arena"
+    },
+    {
+      "number": 115,
+      "content": "Pluma y tintero"
+    },
+    {
+      "number": 116,
+      "content": "Sello de lacre"
+    },
+    {
+      "number": 117,
+      "content": "Arado"
+    },
+    {
+      "number": 118,
+      "content": "Carreta"
+    },
+    {
+      "number": 119,
+      "content": "Excomunión"
+    },
+    {
+      "number": 120,
+      "content": "Juramento de fidelidad"
     }
   ]
 }

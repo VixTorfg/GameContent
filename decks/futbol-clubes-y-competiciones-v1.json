@@ -6,7 +6,7 @@
   "subtheme": "Fútbol: clubes y competiciones",
   "description": "Escudos legendarios, ligas de oro y noches de Champions: saca pecho por tu equipo y haz que los tuyos lo adivinen antes del pitido final.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 121,
   "aesthetics": {
     "colorPrimary": "#1B7F4B",
     "colorSecondary": "#F2E04C",
@@ -173,6 +173,330 @@
     {
       "number": 40,
       "content": "Copa del Rey"
+    },
+    {
+      "number": 41,
+      "content": "RCD Espanyol"
+    },
+    {
+      "number": 42,
+      "content": "Getafe CF"
+    },
+    {
+      "number": 43,
+      "content": "Rayo Vallecano"
+    },
+    {
+      "number": 44,
+      "content": "CA Osasuna"
+    },
+    {
+      "number": 45,
+      "content": "RCD Mallorca"
+    },
+    {
+      "number": 46,
+      "content": "UD Las Palmas"
+    },
+    {
+      "number": 47,
+      "content": "Girona FC"
+    },
+    {
+      "number": 48,
+      "content": "Deportivo Alavés"
+    },
+    {
+      "number": 49,
+      "content": "Real Valladolid"
+    },
+    {
+      "number": 50,
+      "content": "Deportivo de La Coruña"
+    },
+    {
+      "number": 51,
+      "content": "Real Zaragoza"
+    },
+    {
+      "number": 52,
+      "content": "Málaga CF"
+    },
+    {
+      "number": 53,
+      "content": "Sporting de Gijón"
+    },
+    {
+      "number": 54,
+      "content": "Real Oviedo"
+    },
+    {
+      "number": 55,
+      "content": "Cádiz CF"
+    },
+    {
+      "number": 56,
+      "content": "Granada CF"
+    },
+    {
+      "number": 57,
+      "content": "Elche CF"
+    },
+    {
+      "number": 58,
+      "content": "Levante UD"
+    },
+    {
+      "number": 59,
+      "content": "UD Almería"
+    },
+    {
+      "number": 60,
+      "content": "CD Leganés"
+    },
+    {
+      "number": 61,
+      "content": "SD Eibar"
+    },
+    {
+      "number": 62,
+      "content": "CD Tenerife"
+    },
+    {
+      "number": 63,
+      "content": "Racing de Santander"
+    },
+    {
+      "number": 64,
+      "content": "Newcastle United"
+    },
+    {
+      "number": 65,
+      "content": "Aston Villa"
+    },
+    {
+      "number": 66,
+      "content": "West Ham"
+    },
+    {
+      "number": 67,
+      "content": "Everton"
+    },
+    {
+      "number": 68,
+      "content": "Leicester City"
+    },
+    {
+      "number": 69,
+      "content": "Leeds United"
+    },
+    {
+      "number": 70,
+      "content": "Lazio"
+    },
+    {
+      "number": 71,
+      "content": "Fiorentina"
+    },
+    {
+      "number": 72,
+      "content": "Atalanta"
+    },
+    {
+      "number": 73,
+      "content": "Bayer Leverkusen"
+    },
+    {
+      "number": 74,
+      "content": "RB Leipzig"
+    },
+    {
+      "number": 75,
+      "content": "Schalke 04"
+    },
+    {
+      "number": 76,
+      "content": "AS Mónaco"
+    },
+    {
+      "number": 77,
+      "content": "Olympique de Lyon"
+    },
+    {
+      "number": 78,
+      "content": "PSV Eindhoven"
+    },
+    {
+      "number": 79,
+      "content": "Feyenoord"
+    },
+    {
+      "number": 80,
+      "content": "Sporting de Portugal"
+    },
+    {
+      "number": 81,
+      "content": "Rangers"
+    },
+    {
+      "number": 82,
+      "content": "Galatasaray"
+    },
+    {
+      "number": 83,
+      "content": "Fenerbahçe"
+    },
+    {
+      "number": 84,
+      "content": "Anderlecht"
+    },
+    {
+      "number": 85,
+      "content": "Estrella Roja"
+    },
+    {
+      "number": 86,
+      "content": "Shakhtar Donetsk"
+    },
+    {
+      "number": 87,
+      "content": "Santos"
+    },
+    {
+      "number": 88,
+      "content": "São Paulo"
+    },
+    {
+      "number": 89,
+      "content": "Palmeiras"
+    },
+    {
+      "number": 90,
+      "content": "Corinthians"
+    },
+    {
+      "number": 91,
+      "content": "Independiente"
+    },
+    {
+      "number": 92,
+      "content": "Peñarol"
+    },
+    {
+      "number": 93,
+      "content": "Colo-Colo"
+    },
+    {
+      "number": 94,
+      "content": "Club América"
+    },
+    {
+      "number": 95,
+      "content": "Chivas de Guadalajara"
+    },
+    {
+      "number": 96,
+      "content": "Atlético Nacional"
+    },
+    {
+      "number": 97,
+      "content": "Inter Miami"
+    },
+    {
+      "number": 98,
+      "content": "LA Galaxy"
+    },
+    {
+      "number": 99,
+      "content": "Al-Nassr"
+    },
+    {
+      "number": 100,
+      "content": "Al-Hilal"
+    },
+    {
+      "number": 101,
+      "content": "Mundial de Clubes"
+    },
+    {
+      "number": 102,
+      "content": "Supercopa de España"
+    },
+    {
+      "number": 103,
+      "content": "Supercopa de Europa"
+    },
+    {
+      "number": 104,
+      "content": "Conference League"
+    },
+    {
+      "number": 105,
+      "content": "Eurocopa"
+    },
+    {
+      "number": 106,
+      "content": "Copa América"
+    },
+    {
+      "number": 107,
+      "content": "Copa Libertadores"
+    },
+    {
+      "number": 108,
+      "content": "Mundial de fútbol"
+    },
+    {
+      "number": 109,
+      "content": "Copa África"
+    },
+    {
+      "number": 110,
+      "content": "Nations League"
+    },
+    {
+      "number": 111,
+      "content": "FA Cup"
+    },
+    {
+      "number": 112,
+      "content": "Coppa Italia"
+    },
+    {
+      "number": 113,
+      "content": "MLS"
+    },
+    {
+      "number": 114,
+      "content": "Liga F"
+    },
+    {
+      "number": 115,
+      "content": "Segunda División"
+    },
+    {
+      "number": 116,
+      "content": "Juegos Olímpicos"
+    },
+    {
+      "number": 117,
+      "content": "Intercontinental"
+    },
+    {
+      "number": 118,
+      "content": "Trofeo Joan Gamper"
+    },
+    {
+      "number": 119,
+      "content": "Kings League"
+    },
+    {
+      "number": 120,
+      "content": "El Clásico"
+    },
+    {
+      "number": 121,
+      "content": "Real Recreativo de Huelva"
     }
   ]
 }

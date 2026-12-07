@@ -6,7 +6,7 @@
   "subtheme": "Civilizaciones precolombinas",
   "description": "Pirámides, dioses plumados y ciudades perdidas: mazo para viajar a los imperios que florecieron en América antes de 1492.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#0F766E",
     "colorSecondary": "#D97706",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Quipu"
+    },
+    {
+      "number": 41,
+      "content": "Machu Picchu"
+    },
+    {
+      "number": 42,
+      "content": "Chichén Itzá"
+    },
+    {
+      "number": 43,
+      "content": "Copán"
+    },
+    {
+      "number": 44,
+      "content": "Caral"
+    },
+    {
+      "number": 45,
+      "content": "Chan Chan"
+    },
+    {
+      "number": 46,
+      "content": "Tiahuanaco"
+    },
+    {
+      "number": 47,
+      "content": "Lago Titicaca"
+    },
+    {
+      "number": 48,
+      "content": "Valle Sagrado"
+    },
+    {
+      "number": 49,
+      "content": "Cenote"
+    },
+    {
+      "number": 50,
+      "content": "Selva"
+    },
+    {
+      "number": 51,
+      "content": "Andes"
+    },
+    {
+      "number": 52,
+      "content": "Península de Yucatán"
+    },
+    {
+      "number": 53,
+      "content": "Mesoamérica"
+    },
+    {
+      "number": 54,
+      "content": "Hernán Cortés"
+    },
+    {
+      "number": 55,
+      "content": "Cristóbal Colón"
+    },
+    {
+      "number": 56,
+      "content": "Conquistador"
+    },
+    {
+      "number": 57,
+      "content": "Manco Cápac"
+    },
+    {
+      "number": 58,
+      "content": "Pakal"
+    },
+    {
+      "number": 59,
+      "content": "Lautaro"
+    },
+    {
+      "number": 60,
+      "content": "Túpac Amaru"
+    },
+    {
+      "number": 61,
+      "content": "Kukulkán"
+    },
+    {
+      "number": 62,
+      "content": "Chaac"
+    },
+    {
+      "number": 63,
+      "content": "Calendario maya"
+    },
+    {
+      "number": 64,
+      "content": "Escritura maya"
+    },
+    {
+      "number": 65,
+      "content": "Códice"
+    },
+    {
+      "number": 66,
+      "content": "Número cero"
+    },
+    {
+      "number": 67,
+      "content": "Observatorio astronómico"
+    },
+    {
+      "number": 68,
+      "content": "Juego de pelota"
+    },
+    {
+      "number": 69,
+      "content": "Aro de piedra"
+    },
+    {
+      "number": 70,
+      "content": "Pirámide escalonada"
+    },
+    {
+      "number": 71,
+      "content": "Altar"
+    },
+    {
+      "number": 72,
+      "content": "Cuchillo de obsidiana"
+    },
+    {
+      "number": 73,
+      "content": "Máscara de jade"
+    },
+    {
+      "number": 74,
+      "content": "Penacho de plumas"
+    },
+    {
+      "number": 75,
+      "content": "Calavera de cristal"
+    },
+    {
+      "number": 76,
+      "content": "Fin del mundo de 2012"
+    },
+    {
+      "number": 77,
+      "content": "Emperador inca"
+    },
+    {
+      "number": 78,
+      "content": "Sacerdote"
+    },
+    {
+      "number": 79,
+      "content": "Guerrero jaguar"
+    },
+    {
+      "number": 80,
+      "content": "Guerrero águila"
+    },
+    {
+      "number": 81,
+      "content": "Chasqui"
+    },
+    {
+      "number": 82,
+      "content": "Chamán"
+    },
+    {
+      "number": 83,
+      "content": "Campesino"
+    },
+    {
+      "number": 84,
+      "content": "Artesano"
+    },
+    {
+      "number": 85,
+      "content": "Chinampa"
+    },
+    {
+      "number": 86,
+      "content": "Terrazas de cultivo"
+    },
+    {
+      "number": 87,
+      "content": "Acueducto"
+    },
+    {
+      "number": 88,
+      "content": "Puente colgante"
+    },
+    {
+      "number": 89,
+      "content": "Canoa"
+    },
+    {
+      "number": 90,
+      "content": "Maíz"
+    },
+    {
+      "number": 91,
+      "content": "Cacao"
+    },
+    {
+      "number": 92,
+      "content": "Chocolate"
+    },
+    {
+      "number": 93,
+      "content": "Tomate"
+    },
+    {
+      "number": 94,
+      "content": "Patata"
+    },
+    {
+      "number": 95,
+      "content": "Aguacate"
+    },
+    {
+      "number": 96,
+      "content": "Chile"
+    },
+    {
+      "number": 97,
+      "content": "Calabaza"
+    },
+    {
+      "number": 98,
+      "content": "Quinua"
+    },
+    {
+      "number": 99,
+      "content": "Tortilla de maíz"
+    },
+    {
+      "number": 100,
+      "content": "Llama"
+    },
+    {
+      "number": 101,
+      "content": "Alpaca"
+    },
+    {
+      "number": 102,
+      "content": "Jaguar"
+    },
+    {
+      "number": 103,
+      "content": "Cóndor"
+    },
+    {
+      "number": 104,
+      "content": "Uxmal"
+    },
+    {
+      "number": 105,
+      "content": "Quetzal"
+    },
+    {
+      "number": 106,
+      "content": "Colibrí"
+    },
+    {
+      "number": 107,
+      "content": "Puma"
+    },
+    {
+      "number": 108,
+      "content": "Poncho"
+    },
+    {
+      "number": 109,
+      "content": "Telar"
+    },
+    {
+      "number": 110,
+      "content": "Cerámica"
+    },
+    {
+      "number": 111,
+      "content": "Orfebrería"
+    },
+    {
+      "number": 112,
+      "content": "El Dorado"
+    },
+    {
+      "number": 113,
+      "content": "Oro"
+    },
+    {
+      "number": 114,
+      "content": "Plata"
+    },
+    {
+      "number": 115,
+      "content": "Jade"
+    },
+    {
+      "number": 116,
+      "content": "Plumas"
+    },
+    {
+      "number": 117,
+      "content": "Flauta andina"
+    },
+    {
+      "number": 118,
+      "content": "Tambor"
+    },
+    {
+      "number": 119,
+      "content": "Cerbatana"
+    },
+    {
+      "number": 120,
+      "content": "Momia"
     }
   ]
 }

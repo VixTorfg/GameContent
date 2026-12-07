@@ -6,7 +6,7 @@
   "subtheme": "Capitales",
   "description": "Del Madrid de siempre a Ulán Bator: ciudades que mandan en el mapa y que tendrás que describir, decir con una palabra y hasta hacer con mímica.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1B4D5E",
     "colorSecondary": "#E3B23C",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Lima"
+    },
+    {
+      "number": 41,
+      "content": "Quito"
+    },
+    {
+      "number": 42,
+      "content": "Caracas"
+    },
+    {
+      "number": 43,
+      "content": "La Paz"
+    },
+    {
+      "number": 44,
+      "content": "Brasilia"
+    },
+    {
+      "number": 45,
+      "content": "Asunción"
+    },
+    {
+      "number": 46,
+      "content": "Montevideo"
+    },
+    {
+      "number": 47,
+      "content": "Buenos Aires"
+    },
+    {
+      "number": 48,
+      "content": "Santiago de Chile"
+    },
+    {
+      "number": 49,
+      "content": "Ciudad de Panamá"
+    },
+    {
+      "number": 50,
+      "content": "San José"
+    },
+    {
+      "number": 51,
+      "content": "Managua"
+    },
+    {
+      "number": 52,
+      "content": "Tegucigalpa"
+    },
+    {
+      "number": 53,
+      "content": "San Salvador"
+    },
+    {
+      "number": 54,
+      "content": "Ciudad de Guatemala"
+    },
+    {
+      "number": 55,
+      "content": "Santo Domingo"
+    },
+    {
+      "number": 56,
+      "content": "Puerto Príncipe"
+    },
+    {
+      "number": 57,
+      "content": "Kingston"
+    },
+    {
+      "number": 58,
+      "content": "Tokio"
+    },
+    {
+      "number": 59,
+      "content": "Pekín"
+    },
+    {
+      "number": 60,
+      "content": "Seúl"
+    },
+    {
+      "number": 61,
+      "content": "Pyongyang"
+    },
+    {
+      "number": 62,
+      "content": "Ulán Bator"
+    },
+    {
+      "number": 63,
+      "content": "Hanói"
+    },
+    {
+      "number": 64,
+      "content": "Bangkok"
+    },
+    {
+      "number": 65,
+      "content": "Nom Pen"
+    },
+    {
+      "number": 66,
+      "content": "Kuala Lumpur"
+    },
+    {
+      "number": 67,
+      "content": "Singapur"
+    },
+    {
+      "number": 68,
+      "content": "Yakarta"
+    },
+    {
+      "number": 69,
+      "content": "Manila"
+    },
+    {
+      "number": 70,
+      "content": "Nueva Delhi"
+    },
+    {
+      "number": 71,
+      "content": "Katmandú"
+    },
+    {
+      "number": 72,
+      "content": "Daca"
+    },
+    {
+      "number": 73,
+      "content": "Islamabad"
+    },
+    {
+      "number": 74,
+      "content": "Kabul"
+    },
+    {
+      "number": 75,
+      "content": "Teherán"
+    },
+    {
+      "number": 76,
+      "content": "Bagdad"
+    },
+    {
+      "number": 77,
+      "content": "Damasco"
+    },
+    {
+      "number": 78,
+      "content": "Beirut"
+    },
+    {
+      "number": 79,
+      "content": "Amán"
+    },
+    {
+      "number": 80,
+      "content": "Riad"
+    },
+    {
+      "number": 81,
+      "content": "Doha"
+    },
+    {
+      "number": 82,
+      "content": "Abu Dabi"
+    },
+    {
+      "number": 83,
+      "content": "Astaná"
+    },
+    {
+      "number": 84,
+      "content": "Canberra"
+    },
+    {
+      "number": 85,
+      "content": "Wellington"
+    },
+    {
+      "number": 86,
+      "content": "Suva"
+    },
+    {
+      "number": 87,
+      "content": "Bakú"
+    },
+    {
+      "number": 88,
+      "content": "Tiflis"
+    },
+    {
+      "number": 89,
+      "content": "Andorra la Vieja"
+    },
+    {
+      "number": 90,
+      "content": "Mónaco"
+    },
+    {
+      "number": 91,
+      "content": "Ciudad del Vaticano"
+    },
+    {
+      "number": 92,
+      "content": "Luxemburgo"
+    },
+    {
+      "number": 93,
+      "content": "La Valeta"
+    },
+    {
+      "number": 94,
+      "content": "Nicosia"
+    },
+    {
+      "number": 95,
+      "content": "Sofía"
+    },
+    {
+      "number": 96,
+      "content": "Tirana"
+    },
+    {
+      "number": 97,
+      "content": "Sarajevo"
+    },
+    {
+      "number": 98,
+      "content": "Liubliana"
+    },
+    {
+      "number": 99,
+      "content": "Bratislava"
+    },
+    {
+      "number": 100,
+      "content": "Tallin"
+    },
+    {
+      "number": 101,
+      "content": "Riga"
+    },
+    {
+      "number": 102,
+      "content": "Vilna"
+    },
+    {
+      "number": 103,
+      "content": "Minsk"
+    },
+    {
+      "number": 104,
+      "content": "Túnez"
+    },
+    {
+      "number": 105,
+      "content": "Jartum"
+    },
+    {
+      "number": 106,
+      "content": "Mogadiscio"
+    },
+    {
+      "number": 107,
+      "content": "Kampala"
+    },
+    {
+      "number": 108,
+      "content": "Kigali"
+    },
+    {
+      "number": 109,
+      "content": "Dodoma"
+    },
+    {
+      "number": 110,
+      "content": "Luanda"
+    },
+    {
+      "number": 111,
+      "content": "Maputo"
+    },
+    {
+      "number": 112,
+      "content": "Windhoek"
+    },
+    {
+      "number": 113,
+      "content": "Antananarivo"
+    },
+    {
+      "number": 114,
+      "content": "Abuya"
+    },
+    {
+      "number": 115,
+      "content": "Acra"
+    },
+    {
+      "number": 116,
+      "content": "Yaundé"
+    },
+    {
+      "number": 117,
+      "content": "Bamako"
+    },
+    {
+      "number": 118,
+      "content": "Kinsasa"
+    },
+    {
+      "number": 119,
+      "content": "Harare"
+    },
+    {
+      "number": 120,
+      "content": "Lusaka"
     }
   ]
 }

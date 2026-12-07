@@ -6,7 +6,7 @@
   "subtheme": "Espacio y astronomía",
   "description": "Del despegue al agujero negro: describe, resume en una palabra y mímica el universo entero sin salir del salón.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#0B1B3F",
     "colorSecondary": "#F2A93B",
@@ -16,51 +16,51 @@
   "cards": [
     {
       "number": 1,
-      "content": "Sol"
+      "content": "Casco espacial"
     },
     {
       "number": 2,
-      "content": "Luna"
+      "content": "Alunizaje"
     },
     {
       "number": 3,
-      "content": "Tierra"
+      "content": "Bandera en la Luna"
     },
     {
       "number": 4,
-      "content": "Mercurio"
+      "content": "Huella en la Luna"
     },
     {
       "number": 5,
-      "content": "Venus"
+      "content": "Turismo espacial"
     },
     {
       "number": 6,
-      "content": "Marte"
+      "content": "Basura espacial"
     },
     {
       "number": 7,
-      "content": "Júpiter"
+      "content": "Panel solar"
     },
     {
       "number": 8,
-      "content": "Saturno"
+      "content": "Antena parabólica"
     },
     {
       "number": 9,
-      "content": "Urano"
+      "content": "Curiosity"
     },
     {
       "number": 10,
-      "content": "Neptuno"
+      "content": "Perseverance"
     },
     {
       "number": 11,
-      "content": "Plutón"
+      "content": "Cúmulo estelar"
     },
     {
       "number": 12,
-      "content": "Sistema solar"
+      "content": "Estrella de neutrones"
     },
     {
       "number": 13,
@@ -116,11 +116,11 @@
     },
     {
       "number": 26,
-      "content": "Órbita"
+      "content": "Enana roja"
     },
     {
       "number": 27,
-      "content": "Gravedad"
+      "content": "Horizonte de sucesos"
     },
     {
       "number": 28,
@@ -128,39 +128,39 @@
     },
     {
       "number": 29,
-      "content": "Eclipse solar"
+      "content": "Energía oscura"
     },
     {
       "number": 30,
-      "content": "Luna llena"
+      "content": "Radiación cósmica"
     },
     {
       "number": 31,
-      "content": "Cráter lunar"
+      "content": "Polvo estelar"
     },
     {
       "number": 32,
-      "content": "Anillos de Saturno"
+      "content": "Multiverso"
     },
     {
       "number": 33,
-      "content": "Cometa"
+      "content": "Teoría de la relatividad"
     },
     {
       "number": 34,
-      "content": "Meteorito"
+      "content": "Sirio"
     },
     {
       "number": 35,
-      "content": "Asteroide"
+      "content": "Betelgeuse"
     },
     {
       "number": 36,
-      "content": "Lluvia de estrellas"
+      "content": "Alfa Centauri"
     },
     {
       "number": 37,
-      "content": "Aurora boreal"
+      "content": "Orión"
     },
     {
       "number": 38,
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Cohete"
+    },
+    {
+      "number": 41,
+      "content": "Astronauta"
+    },
+    {
+      "number": 42,
+      "content": "Traje espacial"
+    },
+    {
+      "number": 43,
+      "content": "Nave espacial"
+    },
+    {
+      "number": 44,
+      "content": "Transbordador"
+    },
+    {
+      "number": 45,
+      "content": "Estación Espacial Internacional"
+    },
+    {
+      "number": 46,
+      "content": "Satélite"
+    },
+    {
+      "number": 47,
+      "content": "Sonda espacial"
+    },
+    {
+      "number": 48,
+      "content": "Rover"
+    },
+    {
+      "number": 49,
+      "content": "Módulo lunar"
+    },
+    {
+      "number": 50,
+      "content": "Cápsula"
+    },
+    {
+      "number": 51,
+      "content": "Despegue"
+    },
+    {
+      "number": 52,
+      "content": "Cuenta atrás"
+    },
+    {
+      "number": 53,
+      "content": "Aterrizaje"
+    },
+    {
+      "number": 54,
+      "content": "Amerizaje"
+    },
+    {
+      "number": 55,
+      "content": "Paseo espacial"
+    },
+    {
+      "number": 56,
+      "content": "Plataforma de lanzamiento"
+    },
+    {
+      "number": 57,
+      "content": "Centro de control"
+    },
+    {
+      "number": 58,
+      "content": "Comida de astronauta"
+    },
+    {
+      "number": 59,
+      "content": "NASA"
+    },
+    {
+      "number": 60,
+      "content": "SpaceX"
+    },
+    {
+      "number": 61,
+      "content": "Apolo 11"
+    },
+    {
+      "number": 62,
+      "content": "Sputnik"
+    },
+    {
+      "number": 63,
+      "content": "Hubble"
+    },
+    {
+      "number": 64,
+      "content": "James Webb"
+    },
+    {
+      "number": 65,
+      "content": "Voyager"
+    },
+    {
+      "number": 66,
+      "content": "Neil Armstrong"
+    },
+    {
+      "number": 67,
+      "content": "Yuri Gagarin"
+    },
+    {
+      "number": 68,
+      "content": "Laika"
+    },
+    {
+      "number": 69,
+      "content": "Valentina Tereshkova"
+    },
+    {
+      "number": 70,
+      "content": "Buzz Aldrin"
+    },
+    {
+      "number": 71,
+      "content": "Pedro Duque"
+    },
+    {
+      "number": 72,
+      "content": "Galileo Galilei"
+    },
+    {
+      "number": 73,
+      "content": "Copérnico"
+    },
+    {
+      "number": 74,
+      "content": "Kepler"
+    },
+    {
+      "number": 75,
+      "content": "Isaac Newton"
+    },
+    {
+      "number": 76,
+      "content": "Stephen Hawking"
+    },
+    {
+      "number": 77,
+      "content": "Carl Sagan"
+    },
+    {
+      "number": 78,
+      "content": "Osa Menor"
+    },
+    {
+      "number": 79,
+      "content": "Casiopea"
+    },
+    {
+      "number": 80,
+      "content": "Exoplaneta"
+    },
+    {
+      "number": 81,
+      "content": "Enana blanca"
+    },
+    {
+      "number": 82,
+      "content": "Gigante roja"
+    },
+    {
+      "number": 83,
+      "content": "Púlsar"
+    },
+    {
+      "number": 84,
+      "content": "Cuásar"
+    },
+    {
+      "number": 85,
+      "content": "Agujero de gusano"
+    },
+    {
+      "number": 86,
+      "content": "Andrómeda"
+    },
+    {
+      "number": 87,
+      "content": "Albert Einstein"
+    },
+    {
+      "number": 88,
+      "content": "Cinturón de Orión"
+    },
+    {
+      "number": 89,
+      "content": "Cruz del Sur"
+    },
+    {
+      "number": 90,
+      "content": "Michael Collins"
+    },
+    {
+      "number": 91,
+      "content": "Sally Ride"
+    },
+    {
+      "number": 92,
+      "content": "Margaret Hamilton"
+    },
+    {
+      "number": 93,
+      "content": "Katherine Johnson"
+    },
+    {
+      "number": 94,
+      "content": "Elon Musk"
+    },
+    {
+      "number": 95,
+      "content": "Agencia Espacial Europea"
+    },
+    {
+      "number": 96,
+      "content": "Challenger"
+    },
+    {
+      "number": 97,
+      "content": "Programa Artemis"
+    },
+    {
+      "number": 98,
+      "content": "Nave Soyuz"
+    },
+    {
+      "number": 99,
+      "content": "Escotilla"
+    },
+    {
+      "number": 100,
+      "content": "Escudo térmico"
+    },
+    {
+      "number": 101,
+      "content": "Brazo robótico"
+    },
+    {
+      "number": 102,
+      "content": "Mochila propulsora"
+    },
+    {
+      "number": 103,
+      "content": "Simulador de vuelo"
+    },
+    {
+      "number": 104,
+      "content": "Colonia en Marte"
+    },
+    {
+      "number": 105,
+      "content": "Señal de radio"
+    },
+    {
+      "number": 106,
+      "content": "Abducción"
+    },
+    {
+      "number": 107,
+      "content": "Enana marrón"
+    },
+    {
+      "number": 108,
+      "content": "Invasión alienígena"
+    },
+    {
+      "number": 109,
+      "content": "Ciencia ficción"
+    },
+    {
+      "number": 110,
+      "content": "Vacío"
+    },
+    {
+      "number": 111,
+      "content": "Velocidad de la luz"
+    },
+    {
+      "number": 112,
+      "content": "Antimateria"
+    },
+    {
+      "number": 113,
+      "content": "Extraterrestre"
+    },
+    {
+      "number": 114,
+      "content": "Ovni"
+    },
+    {
+      "number": 115,
+      "content": "Planetario"
+    },
+    {
+      "number": 116,
+      "content": "Radiotelescopio"
+    },
+    {
+      "number": 117,
+      "content": "Prismáticos"
+    },
+    {
+      "number": 118,
+      "content": "Mapa estelar"
+    },
+    {
+      "number": 119,
+      "content": "Signo del zodiaco"
+    },
+    {
+      "number": 120,
+      "content": "Astrónomo"
     }
   ]
 }

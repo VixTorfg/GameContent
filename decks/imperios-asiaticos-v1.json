@@ -6,7 +6,7 @@
   "subtheme": "Imperios asiáticos",
   "description": "De la estepa mongola a los palacios de Pekín, Estambul y Persépolis: kanes, samuráis, sultanes y emperadores esperan a que alguien los adivine.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#7B1E22",
     "colorSecondary": "#D4A24C",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Imperio persa"
+    },
+    {
+      "number": 41,
+      "content": "Ciro el Grande"
+    },
+    {
+      "number": 42,
+      "content": "Jerjes"
+    },
+    {
+      "number": 43,
+      "content": "Persépolis"
+    },
+    {
+      "number": 44,
+      "content": "Alfombra persa"
+    },
+    {
+      "number": 45,
+      "content": "Las mil y una noches"
+    },
+    {
+      "number": 46,
+      "content": "Tamerlán"
+    },
+    {
+      "number": 47,
+      "content": "Imperio mogol"
+    },
+    {
+      "number": 48,
+      "content": "Taj Mahal"
+    },
+    {
+      "number": 49,
+      "content": "Maharajá"
+    },
+    {
+      "number": 50,
+      "content": "Elefante de guerra"
+    },
+    {
+      "number": 51,
+      "content": "Angkor Wat"
+    },
+    {
+      "number": 52,
+      "content": "Buda"
+    },
+    {
+      "number": 53,
+      "content": "Mulán"
+    },
+    {
+      "number": 54,
+      "content": "Estambul"
+    },
+    {
+      "number": 55,
+      "content": "Santa Sofía"
+    },
+    {
+      "number": 56,
+      "content": "Mezquita Azul"
+    },
+    {
+      "number": 57,
+      "content": "Constantinopla"
+    },
+    {
+      "number": 58,
+      "content": "Gran Bazar"
+    },
+    {
+      "number": 59,
+      "content": "Turbante"
+    },
+    {
+      "number": 60,
+      "content": "Lámpara mágica"
+    },
+    {
+      "number": 61,
+      "content": "Pekín"
+    },
+    {
+      "number": 62,
+      "content": "Templo del Cielo"
+    },
+    {
+      "number": 63,
+      "content": "Mandarín"
+    },
+    {
+      "number": 64,
+      "content": "Palillos"
+    },
+    {
+      "number": 65,
+      "content": "Té"
+    },
+    {
+      "number": 66,
+      "content": "Papel"
+    },
+    {
+      "number": 67,
+      "content": "Brújula"
+    },
+    {
+      "number": 68,
+      "content": "Imprenta"
+    },
+    {
+      "number": 69,
+      "content": "Fuegos artificiales"
+    },
+    {
+      "number": 70,
+      "content": "Cometa"
+    },
+    {
+      "number": 71,
+      "content": "Caligrafía"
+    },
+    {
+      "number": 72,
+      "content": "Abanico"
+    },
+    {
+      "number": 73,
+      "content": "Jade"
+    },
+    {
+      "number": 74,
+      "content": "Farolillo"
+    },
+    {
+      "number": 75,
+      "content": "Dragón chino"
+    },
+    {
+      "number": 76,
+      "content": "Año Nuevo chino"
+    },
+    {
+      "number": 77,
+      "content": "Panda"
+    },
+    {
+      "number": 78,
+      "content": "Yin y yang"
+    },
+    {
+      "number": 79,
+      "content": "Feng shui"
+    },
+    {
+      "number": 80,
+      "content": "Kung fu"
+    },
+    {
+      "number": 81,
+      "content": "Monje shaolín"
+    },
+    {
+      "number": 82,
+      "content": "Campos de arroz"
+    },
+    {
+      "number": 83,
+      "content": "Monte Fuji"
+    },
+    {
+      "number": 84,
+      "content": "Emperador de Japón"
+    },
+    {
+      "number": 85,
+      "content": "Armadura samurái"
+    },
+    {
+      "number": 86,
+      "content": "Estrella ninja"
+    },
+    {
+      "number": 87,
+      "content": "Sumo"
+    },
+    {
+      "number": 88,
+      "content": "Kimono"
+    },
+    {
+      "number": 89,
+      "content": "Ceremonia del té"
+    },
+    {
+      "number": 90,
+      "content": "Origami"
+    },
+    {
+      "number": 91,
+      "content": "Jardín zen"
+    },
+    {
+      "number": 92,
+      "content": "Bonsái"
+    },
+    {
+      "number": 93,
+      "content": "Cerezo en flor"
+    },
+    {
+      "number": 94,
+      "content": "Kamikaze"
+    },
+    {
+      "number": 95,
+      "content": "Torii"
+    },
+    {
+      "number": 96,
+      "content": "Sake"
+    },
+    {
+      "number": 97,
+      "content": "Sushi"
+    },
+    {
+      "number": 98,
+      "content": "Caravana de camellos"
+    },
+    {
+      "number": 99,
+      "content": "Especias"
+    },
+    {
+      "number": 100,
+      "content": "Catapulta"
     }
   ]
 }

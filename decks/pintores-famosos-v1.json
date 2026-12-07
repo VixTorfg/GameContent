@@ -6,7 +6,7 @@
   "subtheme": "Pintores famosos",
   "description": "De Rembrandt a Basquiat: genios del pincel que tendrás que describir, resumir en una palabra y hasta imitar con mímica. ¡Que empiece el retrato!",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#3B2E5A",
     "colorSecondary": "#E8A33D",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Paul Klee"
+    },
+    {
+      "number": 41,
+      "content": "Leonardo da Vinci"
+    },
+    {
+      "number": 42,
+      "content": "Miguel Ángel"
+    },
+    {
+      "number": 43,
+      "content": "Rafael"
+    },
+    {
+      "number": 44,
+      "content": "Sandro Botticelli"
+    },
+    {
+      "number": 45,
+      "content": "Tiziano"
+    },
+    {
+      "number": 46,
+      "content": "El Greco"
+    },
+    {
+      "number": 47,
+      "content": "Diego Velázquez"
+    },
+    {
+      "number": 48,
+      "content": "Francisco de Goya"
+    },
+    {
+      "number": 49,
+      "content": "El Bosco"
+    },
+    {
+      "number": 50,
+      "content": "Alberto Durero"
+    },
+    {
+      "number": 51,
+      "content": "Gustav Klimt"
+    },
+    {
+      "number": 52,
+      "content": "Edvard Munch"
+    },
+    {
+      "number": 53,
+      "content": "Andy Warhol"
+    },
+    {
+      "number": 54,
+      "content": "Jackson Pollock"
+    },
+    {
+      "number": 55,
+      "content": "René Magritte"
+    },
+    {
+      "number": 56,
+      "content": "Edward Hopper"
+    },
+    {
+      "number": 57,
+      "content": "Roy Lichtenstein"
+    },
+    {
+      "number": 58,
+      "content": "Jean-Michel Basquiat"
+    },
+    {
+      "number": 59,
+      "content": "Banksy"
+    },
+    {
+      "number": 60,
+      "content": "Keith Haring"
+    },
+    {
+      "number": 61,
+      "content": "Fernando Botero"
+    },
+    {
+      "number": 62,
+      "content": "Diego Rivera"
+    },
+    {
+      "number": 63,
+      "content": "David Hockney"
+    },
+    {
+      "number": 64,
+      "content": "Yayoi Kusama"
+    },
+    {
+      "number": 65,
+      "content": "Bob Ross"
+    },
+    {
+      "number": 66,
+      "content": "Pincel"
+    },
+    {
+      "number": 67,
+      "content": "Brocha"
+    },
+    {
+      "number": 68,
+      "content": "Paleta de colores"
+    },
+    {
+      "number": 69,
+      "content": "Lienzo"
+    },
+    {
+      "number": 70,
+      "content": "Caballete"
+    },
+    {
+      "number": 71,
+      "content": "Acuarela"
+    },
+    {
+      "number": 72,
+      "content": "Óleo"
+    },
+    {
+      "number": 73,
+      "content": "Lápices de colores"
+    },
+    {
+      "number": 74,
+      "content": "Tubo de pintura"
+    },
+    {
+      "number": 75,
+      "content": "Mezclar colores"
+    },
+    {
+      "number": 76,
+      "content": "Retrato"
+    },
+    {
+      "number": 77,
+      "content": "Autorretrato"
+    },
+    {
+      "number": 78,
+      "content": "Paisaje"
+    },
+    {
+      "number": 79,
+      "content": "Bodegón"
+    },
+    {
+      "number": 80,
+      "content": "Boceto"
+    },
+    {
+      "number": 81,
+      "content": "Mural"
+    },
+    {
+      "number": 82,
+      "content": "Grafiti"
+    },
+    {
+      "number": 83,
+      "content": "Cuadro"
+    },
+    {
+      "number": 84,
+      "content": "Marco"
+    },
+    {
+      "number": 85,
+      "content": "Museo"
+    },
+    {
+      "number": 86,
+      "content": "Exposición"
+    },
+    {
+      "number": 87,
+      "content": "Modelo posando"
+    },
+    {
+      "number": 88,
+      "content": "Boina de pintor"
+    },
+    {
+      "number": 89,
+      "content": "Bata manchada"
+    },
+    {
+      "number": 90,
+      "content": "Oreja cortada"
+    },
+    {
+      "number": 91,
+      "content": "Bigote de Dalí"
+    },
+    {
+      "number": 92,
+      "content": "La Mona Lisa"
+    },
+    {
+      "number": 93,
+      "content": "El grito"
+    },
+    {
+      "number": 94,
+      "content": "La noche estrellada"
+    },
+    {
+      "number": 95,
+      "content": "El Guernica"
+    },
+    {
+      "number": 96,
+      "content": "Las meninas"
+    },
+    {
+      "number": 97,
+      "content": "Los girasoles"
+    },
+    {
+      "number": 98,
+      "content": "La Capilla Sixtina"
+    },
+    {
+      "number": 99,
+      "content": "Subasta"
+    },
+    {
+      "number": 100,
+      "content": "Falsificación"
     }
   ]
 }

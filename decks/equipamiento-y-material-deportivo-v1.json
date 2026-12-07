@@ -6,7 +6,7 @@
   "subtheme": "Equipamiento y material deportivo",
   "description": "Del silbato a los guantes de boxeo: vacía la bolsa de deporte y haz que tu equipo adivine cada objeto antes de que suene el cronómetro.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#1B5E20",
     "colorSecondary": "#FFC107",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Tabla de surf"
+    },
+    {
+      "number": 41,
+      "content": "Raqueta de tenis"
+    },
+    {
+      "number": 42,
+      "content": "Pelota de tenis"
+    },
+    {
+      "number": 43,
+      "content": "Red de voleibol"
+    },
+    {
+      "number": 44,
+      "content": "Pala de pádel"
+    },
+    {
+      "number": 45,
+      "content": "Volante de bádminton"
+    },
+    {
+      "number": 46,
+      "content": "Pala de ping-pong"
+    },
+    {
+      "number": 47,
+      "content": "Mesa de ping-pong"
+    },
+    {
+      "number": 48,
+      "content": "Palo de golf"
+    },
+    {
+      "number": 49,
+      "content": "Pelota de golf"
+    },
+    {
+      "number": 50,
+      "content": "Bolsa de golf"
+    },
+    {
+      "number": 51,
+      "content": "Bate de béisbol"
+    },
+    {
+      "number": 52,
+      "content": "Guante de béisbol"
+    },
+    {
+      "number": 53,
+      "content": "Balón de rugby"
+    },
+    {
+      "number": 54,
+      "content": "Casco de fútbol americano"
+    },
+    {
+      "number": 55,
+      "content": "Hombreras"
+    },
+    {
+      "number": 56,
+      "content": "Protector bucal"
+    },
+    {
+      "number": 57,
+      "content": "Balón de voleibol"
+    },
+    {
+      "number": 58,
+      "content": "Stick de hockey"
+    },
+    {
+      "number": 59,
+      "content": "Disco de hockey"
+    },
+    {
+      "number": 60,
+      "content": "Patines de hielo"
+    },
+    {
+      "number": 61,
+      "content": "Patines en línea"
+    },
+    {
+      "number": 62,
+      "content": "Monopatín"
+    },
+    {
+      "number": 63,
+      "content": "Patinete"
+    },
+    {
+      "number": 64,
+      "content": "Esquís"
+    },
+    {
+      "number": 65,
+      "content": "Bastones de esquí"
+    },
+    {
+      "number": 66,
+      "content": "Tabla de snowboard"
+    },
+    {
+      "number": 67,
+      "content": "Trineo"
+    },
+    {
+      "number": 68,
+      "content": "Piedra de curling"
+    },
+    {
+      "number": 69,
+      "content": "Portería"
+    },
+    {
+      "number": 70,
+      "content": "Banderín de córner"
+    },
+    {
+      "number": 71,
+      "content": "Medalla"
+    },
+    {
+      "number": 72,
+      "content": "Trofeo"
+    },
+    {
+      "number": 73,
+      "content": "Bidón de agua"
+    },
+    {
+      "number": 74,
+      "content": "Toalla"
+    },
+    {
+      "number": 75,
+      "content": "Muñequera"
+    },
+    {
+      "number": 76,
+      "content": "Rodilleras"
+    },
+    {
+      "number": 77,
+      "content": "Mochila deportiva"
+    },
+    {
+      "number": 78,
+      "content": "Chaleco salvavidas"
+    },
+    {
+      "number": 79,
+      "content": "Arnés"
+    },
+    {
+      "number": 80,
+      "content": "Pies de gato"
+    },
+    {
+      "number": 81,
+      "content": "Paracaídas"
+    },
+    {
+      "number": 82,
+      "content": "Arco y flechas"
+    },
+    {
+      "number": 83,
+      "content": "Diana"
+    },
+    {
+      "number": 84,
+      "content": "Dardos"
+    },
+    {
+      "number": 85,
+      "content": "Bola de bolos"
+    },
+    {
+      "number": 86,
+      "content": "Bolos"
+    },
+    {
+      "number": 87,
+      "content": "Taco de billar"
+    },
+    {
+      "number": 88,
+      "content": "Jabalina"
+    },
+    {
+      "number": 89,
+      "content": "Pértiga"
+    },
+    {
+      "number": 90,
+      "content": "Colchoneta"
+    },
+    {
+      "number": 91,
+      "content": "Potro"
+    },
+    {
+      "number": 92,
+      "content": "Anillas"
+    },
+    {
+      "number": 93,
+      "content": "Trampolín"
+    },
+    {
+      "number": 94,
+      "content": "Pesa rusa"
+    },
+    {
+      "number": 95,
+      "content": "Elíptica"
+    },
+    {
+      "number": 96,
+      "content": "Pelota de pilates"
+    },
+    {
+      "number": 97,
+      "content": "Pulsómetro"
+    },
+    {
+      "number": 98,
+      "content": "Remo"
+    },
+    {
+      "number": 99,
+      "content": "Florete"
+    },
+    {
+      "number": 100,
+      "content": "Careta de esgrima"
     }
   ]
 }

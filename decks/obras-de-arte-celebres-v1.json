@@ -6,7 +6,7 @@
   "subtheme": "Obras de arte célebres",
   "description": "Lienzos, mármoles y grafitis que todo el mundo ha visto alguna vez: descríbelos, resúmelos en una palabra y atrévete a posar como ellos.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#1F3A5F",
     "colorSecondary": "#C9A227",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "El almuerzo campestre"
+    },
+    {
+      "number": 41,
+      "content": "La Mona Lisa"
+    },
+    {
+      "number": 42,
+      "content": "Las meninas"
+    },
+    {
+      "number": 43,
+      "content": "La última cena"
+    },
+    {
+      "number": 44,
+      "content": "La creación de Adán"
+    },
+    {
+      "number": 45,
+      "content": "El David de Miguel Ángel"
+    },
+    {
+      "number": 46,
+      "content": "El nacimiento de Venus"
+    },
+    {
+      "number": 47,
+      "content": "La Piedad"
+    },
+    {
+      "number": 48,
+      "content": "La Capilla Sixtina"
+    },
+    {
+      "number": 49,
+      "content": "El hombre de Vitruvio"
+    },
+    {
+      "number": 50,
+      "content": "La dama del armiño"
+    },
+    {
+      "number": 51,
+      "content": "Latas de sopa Campbell"
+    },
+    {
+      "number": 52,
+      "content": "Marilyn de Warhol"
+    },
+    {
+      "number": 53,
+      "content": "El hijo del hombre"
+    },
+    {
+      "number": 54,
+      "content": "Esto no es una pipa"
+    },
+    {
+      "number": 55,
+      "content": "Las señoritas de Avignon"
+    },
+    {
+      "number": 56,
+      "content": "La paloma de la paz"
+    },
+    {
+      "number": 57,
+      "content": "Las dos Fridas"
+    },
+    {
+      "number": 58,
+      "content": "American Gothic"
+    },
+    {
+      "number": 59,
+      "content": "El Coliseo"
+    },
+    {
+      "number": 60,
+      "content": "La niña con el globo"
+    },
+    {
+      "number": 61,
+      "content": "El lanzador de flores"
+    },
+    {
+      "number": 62,
+      "content": "Los nenúfares"
+    },
+    {
+      "number": 63,
+      "content": "Impresión, sol naciente"
+    },
+    {
+      "number": 64,
+      "content": "El puente japonés"
+    },
+    {
+      "number": 65,
+      "content": "Baile en el Moulin de la Galette"
+    },
+    {
+      "number": 66,
+      "content": "Las bailarinas de Degas"
+    },
+    {
+      "number": 67,
+      "content": "Autorretrato con la oreja vendada"
+    },
+    {
+      "number": 68,
+      "content": "Tarde de domingo en la Grande Jatte"
+    },
+    {
+      "number": 69,
+      "content": "La gran ola de Kanagawa"
+    },
+    {
+      "number": 70,
+      "content": "El caminante sobre el mar de nubes"
+    },
+    {
+      "number": 71,
+      "content": "La Alhambra"
+    },
+    {
+      "number": 72,
+      "content": "El árbol de la vida"
+    },
+    {
+      "number": 73,
+      "content": "El abrazo de Genovés"
+    },
+    {
+      "number": 74,
+      "content": "Estatua de la Libertad"
+    },
+    {
+      "number": 75,
+      "content": "Cristo Redentor"
+    },
+    {
+      "number": 76,
+      "content": "La Sirenita de Copenhague"
+    },
+    {
+      "number": 77,
+      "content": "Manneken Pis"
+    },
+    {
+      "number": 78,
+      "content": "Monte Rushmore"
+    },
+    {
+      "number": 79,
+      "content": "Esfinge de Guiza"
+    },
+    {
+      "number": 80,
+      "content": "Moáis de la isla de Pascua"
+    },
+    {
+      "number": 81,
+      "content": "Busto de Nefertiti"
+    },
+    {
+      "number": 82,
+      "content": "Máscara de Tutankamón"
+    },
+    {
+      "number": 83,
+      "content": "Venus de Willendorf"
+    },
+    {
+      "number": 84,
+      "content": "Bisontes de Altamira"
+    },
+    {
+      "number": 85,
+      "content": "La Dama de Elche"
+    },
+    {
+      "number": 86,
+      "content": "Loba Capitolina"
+    },
+    {
+      "number": 87,
+      "content": "Puppy del Guggenheim"
+    },
+    {
+      "number": 88,
+      "content": "El oso y el madroño"
+    },
+    {
+      "number": 89,
+      "content": "Fuente de Cibeles"
+    },
+    {
+      "number": 90,
+      "content": "El toro de Wall Street"
+    },
+    {
+      "number": 91,
+      "content": "La Puerta de Alcalá"
+    },
+    {
+      "number": 92,
+      "content": "El Ecce Homo de Borja"
+    },
+    {
+      "number": 93,
+      "content": "El urinario de Duchamp"
+    },
+    {
+      "number": 94,
+      "content": "El plátano pegado con cinta"
+    },
+    {
+      "number": 95,
+      "content": "Bóveda de Barceló"
+    },
+    {
+      "number": 96,
+      "content": "La bocca della verità"
+    },
+    {
+      "number": 97,
+      "content": "La Torre Eiffel"
+    },
+    {
+      "number": 98,
+      "content": "La Sagrada Familia"
+    },
+    {
+      "number": 99,
+      "content": "El Taj Mahal"
+    },
+    {
+      "number": 100,
+      "content": "Las pirámides de Egipto"
     }
   ]
 }

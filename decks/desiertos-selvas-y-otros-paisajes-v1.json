@@ -6,7 +6,7 @@
   "subtheme": "Desiertos, selvas y otros paisajes",
   "description": "Del mar de dunas del Sáhara a la selva más húmeda: cruza los paisajes más salvajes del planeta describiendo, con una palabra o a base de mímica.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#C8873C",
     "colorSecondary": "#1F6F4A",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Bahía"
+    },
+    {
+      "number": 41,
+      "content": "Desierto de Arabia"
+    },
+    {
+      "number": 42,
+      "content": "Desierto de Namibia"
+    },
+    {
+      "number": 43,
+      "content": "Desierto de Tabernas"
+    },
+    {
+      "number": 44,
+      "content": "Bardenas Reales"
+    },
+    {
+      "number": 45,
+      "content": "Monument Valley"
+    },
+    {
+      "number": 46,
+      "content": "Selva del Congo"
+    },
+    {
+      "number": 47,
+      "content": "Selva Negra"
+    },
+    {
+      "number": 48,
+      "content": "Pampa"
+    },
+    {
+      "number": 49,
+      "content": "Patagonia"
+    },
+    {
+      "number": 50,
+      "content": "Siberia"
+    },
+    {
+      "number": 51,
+      "content": "Outback australiano"
+    },
+    {
+      "number": 52,
+      "content": "Serengeti"
+    },
+    {
+      "number": 53,
+      "content": "Laponia"
+    },
+    {
+      "number": 54,
+      "content": "Antártida"
+    },
+    {
+      "number": 55,
+      "content": "Capadocia"
+    },
+    {
+      "number": 56,
+      "content": "Salar de Uyuni"
+    },
+    {
+      "number": 57,
+      "content": "Las Médulas"
+    },
+    {
+      "number": 58,
+      "content": "Doñana"
+    },
+    {
+      "number": 59,
+      "content": "La Mancha"
+    },
+    {
+      "number": 60,
+      "content": "Delta del Ebro"
+    },
+    {
+      "number": 61,
+      "content": "Hayedo"
+    },
+    {
+      "number": 62,
+      "content": "Bosque"
+    },
+    {
+      "number": 63,
+      "content": "Pinar"
+    },
+    {
+      "number": 64,
+      "content": "Bosque de bambú"
+    },
+    {
+      "number": 65,
+      "content": "Palmeral"
+    },
+    {
+      "number": 66,
+      "content": "Olivar"
+    },
+    {
+      "number": 67,
+      "content": "Viñedo"
+    },
+    {
+      "number": 68,
+      "content": "Arrozal"
+    },
+    {
+      "number": 69,
+      "content": "Campo de girasoles"
+    },
+    {
+      "number": 70,
+      "content": "Campo de lavanda"
+    },
+    {
+      "number": 71,
+      "content": "Trigal"
+    },
+    {
+      "number": 72,
+      "content": "Huerta"
+    },
+    {
+      "number": 73,
+      "content": "Montaña"
+    },
+    {
+      "number": 74,
+      "content": "Volcán"
+    },
+    {
+      "number": 75,
+      "content": "Glaciar"
+    },
+    {
+      "number": 76,
+      "content": "Iceberg"
+    },
+    {
+      "number": 77,
+      "content": "Fiordo"
+    },
+    {
+      "number": 78,
+      "content": "Cascada"
+    },
+    {
+      "number": 79,
+      "content": "Río"
+    },
+    {
+      "number": 80,
+      "content": "Lago"
+    },
+    {
+      "number": 81,
+      "content": "Laguna"
+    },
+    {
+      "number": 82,
+      "content": "Humedal"
+    },
+    {
+      "number": 83,
+      "content": "Géiser"
+    },
+    {
+      "number": 84,
+      "content": "Aguas termales"
+    },
+    {
+      "number": 85,
+      "content": "Salina"
+    },
+    {
+      "number": 86,
+      "content": "Cueva"
+    },
+    {
+      "number": 87,
+      "content": "Estalactita"
+    },
+    {
+      "number": 88,
+      "content": "Estalagmita"
+    },
+    {
+      "number": 89,
+      "content": "Barranco"
+    },
+    {
+      "number": 90,
+      "content": "Cordillera"
+    },
+    {
+      "number": 91,
+      "content": "Ladera"
+    },
+    {
+      "number": 92,
+      "content": "Arrecife de coral"
+    },
+    {
+      "number": 93,
+      "content": "Isla desierta"
+    },
+    {
+      "number": 94,
+      "content": "Cala"
+    },
+    {
+      "number": 95,
+      "content": "Arenas movedizas"
+    },
+    {
+      "number": 96,
+      "content": "Cráter"
+    },
+    {
+      "number": 97,
+      "content": "Cactus"
+    },
+    {
+      "number": 98,
+      "content": "Palmera"
+    },
+    {
+      "number": 99,
+      "content": "Baobab"
+    },
+    {
+      "number": 100,
+      "content": "Secuoya"
+    },
+    {
+      "number": 101,
+      "content": "Liana"
+    },
+    {
+      "number": 102,
+      "content": "Musgo"
+    },
+    {
+      "number": 103,
+      "content": "Helecho"
+    },
+    {
+      "number": 104,
+      "content": "Nieve"
+    },
+    {
+      "number": 105,
+      "content": "Niebla"
+    },
+    {
+      "number": 106,
+      "content": "Monzón"
+    },
+    {
+      "number": 107,
+      "content": "Sequía"
+    },
+    {
+      "number": 108,
+      "content": "Aurora boreal"
+    },
+    {
+      "number": 109,
+      "content": "Arcoíris"
+    },
+    {
+      "number": 110,
+      "content": "Horizonte"
+    },
+    {
+      "number": 111,
+      "content": "Brújula"
+    },
+    {
+      "number": 112,
+      "content": "Cantimplora"
+    },
+    {
+      "number": 113,
+      "content": "Machete"
+    },
+    {
+      "number": 114,
+      "content": "Tienda de campaña"
+    },
+    {
+      "number": 115,
+      "content": "Hoguera"
+    },
+    {
+      "number": 116,
+      "content": "Prismáticos"
+    },
+    {
+      "number": 117,
+      "content": "Explorador"
+    },
+    {
+      "number": 118,
+      "content": "Safari"
+    },
+    {
+      "number": 119,
+      "content": "Mirador"
+    },
+    {
+      "number": 120,
+      "content": "Sendero"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "subtheme": "Géneros musicales",
   "description": "Del gregoriano al trap: cada carta es un género que suena distinto. Descríbelo, resúmelo en una palabra y, si toca, báilalo delante de tu equipo.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 80,
   "aesthetics": {
     "colorPrimary": "#4A2C6B",
     "colorSecondary": "#F2B33D",
@@ -173,6 +173,166 @@
     {
       "number": 40,
       "content": "Canto gregoriano"
+    },
+    {
+      "number": 41,
+      "content": "Flamenco"
+    },
+    {
+      "number": 42,
+      "content": "Rumba"
+    },
+    {
+      "number": 43,
+      "content": "Country"
+    },
+    {
+      "number": 44,
+      "content": "Tecno"
+    },
+    {
+      "number": 45,
+      "content": "House"
+    },
+    {
+      "number": 46,
+      "content": "Música electrónica"
+    },
+    {
+      "number": 47,
+      "content": "Dubstep"
+    },
+    {
+      "number": 48,
+      "content": "Rap"
+    },
+    {
+      "number": 49,
+      "content": "R&B"
+    },
+    {
+      "number": 50,
+      "content": "Balada"
+    },
+    {
+      "number": 51,
+      "content": "Ranchera"
+    },
+    {
+      "number": 52,
+      "content": "Corrido mexicano"
+    },
+    {
+      "number": 53,
+      "content": "Vals"
+    },
+    {
+      "number": 54,
+      "content": "Polca"
+    },
+    {
+      "number": 55,
+      "content": "Kizomba"
+    },
+    {
+      "number": 56,
+      "content": "Zumba"
+    },
+    {
+      "number": 57,
+      "content": "Vallenato"
+    },
+    {
+      "number": 58,
+      "content": "Perreo"
+    },
+    {
+      "number": 59,
+      "content": "Villancico"
+    },
+    {
+      "number": 60,
+      "content": "Nana"
+    },
+    {
+      "number": 61,
+      "content": "Himno"
+    },
+    {
+      "number": 62,
+      "content": "Marcha militar"
+    },
+    {
+      "number": 63,
+      "content": "Banda sonora"
+    },
+    {
+      "number": 64,
+      "content": "Musical"
+    },
+    {
+      "number": 65,
+      "content": "Folk"
+    },
+    {
+      "number": 66,
+      "content": "Música celta"
+    },
+    {
+      "number": 67,
+      "content": "Lo-fi"
+    },
+    {
+      "number": 68,
+      "content": "Chill out"
+    },
+    {
+      "number": 69,
+      "content": "Chotis"
+    },
+    {
+      "number": 70,
+      "content": "Muñeira"
+    },
+    {
+      "number": 71,
+      "content": "Sardana"
+    },
+    {
+      "number": 72,
+      "content": "Saeta"
+    },
+    {
+      "number": 73,
+      "content": "Charlestón"
+    },
+    {
+      "number": 74,
+      "content": "Twist"
+    },
+    {
+      "number": 75,
+      "content": "Can-can"
+    },
+    {
+      "number": 76,
+      "content": "Lambada"
+    },
+    {
+      "number": 77,
+      "content": "Chirigota"
+    },
+    {
+      "number": 78,
+      "content": "Serenata"
+    },
+    {
+      "number": 79,
+      "content": "Canción infantil"
+    },
+    {
+      "number": 80,
+      "content": "Sintonía de televisión"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "subtheme": "Anime y manga",
   "description": "Del Kamehameha a los titanes: grita, dibuja en el aire y transfórmate para que tu equipo adivine los grandes clásicos del anime y el manga.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1F1147",
     "colorSecondary": "#FF4D88",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Son Goku"
+    },
+    {
+      "number": 41,
+      "content": "Heidi"
+    },
+    {
+      "number": 42,
+      "content": "Marco"
+    },
+    {
+      "number": 43,
+      "content": "La abeja Maya"
+    },
+    {
+      "number": 44,
+      "content": "Sakura, cazadora de cartas"
+    },
+    {
+      "number": 45,
+      "content": "Fairy Tail"
+    },
+    {
+      "number": 46,
+      "content": "Haikyu"
+    },
+    {
+      "number": 47,
+      "content": "Blue Lock"
+    },
+    {
+      "number": 48,
+      "content": "Kuroko no Basket"
+    },
+    {
+      "number": 49,
+      "content": "Sword Art Online"
+    },
+    {
+      "number": 50,
+      "content": "Frieren"
+    },
+    {
+      "number": 51,
+      "content": "Dandadan"
+    },
+    {
+      "number": 52,
+      "content": "Tokyo Revengers"
+    },
+    {
+      "number": 53,
+      "content": "JoJo's Bizarre Adventure"
+    },
+    {
+      "number": 54,
+      "content": "Yu Yu Hakusho"
+    },
+    {
+      "number": 55,
+      "content": "Beyblade"
+    },
+    {
+      "number": 56,
+      "content": "Hamtaro"
+    },
+    {
+      "number": 57,
+      "content": "El viaje de Chihiro"
+    },
+    {
+      "number": 58,
+      "content": "Mi vecino Totoro"
+    },
+    {
+      "number": 59,
+      "content": "La princesa Mononoke"
+    },
+    {
+      "number": 60,
+      "content": "Vegeta"
+    },
+    {
+      "number": 61,
+      "content": "Piccolo"
+    },
+    {
+      "number": 62,
+      "content": "Krilin"
+    },
+    {
+      "number": 63,
+      "content": "Bulma"
+    },
+    {
+      "number": 64,
+      "content": "Freezer"
+    },
+    {
+      "number": 65,
+      "content": "Maestro Roshi"
+    },
+    {
+      "number": 66,
+      "content": "Sasuke"
+    },
+    {
+      "number": 67,
+      "content": "Sakura Haruno"
+    },
+    {
+      "number": 68,
+      "content": "Kakashi"
+    },
+    {
+      "number": 69,
+      "content": "Monkey D. Luffy"
+    },
+    {
+      "number": 70,
+      "content": "Roronoa Zoro"
+    },
+    {
+      "number": 71,
+      "content": "Nami"
+    },
+    {
+      "number": 72,
+      "content": "Sanji"
+    },
+    {
+      "number": 73,
+      "content": "Chopper"
+    },
+    {
+      "number": 74,
+      "content": "Light Yagami"
+    },
+    {
+      "number": 75,
+      "content": "Ryuk"
+    },
+    {
+      "number": 76,
+      "content": "Eren Jaeger"
+    },
+    {
+      "number": 77,
+      "content": "Mikasa"
+    },
+    {
+      "number": 78,
+      "content": "Levi"
+    },
+    {
+      "number": 79,
+      "content": "Saitama"
+    },
+    {
+      "number": 80,
+      "content": "Tanjiro"
+    },
+    {
+      "number": 81,
+      "content": "Nezuko"
+    },
+    {
+      "number": 82,
+      "content": "Zenitsu"
+    },
+    {
+      "number": 83,
+      "content": "Inosuke"
+    },
+    {
+      "number": 84,
+      "content": "Gojo Satoru"
+    },
+    {
+      "number": 85,
+      "content": "Edward Elric"
+    },
+    {
+      "number": 86,
+      "content": "Anya Forger"
+    },
+    {
+      "number": 87,
+      "content": "Pikachu"
+    },
+    {
+      "number": 88,
+      "content": "Ash Ketchum"
+    },
+    {
+      "number": 89,
+      "content": "Oliver Atom"
+    },
+    {
+      "number": 90,
+      "content": "Nobita"
+    },
+    {
+      "number": 91,
+      "content": "Seiya"
+    },
+    {
+      "number": 92,
+      "content": "Usagi Tsukino"
+    },
+    {
+      "number": 93,
+      "content": "Kamehameha"
+    },
+    {
+      "number": 94,
+      "content": "Súper Saiyan"
+    },
+    {
+      "number": 95,
+      "content": "Bolas de dragón"
+    },
+    {
+      "number": 96,
+      "content": "Nube voladora"
+    },
+    {
+      "number": 97,
+      "content": "Rasengan"
+    },
+    {
+      "number": 98,
+      "content": "Banda ninja"
+    },
+    {
+      "number": 99,
+      "content": "Sharingan"
+    },
+    {
+      "number": 100,
+      "content": "Fruta del diablo"
+    },
+    {
+      "number": 101,
+      "content": "Sombrero de paja"
+    },
+    {
+      "number": 102,
+      "content": "Cuaderno de la muerte"
+    },
+    {
+      "number": 103,
+      "content": "Titán colosal"
+    },
+    {
+      "number": 104,
+      "content": "Gadgetobolsillo"
+    },
+    {
+      "number": 105,
+      "content": "Puerta mágica"
+    },
+    {
+      "number": 106,
+      "content": "Poké Ball"
+    },
+    {
+      "number": 107,
+      "content": "Katana"
+    },
+    {
+      "number": 108,
+      "content": "Transformación mágica"
+    },
+    {
+      "number": 109,
+      "content": "Robot gigante"
+    },
+    {
+      "number": 110,
+      "content": "Ojos enormes"
+    },
+    {
+      "number": 111,
+      "content": "Gota de sudor"
+    },
+    {
+      "number": 112,
+      "content": "Hemorragia nasal"
+    },
+    {
+      "number": 113,
+      "content": "Torneo de artes marciales"
+    },
+    {
+      "number": 114,
+      "content": "Opening"
+    },
+    {
+      "number": 115,
+      "content": "Cosplay"
+    },
+    {
+      "number": 116,
+      "content": "Otaku"
+    },
+    {
+      "number": 117,
+      "content": "Mangaka"
+    },
+    {
+      "number": 118,
+      "content": "Viñeta"
+    },
+    {
+      "number": 119,
+      "content": "Leer de derecha a izquierda"
+    },
+    {
+      "number": 120,
+      "content": "Ramen"
     }
   ]
 }

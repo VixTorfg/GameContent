@@ -6,7 +6,7 @@
   "subtheme": "Series de televisión",
   "description": "Del sofá al escenario: títulos que han marcado generaciones de sobremesas y maratones nocturnos. ¿Sabrás hacer adivinar tu serie favorita sin decir su nombre?",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 180,
   "aesthetics": {
     "colorPrimary": "#2E1A47",
     "colorSecondary": "#F2C14E",
@@ -173,6 +173,566 @@
     {
       "number": 40,
       "content": "El juego del calamar"
+    },
+    {
+      "number": 41,
+      "content": "Los hombres de Paco"
+    },
+    {
+      "number": 42,
+      "content": "7 vidas"
+    },
+    {
+      "number": 43,
+      "content": "Aída"
+    },
+    {
+      "number": 44,
+      "content": "El internado"
+    },
+    {
+      "number": 45,
+      "content": "Física o química"
+    },
+    {
+      "number": 46,
+      "content": "Compañeros"
+    },
+    {
+      "number": 47,
+      "content": "Al salir de clase"
+    },
+    {
+      "number": 48,
+      "content": "Un paso adelante"
+    },
+    {
+      "number": 49,
+      "content": "Los Protegidos"
+    },
+    {
+      "number": 50,
+      "content": "El barco"
+    },
+    {
+      "number": 51,
+      "content": "Gran Hotel"
+    },
+    {
+      "number": 52,
+      "content": "Velvet"
+    },
+    {
+      "number": 53,
+      "content": "Las chicas del cable"
+    },
+    {
+      "number": 54,
+      "content": "Isabel"
+    },
+    {
+      "number": 55,
+      "content": "Vis a vis"
+    },
+    {
+      "number": 56,
+      "content": "Los Simpson"
+    },
+    {
+      "number": 57,
+      "content": "Futurama"
+    },
+    {
+      "number": 58,
+      "content": "Padre de familia"
+    },
+    {
+      "number": 59,
+      "content": "South Park"
+    },
+    {
+      "number": 60,
+      "content": "Cómo conocí a vuestra madre"
+    },
+    {
+      "number": 61,
+      "content": "The Big Bang Theory"
+    },
+    {
+      "number": 62,
+      "content": "Modern Family"
+    },
+    {
+      "number": 63,
+      "content": "The Office"
+    },
+    {
+      "number": 64,
+      "content": "Seinfeld"
+    },
+    {
+      "number": 65,
+      "content": "El príncipe de Bel-Air"
+    },
+    {
+      "number": 66,
+      "content": "Padres forzosos"
+    },
+    {
+      "number": 67,
+      "content": "Dos hombres y medio"
+    },
+    {
+      "number": 68,
+      "content": "Sexo en Nueva York"
+    },
+    {
+      "number": 69,
+      "content": "Brooklyn Nine-Nine"
+    },
+    {
+      "number": 70,
+      "content": "Malcolm"
+    },
+    {
+      "number": 71,
+      "content": "Los vigilantes de la playa"
+    },
+    {
+      "number": 72,
+      "content": "El equipo A"
+    },
+    {
+      "number": 73,
+      "content": "MacGyver"
+    },
+    {
+      "number": 74,
+      "content": "El coche fantástico"
+    },
+    {
+      "number": 75,
+      "content": "Colombo"
+    },
+    {
+      "number": 76,
+      "content": "Se ha escrito un crimen"
+    },
+    {
+      "number": 77,
+      "content": "Dallas"
+    },
+    {
+      "number": 78,
+      "content": "Los ángeles de Charlie"
+    },
+    {
+      "number": 79,
+      "content": "Sensación de vivir"
+    },
+    {
+      "number": 80,
+      "content": "Buffy, cazavampiros"
+    },
+    {
+      "number": 81,
+      "content": "Embrujadas"
+    },
+    {
+      "number": 82,
+      "content": "Smallville"
+    },
+    {
+      "number": 83,
+      "content": "Gossip Girl"
+    },
+    {
+      "number": 84,
+      "content": "Mujeres desesperadas"
+    },
+    {
+      "number": 85,
+      "content": "24"
+    },
+    {
+      "number": 86,
+      "content": "Héroes"
+    },
+    {
+      "number": 87,
+      "content": "Mentes criminales"
+    },
+    {
+      "number": 88,
+      "content": "Bones"
+    },
+    {
+      "number": 89,
+      "content": "Better Call Saul"
+    },
+    {
+      "number": 90,
+      "content": "Homeland"
+    },
+    {
+      "number": 91,
+      "content": "Westworld"
+    },
+    {
+      "number": 92,
+      "content": "The Mandalorian"
+    },
+    {
+      "number": 93,
+      "content": "The Last of Us"
+    },
+    {
+      "number": 94,
+      "content": "La casa del dragón"
+    },
+    {
+      "number": 95,
+      "content": "Miércoles"
+    },
+    {
+      "number": 96,
+      "content": "Bridgerton"
+    },
+    {
+      "number": 97,
+      "content": "Euphoria"
+    },
+    {
+      "number": 98,
+      "content": "The Boys"
+    },
+    {
+      "number": 99,
+      "content": "Sex Education"
+    },
+    {
+      "number": 100,
+      "content": "Outlander"
+    },
+    {
+      "number": 101,
+      "content": "Ana y los 7"
+    },
+    {
+      "number": 102,
+      "content": "Los misterios de Laura"
+    },
+    {
+      "number": 103,
+      "content": "El pueblo"
+    },
+    {
+      "number": 104,
+      "content": "Machos alfa"
+    },
+    {
+      "number": 105,
+      "content": "Fariña"
+    },
+    {
+      "number": 106,
+      "content": "Fraggle Rock"
+    },
+    {
+      "number": 107,
+      "content": "Alf"
+    },
+    {
+      "number": 108,
+      "content": "Hannah Montana"
+    },
+    {
+      "number": 109,
+      "content": "Patito feo"
+    },
+    {
+      "number": 110,
+      "content": "Rebelde"
+    },
+    {
+      "number": 111,
+      "content": "Pasión de gavilanes"
+    },
+    {
+      "number": 112,
+      "content": "Yo soy Betty, la fea"
+    },
+    {
+      "number": 113,
+      "content": "Lupin"
+    },
+    {
+      "number": 114,
+      "content": "Dark"
+    },
+    {
+      "number": 115,
+      "content": "Cobra Kai"
+    },
+    {
+      "number": 116,
+      "content": "Ted Lasso"
+    },
+    {
+      "number": 117,
+      "content": "The Witcher"
+    },
+    {
+      "number": 118,
+      "content": "Loki"
+    },
+    {
+      "number": 119,
+      "content": "Por trece razones"
+    },
+    {
+      "number": 120,
+      "content": "Downton Abbey"
+    },
+    {
+      "number": 121,
+      "content": "Yo soy Bea"
+    },
+    {
+      "number": 122,
+      "content": "Sin tetas no hay paraíso"
+    },
+    {
+      "number": 123,
+      "content": "Amar en tiempos revueltos"
+    },
+    {
+      "number": 124,
+      "content": "El secreto de Puente Viejo"
+    },
+    {
+      "number": 125,
+      "content": "Acacias 38"
+    },
+    {
+      "number": 126,
+      "content": "Servir y proteger"
+    },
+    {
+      "number": 127,
+      "content": "Manos a la obra"
+    },
+    {
+      "number": 128,
+      "content": "Periodistas"
+    },
+    {
+      "number": 129,
+      "content": "El comisario"
+    },
+    {
+      "number": 130,
+      "content": "Los Lunnis"
+    },
+    {
+      "number": 131,
+      "content": "Allí abajo"
+    },
+    {
+      "number": 132,
+      "content": "La peste"
+    },
+    {
+      "number": 133,
+      "content": "30 monedas"
+    },
+    {
+      "number": 134,
+      "content": "Berlín"
+    },
+    {
+      "number": 135,
+      "content": "Reina Roja"
+    },
+    {
+      "number": 136,
+      "content": "Merlí"
+    },
+    {
+      "number": 137,
+      "content": "Sky Rojo"
+    },
+    {
+      "number": 138,
+      "content": "Bola de dragón"
+    },
+    {
+      "number": 139,
+      "content": "Pokémon"
+    },
+    {
+      "number": 140,
+      "content": "Doraemon"
+    },
+    {
+      "number": 141,
+      "content": "Shin-chan"
+    },
+    {
+      "number": 142,
+      "content": "Heidi"
+    },
+    {
+      "number": 143,
+      "content": "Marco"
+    },
+    {
+      "number": 144,
+      "content": "Oliver y Benji"
+    },
+    {
+      "number": 145,
+      "content": "Sailor Moon"
+    },
+    {
+      "number": 146,
+      "content": "David el Gnomo"
+    },
+    {
+      "number": 147,
+      "content": "La abeja Maya"
+    },
+    {
+      "number": 148,
+      "content": "Peppa Pig"
+    },
+    {
+      "number": 149,
+      "content": "La patrulla canina"
+    },
+    {
+      "number": 150,
+      "content": "Rick y Morty"
+    },
+    {
+      "number": 151,
+      "content": "Aquellos maravillosos años"
+    },
+    {
+      "number": 152,
+      "content": "La niñera"
+    },
+    {
+      "number": 153,
+      "content": "Scrubs"
+    },
+    {
+      "number": 154,
+      "content": "iCarly"
+    },
+    {
+      "number": 155,
+      "content": "Mr. Bean"
+    },
+    {
+      "number": 156,
+      "content": "Walker, Texas Ranger"
+    },
+    {
+      "number": 157,
+      "content": "Xena, la princesa guerrera"
+    },
+    {
+      "number": 158,
+      "content": "Star Trek"
+    },
+    {
+      "number": 159,
+      "content": "Hannibal"
+    },
+    {
+      "number": 160,
+      "content": "True Detective"
+    },
+    {
+      "number": 161,
+      "content": "Fargo"
+    },
+    {
+      "number": 162,
+      "content": "Ozark"
+    },
+    {
+      "number": 163,
+      "content": "Suits"
+    },
+    {
+      "number": 164,
+      "content": "The Good Doctor"
+    },
+    {
+      "number": 165,
+      "content": "Lucifer"
+    },
+    {
+      "number": 166,
+      "content": "Supernatural"
+    },
+    {
+      "number": 167,
+      "content": "Crónicas vampíricas"
+    },
+    {
+      "number": 168,
+      "content": "Pequeñas mentirosas"
+    },
+    {
+      "number": 169,
+      "content": "Glee"
+    },
+    {
+      "number": 170,
+      "content": "Riverdale"
+    },
+    {
+      "number": 171,
+      "content": "Emily en París"
+    },
+    {
+      "number": 172,
+      "content": "You"
+    },
+    {
+      "number": 173,
+      "content": "Wandavisión"
+    },
+    {
+      "number": 174,
+      "content": "Frasier"
+    },
+    {
+      "number": 175,
+      "content": "Orange Is the New Black"
+    },
+    {
+      "number": 176,
+      "content": "House of Cards"
+    },
+    {
+      "number": 177,
+      "content": "The Bear"
+    },
+    {
+      "number": 178,
+      "content": "Fallout"
+    },
+    {
+      "number": 179,
+      "content": "Arcane"
+    },
+    {
+      "number": 180,
+      "content": "Adolescencia"
     }
   ]
 }

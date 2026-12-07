@@ -6,7 +6,7 @@
   "subtheme": "Directores de cine",
   "description": "Detrás de cada obra maestra hay alguien gritando \"¡Corten!\". Adivina a los grandes nombres que mandan tras la cámara.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 110,
   "aesthetics": {
     "colorPrimary": "#1A1A2E",
     "colorSecondary": "#E94560",
@@ -173,6 +173,286 @@
     {
       "number": 40,
       "content": "Ang Lee"
+    },
+    {
+      "number": 41,
+      "content": "Pedro Almodóvar"
+    },
+    {
+      "number": 42,
+      "content": "Luis Buñuel"
+    },
+    {
+      "number": 43,
+      "content": "Alejandro Amenábar"
+    },
+    {
+      "number": 44,
+      "content": "J. A. Bayona"
+    },
+    {
+      "number": 45,
+      "content": "Álex de la Iglesia"
+    },
+    {
+      "number": 46,
+      "content": "Santiago Segura"
+    },
+    {
+      "number": 47,
+      "content": "Fernando Trueba"
+    },
+    {
+      "number": 48,
+      "content": "Luis García Berlanga"
+    },
+    {
+      "number": 49,
+      "content": "Carlos Saura"
+    },
+    {
+      "number": 50,
+      "content": "Icíar Bollaín"
+    },
+    {
+      "number": 51,
+      "content": "Isabel Coixet"
+    },
+    {
+      "number": 52,
+      "content": "José Luis Garci"
+    },
+    {
+      "number": 53,
+      "content": "Jaume Balagueró"
+    },
+    {
+      "number": 54,
+      "content": "Guillermo del Toro"
+    },
+    {
+      "number": 55,
+      "content": "Alfonso Cuarón"
+    },
+    {
+      "number": 56,
+      "content": "Alejandro G. Iñárritu"
+    },
+    {
+      "number": 57,
+      "content": "Juan José Campanella"
+    },
+    {
+      "number": 58,
+      "content": "Charles Chaplin"
+    },
+    {
+      "number": 59,
+      "content": "Clint Eastwood"
+    },
+    {
+      "number": 60,
+      "content": "Frank Capra"
+    },
+    {
+      "number": 61,
+      "content": "John Huston"
+    },
+    {
+      "number": 62,
+      "content": "Howard Hawks"
+    },
+    {
+      "number": 63,
+      "content": "Elia Kazan"
+    },
+    {
+      "number": 64,
+      "content": "Cecil B. DeMille"
+    },
+    {
+      "number": 65,
+      "content": "Fritz Lang"
+    },
+    {
+      "number": 66,
+      "content": "Sidney Lumet"
+    },
+    {
+      "number": 67,
+      "content": "Wes Craven"
+    },
+    {
+      "number": 68,
+      "content": "Brian De Palma"
+    },
+    {
+      "number": 69,
+      "content": "John Hughes"
+    },
+    {
+      "number": 70,
+      "content": "Chris Columbus"
+    },
+    {
+      "number": 71,
+      "content": "Michael Bay"
+    },
+    {
+      "number": 72,
+      "content": "Zack Snyder"
+    },
+    {
+      "number": 73,
+      "content": "Guy Ritchie"
+    },
+    {
+      "number": 74,
+      "content": "Danny Boyle"
+    },
+    {
+      "number": 75,
+      "content": "Denis Villeneuve"
+    },
+    {
+      "number": 76,
+      "content": "Damien Chazelle"
+    },
+    {
+      "number": 77,
+      "content": "Jordan Peele"
+    },
+    {
+      "number": 78,
+      "content": "James Gunn"
+    },
+    {
+      "number": 79,
+      "content": "Jon Favreau"
+    },
+    {
+      "number": 80,
+      "content": "Taika Waititi"
+    },
+    {
+      "number": 81,
+      "content": "Kathryn Bigelow"
+    },
+    {
+      "number": 82,
+      "content": "Jane Campion"
+    },
+    {
+      "number": 83,
+      "content": "Chloé Zhao"
+    },
+    {
+      "number": 84,
+      "content": "Joel Coen"
+    },
+    {
+      "number": 85,
+      "content": "Robert Rodríguez"
+    },
+    {
+      "number": 86,
+      "content": "Gus Van Sant"
+    },
+    {
+      "number": 87,
+      "content": "Paul Thomas Anderson"
+    },
+    {
+      "number": 88,
+      "content": "Sam Mendes"
+    },
+    {
+      "number": 89,
+      "content": "Baz Luhrmann"
+    },
+    {
+      "number": 90,
+      "content": "Jean-Luc Godard"
+    },
+    {
+      "number": 91,
+      "content": "Vittorio De Sica"
+    },
+    {
+      "number": 92,
+      "content": "Giuseppe Tornatore"
+    },
+    {
+      "number": 93,
+      "content": "Pier Paolo Pasolini"
+    },
+    {
+      "number": 94,
+      "content": "Lars von Trier"
+    },
+    {
+      "number": 95,
+      "content": "John Woo"
+    },
+    {
+      "number": 96,
+      "content": "Walt Disney"
+    },
+    {
+      "number": 97,
+      "content": "Kevin Feige"
+    },
+    {
+      "number": 98,
+      "content": "Jerry Bruckheimer"
+    },
+    {
+      "number": 99,
+      "content": "George Miller"
+    },
+    {
+      "number": 100,
+      "content": "J. J. Abrams"
+    },
+    {
+      "number": 101,
+      "content": "Kathleen Kennedy"
+    },
+    {
+      "number": 102,
+      "content": "David O. Selznick"
+    },
+    {
+      "number": 103,
+      "content": "Samuel Goldwyn"
+    },
+    {
+      "number": 104,
+      "content": "Louis B. Mayer"
+    },
+    {
+      "number": 105,
+      "content": "Roger Corman"
+    },
+    {
+      "number": 106,
+      "content": "Dino De Laurentiis"
+    },
+    {
+      "number": 107,
+      "content": "Jason Blum"
+    },
+    {
+      "number": 108,
+      "content": "Elías Querejeta"
+    },
+    {
+      "number": 109,
+      "content": "Agustín Almodóvar"
+    },
+    {
+      "number": 110,
+      "content": "John Lasseter"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "subtheme": "Armas, armaduras y objetos históricos",
   "description": "Del gladio romano a la máquina Enigma: empuña, describe y mima los objetos que forjaron la historia. Que no se te caiga la alabarda.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#3F4A5A",
     "colorSecondary": "#8C6A3F",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Yunque"
+    },
+    {
+      "number": 41,
+      "content": "Espada"
+    },
+    {
+      "number": 42,
+      "content": "Lanza"
+    },
+    {
+      "number": 43,
+      "content": "Escudo"
+    },
+    {
+      "number": 44,
+      "content": "Arco y flechas"
+    },
+    {
+      "number": 45,
+      "content": "Ballesta"
+    },
+    {
+      "number": 46,
+      "content": "Hacha"
+    },
+    {
+      "number": 47,
+      "content": "Cuchillo"
+    },
+    {
+      "number": 48,
+      "content": "Garrote"
+    },
+    {
+      "number": 49,
+      "content": "Látigo"
+    },
+    {
+      "number": 50,
+      "content": "Boomerang"
+    },
+    {
+      "number": 51,
+      "content": "Cerbatana"
+    },
+    {
+      "number": 52,
+      "content": "Catapulta"
+    },
+    {
+      "number": 53,
+      "content": "Ariete"
+    },
+    {
+      "number": 54,
+      "content": "Cañón"
+    },
+    {
+      "number": 55,
+      "content": "Bala de cañón"
+    },
+    {
+      "number": 56,
+      "content": "Fusil"
+    },
+    {
+      "number": 57,
+      "content": "Bayoneta"
+    },
+    {
+      "number": 58,
+      "content": "Ametralladora"
+    },
+    {
+      "number": 59,
+      "content": "Tanque"
+    },
+    {
+      "number": 60,
+      "content": "Dinamita"
+    },
+    {
+      "number": 61,
+      "content": "Pólvora"
+    },
+    {
+      "number": 62,
+      "content": "Armadura"
+    },
+    {
+      "number": 63,
+      "content": "Casco vikingo"
+    },
+    {
+      "number": 64,
+      "content": "Cota de malla"
+    },
+    {
+      "number": 65,
+      "content": "Chaleco antibalas"
+    },
+    {
+      "number": 66,
+      "content": "Máscara antigás"
+    },
+    {
+      "number": 67,
+      "content": "Guillotina"
+    },
+    {
+      "number": 68,
+      "content": "Cepo"
+    },
+    {
+      "number": 69,
+      "content": "Cadenas"
+    },
+    {
+      "number": 70,
+      "content": "Puente levadizo"
+    },
+    {
+      "number": 71,
+      "content": "Corona"
+    },
+    {
+      "number": 72,
+      "content": "Trono"
+    },
+    {
+      "number": 73,
+      "content": "Pergamino"
+    },
+    {
+      "number": 74,
+      "content": "Pluma y tintero"
+    },
+    {
+      "number": 75,
+      "content": "Imprenta"
+    },
+    {
+      "number": 76,
+      "content": "Libro antiguo"
+    },
+    {
+      "number": 77,
+      "content": "Mapa antiguo"
+    },
+    {
+      "number": 78,
+      "content": "Brújula"
+    },
+    {
+      "number": 79,
+      "content": "Catalejo"
+    },
+    {
+      "number": 80,
+      "content": "Reloj de arena"
+    },
+    {
+      "number": 81,
+      "content": "Reloj de bolsillo"
+    },
+    {
+      "number": 82,
+      "content": "Globo terráqueo"
+    },
+    {
+      "number": 83,
+      "content": "Timón"
+    },
+    {
+      "number": 84,
+      "content": "Rueda"
+    },
+    {
+      "number": 85,
+      "content": "Antorcha"
+    },
+    {
+      "number": 86,
+      "content": "Vela"
+    },
+    {
+      "number": 87,
+      "content": "Espejo"
+    },
+    {
+      "number": 88,
+      "content": "Peluca empolvada"
+    },
+    {
+      "number": 89,
+      "content": "Abanico"
+    },
+    {
+      "number": 90,
+      "content": "Monóculo"
+    },
+    {
+      "number": 91,
+      "content": "Bastón"
+    },
+    {
+      "number": 92,
+      "content": "Sombrero de copa"
+    },
+    {
+      "number": 93,
+      "content": "Toga"
+    },
+    {
+      "number": 94,
+      "content": "Corona de laurel"
+    },
+    {
+      "number": 95,
+      "content": "Sarcófago"
+    },
+    {
+      "number": 96,
+      "content": "Ánfora"
+    },
+    {
+      "number": 97,
+      "content": "Caldero"
+    },
+    {
+      "number": 98,
+      "content": "Monedas de oro"
+    },
+    {
+      "number": 99,
+      "content": "Cofre del tesoro"
+    },
+    {
+      "number": 100,
+      "content": "Joyas de la corona"
+    },
+    {
+      "number": 101,
+      "content": "Santo Grial"
+    },
+    {
+      "number": 102,
+      "content": "Piedra de Rosetta"
+    },
+    {
+      "number": 103,
+      "content": "Caballo de Troya"
+    },
+    {
+      "number": 104,
+      "content": "Lámpara maravillosa"
+    },
+    {
+      "number": 105,
+      "content": "Alfombra voladora"
+    },
+    {
+      "number": 106,
+      "content": "Teléfono antiguo"
+    },
+    {
+      "number": 107,
+      "content": "Máquina de escribir"
+    },
+    {
+      "number": 108,
+      "content": "Gramófono"
+    },
+    {
+      "number": 109,
+      "content": "Telégrafo"
+    },
+    {
+      "number": 110,
+      "content": "Cámara de fotos antigua"
+    },
+    {
+      "number": 111,
+      "content": "Máquina de coser"
+    },
+    {
+      "number": 112,
+      "content": "Locomotora"
+    },
+    {
+      "number": 113,
+      "content": "Carruaje"
+    },
+    {
+      "number": 114,
+      "content": "Primer avión"
+    },
+    {
+      "number": 115,
+      "content": "Globo aerostático"
+    },
+    {
+      "number": 116,
+      "content": "Bicicleta antigua"
+    },
+    {
+      "number": 117,
+      "content": "Bombilla"
+    },
+    {
+      "number": 118,
+      "content": "Televisor antiguo"
+    },
+    {
+      "number": 119,
+      "content": "Disco de vinilo"
+    },
+    {
+      "number": 120,
+      "content": "Disquete"
     }
   ]
 }

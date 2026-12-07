@@ -6,7 +6,7 @@
   "subtheme": "Vikingos",
   "description": "Drakkares, hidromiel y gritos de guerra: haz que tu equipo adivine el mundo nórdico antes de que suene el cuerno.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1B3A5C",
     "colorSecondary": "#C8A24A",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Runas"
+    },
+    {
+      "number": 41,
+      "content": "Thor"
+    },
+    {
+      "number": 42,
+      "content": "Loki"
+    },
+    {
+      "number": 43,
+      "content": "Balder"
+    },
+    {
+      "number": 44,
+      "content": "Heimdall"
+    },
+    {
+      "number": 45,
+      "content": "Hel"
+    },
+    {
+      "number": 46,
+      "content": "Asgard"
+    },
+    {
+      "number": 47,
+      "content": "Bifröst"
+    },
+    {
+      "number": 48,
+      "content": "Jörmungandr"
+    },
+    {
+      "number": 49,
+      "content": "Sleipnir"
+    },
+    {
+      "number": 50,
+      "content": "Cuervos de Odín"
+    },
+    {
+      "number": 51,
+      "content": "Gigante de hielo"
+    },
+    {
+      "number": 52,
+      "content": "Enano forjador"
+    },
+    {
+      "number": 53,
+      "content": "Elfo"
+    },
+    {
+      "number": 54,
+      "content": "Dragón"
+    },
+    {
+      "number": 55,
+      "content": "Ragnar Lodbrok"
+    },
+    {
+      "number": 56,
+      "content": "Lagertha"
+    },
+    {
+      "number": 57,
+      "content": "Erik el Rojo"
+    },
+    {
+      "number": 58,
+      "content": "Leif Erikson"
+    },
+    {
+      "number": 59,
+      "content": "Ivar sin Huesos"
+    },
+    {
+      "number": 60,
+      "content": "Rollo"
+    },
+    {
+      "number": 61,
+      "content": "Floki"
+    },
+    {
+      "number": 62,
+      "content": "Vicky el Vikingo"
+    },
+    {
+      "number": 63,
+      "content": "Hägar el Horrible"
+    },
+    {
+      "number": 64,
+      "content": "Noruega"
+    },
+    {
+      "number": 65,
+      "content": "Suecia"
+    },
+    {
+      "number": 66,
+      "content": "Dinamarca"
+    },
+    {
+      "number": 67,
+      "content": "Islandia"
+    },
+    {
+      "number": 68,
+      "content": "Groenlandia"
+    },
+    {
+      "number": 69,
+      "content": "Vinlandia"
+    },
+    {
+      "number": 70,
+      "content": "Normandía"
+    },
+    {
+      "number": 71,
+      "content": "Inglaterra"
+    },
+    {
+      "number": 72,
+      "content": "Monasterio saqueado"
+    },
+    {
+      "number": 73,
+      "content": "Mar del Norte"
+    },
+    {
+      "number": 74,
+      "content": "Aurora boreal"
+    },
+    {
+      "number": 75,
+      "content": "Iceberg"
+    },
+    {
+      "number": 76,
+      "content": "Montaña nevada"
+    },
+    {
+      "number": 77,
+      "content": "Bosque"
+    },
+    {
+      "number": 78,
+      "content": "Espada"
+    },
+    {
+      "number": 79,
+      "content": "Lanza"
+    },
+    {
+      "number": 80,
+      "content": "Arco y flechas"
+    },
+    {
+      "number": 81,
+      "content": "Cota de malla"
+    },
+    {
+      "number": 82,
+      "content": "Yelmo"
+    },
+    {
+      "number": 83,
+      "content": "Capa de pieles"
+    },
+    {
+      "number": 84,
+      "content": "Broche"
+    },
+    {
+      "number": 85,
+      "content": "Amuleto"
+    },
+    {
+      "number": 86,
+      "content": "Collar de colmillos"
+    },
+    {
+      "number": 87,
+      "content": "Tatuaje"
+    },
+    {
+      "number": 88,
+      "content": "Peine de hueso"
+    },
+    {
+      "number": 89,
+      "content": "Trenzas"
+    },
+    {
+      "number": 90,
+      "content": "Botas de cuero"
+    },
+    {
+      "number": 91,
+      "content": "Guerrero"
+    },
+    {
+      "number": 92,
+      "content": "Herrero"
+    },
+    {
+      "number": 93,
+      "content": "Granjero"
+    },
+    {
+      "number": 94,
+      "content": "Mercader"
+    },
+    {
+      "number": 95,
+      "content": "Esclavo"
+    },
+    {
+      "number": 96,
+      "content": "Explorador"
+    },
+    {
+      "number": 97,
+      "content": "Pescador"
+    },
+    {
+      "number": 98,
+      "content": "Carpintero de barcos"
+    },
+    {
+      "number": 99,
+      "content": "Timón"
+    },
+    {
+      "number": 100,
+      "content": "Ancla"
+    },
+    {
+      "number": 101,
+      "content": "Remo"
+    },
+    {
+      "number": 102,
+      "content": "Brújula solar"
+    },
+    {
+      "number": 103,
+      "content": "Tesoro enterrado"
+    },
+    {
+      "number": 104,
+      "content": "Monedas de plata"
+    },
+    {
+      "number": 105,
+      "content": "Funeral en barco"
+    },
+    {
+      "number": 106,
+      "content": "Túmulo"
+    },
+    {
+      "number": 107,
+      "content": "Piedra rúnica"
+    },
+    {
+      "number": 108,
+      "content": "Saga"
+    },
+    {
+      "number": 109,
+      "content": "Duelo"
+    },
+    {
+      "number": 110,
+      "content": "Pulso"
+    },
+    {
+      "number": 111,
+      "content": "Lanzamiento de hacha"
+    },
+    {
+      "number": 112,
+      "content": "Trineo"
+    },
+    {
+      "number": 113,
+      "content": "Esquís"
+    },
+    {
+      "number": 114,
+      "content": "Oveja"
+    },
+    {
+      "number": 115,
+      "content": "Cabra"
+    },
+    {
+      "number": 116,
+      "content": "Lobo"
+    },
+    {
+      "number": 117,
+      "content": "Oso polar"
+    },
+    {
+      "number": 118,
+      "content": "Ballena"
+    },
+    {
+      "number": 119,
+      "content": "Jabalí"
+    },
+    {
+      "number": 120,
+      "content": "Salmón"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "subtheme": "Películas clásicas",
   "description": "Luces, cámara… ¡y mímica! Los grandes títulos que todo el mundo ha visto, listos para describir, resumir en una palabra y actuar sin hablar.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 220,
   "aesthetics": {
     "colorPrimary": "#1B1B2F",
     "colorSecondary": "#C9A227",
@@ -173,6 +173,726 @@
     {
       "number": 40,
       "content": "Forrest Gump"
+    },
+    {
+      "number": 41,
+      "content": "Ciudadano Kane"
+    },
+    {
+      "number": 42,
+      "content": "Tiempos modernos"
+    },
+    {
+      "number": 43,
+      "content": "Luces de la ciudad"
+    },
+    {
+      "number": 44,
+      "content": "La quimera del oro"
+    },
+    {
+      "number": 45,
+      "content": "El chico"
+    },
+    {
+      "number": 46,
+      "content": "El gran dictador"
+    },
+    {
+      "number": 47,
+      "content": "Metrópolis"
+    },
+    {
+      "number": 48,
+      "content": "Nosferatu"
+    },
+    {
+      "number": 49,
+      "content": "King Kong"
+    },
+    {
+      "number": 50,
+      "content": "Drácula"
+    },
+    {
+      "number": 51,
+      "content": "El doctor Frankenstein"
+    },
+    {
+      "number": 52,
+      "content": "Blancanieves y los siete enanitos"
+    },
+    {
+      "number": 53,
+      "content": "La diligencia"
+    },
+    {
+      "number": 54,
+      "content": "Rebeca"
+    },
+    {
+      "number": 55,
+      "content": "Las uvas de la ira"
+    },
+    {
+      "number": 56,
+      "content": "El halcón maltés"
+    },
+    {
+      "number": 57,
+      "content": "Gilda"
+    },
+    {
+      "number": 58,
+      "content": "¡Qué bello es vivir!"
+    },
+    {
+      "number": 59,
+      "content": "El tercer hombre"
+    },
+    {
+      "number": 60,
+      "content": "Eva al desnudo"
+    },
+    {
+      "number": 61,
+      "content": "El crepúsculo de los dioses"
+    },
+    {
+      "number": 62,
+      "content": "Un tranvía llamado deseo"
+    },
+    {
+      "number": 63,
+      "content": "Un americano en París"
+    },
+    {
+      "number": 64,
+      "content": "Solo ante el peligro"
+    },
+    {
+      "number": 65,
+      "content": "La reina de África"
+    },
+    {
+      "number": 66,
+      "content": "El hombre tranquilo"
+    },
+    {
+      "number": 67,
+      "content": "De aquí a la eternidad"
+    },
+    {
+      "number": 68,
+      "content": "La ventana indiscreta"
+    },
+    {
+      "number": 69,
+      "content": "La ley del silencio"
+    },
+    {
+      "number": 70,
+      "content": "Los siete samuráis"
+    },
+    {
+      "number": 71,
+      "content": "Rebelde sin causa"
+    },
+    {
+      "number": 72,
+      "content": "Gigante"
+    },
+    {
+      "number": 73,
+      "content": "Centauros del desierto"
+    },
+    {
+      "number": 74,
+      "content": "Los diez mandamientos"
+    },
+    {
+      "number": 75,
+      "content": "La vuelta al mundo en 80 días"
+    },
+    {
+      "number": 76,
+      "content": "El puente sobre el río Kwai"
+    },
+    {
+      "number": 77,
+      "content": "Doce hombres sin piedad"
+    },
+    {
+      "number": 78,
+      "content": "Vértigo"
+    },
+    {
+      "number": 79,
+      "content": "Con la muerte en los talones"
+    },
+    {
+      "number": 80,
+      "content": "La dolce vita"
+    },
+    {
+      "number": 81,
+      "content": "El apartamento"
+    },
+    {
+      "number": 82,
+      "content": "Los siete magníficos"
+    },
+    {
+      "number": 83,
+      "content": "Matar a un ruiseñor"
+    },
+    {
+      "number": 84,
+      "content": "Lawrence de Arabia"
+    },
+    {
+      "number": 85,
+      "content": "La gran evasión"
+    },
+    {
+      "number": 86,
+      "content": "Charada"
+    },
+    {
+      "number": 87,
+      "content": "Cleopatra"
+    },
+    {
+      "number": 88,
+      "content": "My Fair Lady"
+    },
+    {
+      "number": 89,
+      "content": "El bueno, el feo y el malo"
+    },
+    {
+      "number": 90,
+      "content": "Por un puñado de dólares"
+    },
+    {
+      "number": 91,
+      "content": "La muerte tenía un precio"
+    },
+    {
+      "number": 92,
+      "content": "Hasta que llegó su hora"
+    },
+    {
+      "number": 93,
+      "content": "El graduado"
+    },
+    {
+      "number": 94,
+      "content": "Bonnie y Clyde"
+    },
+    {
+      "number": 95,
+      "content": "El planeta de los simios"
+    },
+    {
+      "number": 96,
+      "content": "La semilla del diablo"
+    },
+    {
+      "number": 97,
+      "content": "Dos hombres y un destino"
+    },
+    {
+      "number": 98,
+      "content": "Easy Rider"
+    },
+    {
+      "number": 99,
+      "content": "Love Story"
+    },
+    {
+      "number": 100,
+      "content": "Harry el sucio"
+    },
+    {
+      "number": 101,
+      "content": "Cabaret"
+    },
+    {
+      "number": 102,
+      "content": "El golpe"
+    },
+    {
+      "number": 103,
+      "content": "American Graffiti"
+    },
+    {
+      "number": 104,
+      "content": "Papillon"
+    },
+    {
+      "number": 105,
+      "content": "Chinatown"
+    },
+    {
+      "number": 106,
+      "content": "El jovencito Frankenstein"
+    },
+    {
+      "number": 107,
+      "content": "Alguien voló sobre el nido del cuco"
+    },
+    {
+      "number": 108,
+      "content": "The Rocky Horror Picture Show"
+    },
+    {
+      "number": 109,
+      "content": "Carrie"
+    },
+    {
+      "number": 110,
+      "content": "Annie Hall"
+    },
+    {
+      "number": 111,
+      "content": "Encuentros en la tercera fase"
+    },
+    {
+      "number": 112,
+      "content": "Fiebre del sábado noche"
+    },
+    {
+      "number": 113,
+      "content": "Superman"
+    },
+    {
+      "number": 114,
+      "content": "La noche de Halloween"
+    },
+    {
+      "number": 115,
+      "content": "El cazador"
+    },
+    {
+      "number": 116,
+      "content": "Kramer contra Kramer"
+    },
+    {
+      "number": 117,
+      "content": "Manhattan"
+    },
+    {
+      "number": 118,
+      "content": "La vida de Brian"
+    },
+    {
+      "number": 119,
+      "content": "Mad Max"
+    },
+    {
+      "number": 120,
+      "content": "Toro salvaje"
+    },
+    {
+      "number": 121,
+      "content": "Aterriza como puedas"
+    },
+    {
+      "number": 122,
+      "content": "El hombre elefante"
+    },
+    {
+      "number": 123,
+      "content": "Carros de fuego"
+    },
+    {
+      "number": 124,
+      "content": "Gladiator"
+    },
+    {
+      "number": 125,
+      "content": "Gandhi"
+    },
+    {
+      "number": 126,
+      "content": "Tootsie"
+    },
+    {
+      "number": 127,
+      "content": "Poltergeist"
+    },
+    {
+      "number": 128,
+      "content": "Rambo"
+    },
+    {
+      "number": 129,
+      "content": "Scarface"
+    },
+    {
+      "number": 130,
+      "content": "Flashdance"
+    },
+    {
+      "number": 131,
+      "content": "Terminator"
+    },
+    {
+      "number": 132,
+      "content": "Karate Kid"
+    },
+    {
+      "number": 133,
+      "content": "Amadeus"
+    },
+    {
+      "number": 134,
+      "content": "La princesa prometida"
+    },
+    {
+      "number": 135,
+      "content": "Los Goonies"
+    },
+    {
+      "number": 136,
+      "content": "Cocoon"
+    },
+    {
+      "number": 137,
+      "content": "Top Gun"
+    },
+    {
+      "number": 138,
+      "content": "Platoon"
+    },
+    {
+      "number": 139,
+      "content": "Cuenta conmigo"
+    },
+    {
+      "number": 140,
+      "content": "Atracción fatal"
+    },
+    {
+      "number": 141,
+      "content": "Dentro del laberinto"
+    },
+    {
+      "number": 142,
+      "content": "Willow"
+    },
+    {
+      "number": 143,
+      "content": "La chaqueta metálica"
+    },
+    {
+      "number": 144,
+      "content": "Los intocables de Eliot Ness"
+    },
+    {
+      "number": 145,
+      "content": "Jungla de cristal"
+    },
+    {
+      "number": 146,
+      "content": "Rain Man"
+    },
+    {
+      "number": 147,
+      "content": "Big"
+    },
+    {
+      "number": 148,
+      "content": "¿Quién engañó a Roger Rabbit?"
+    },
+    {
+      "number": 149,
+      "content": "Beetlejuice"
+    },
+    {
+      "number": 150,
+      "content": "Cinema Paradiso"
+    },
+    {
+      "number": 151,
+      "content": "El club de los poetas muertos"
+    },
+    {
+      "number": 152,
+      "content": "Cuando Harry encontró a Sally"
+    },
+    {
+      "number": 153,
+      "content": "Batman"
+    },
+    {
+      "number": 154,
+      "content": "Arma letal"
+    },
+    {
+      "number": 155,
+      "content": "Ghost"
+    },
+    {
+      "number": 156,
+      "content": "Solo en casa"
+    },
+    {
+      "number": 157,
+      "content": "Eduardo Manostijeras"
+    },
+    {
+      "number": 158,
+      "content": "Uno de los nuestros"
+    },
+    {
+      "number": 159,
+      "content": "Bailando con lobos"
+    },
+    {
+      "number": 160,
+      "content": "Thelma y Louise"
+    },
+    {
+      "number": 161,
+      "content": "La familia Addams"
+    },
+    {
+      "number": 162,
+      "content": "Instinto básico"
+    },
+    {
+      "number": 163,
+      "content": "Sister Act"
+    },
+    {
+      "number": 164,
+      "content": "Parque Jurásico"
+    },
+    {
+      "number": 165,
+      "content": "La lista de Schindler"
+    },
+    {
+      "number": 166,
+      "content": "Atrapado en el tiempo"
+    },
+    {
+      "number": 167,
+      "content": "Señora Doubtfire"
+    },
+    {
+      "number": 168,
+      "content": "Pulp Fiction"
+    },
+    {
+      "number": 169,
+      "content": "Cadena perpetua"
+    },
+    {
+      "number": 170,
+      "content": "La máscara"
+    },
+    {
+      "number": 171,
+      "content": "Braveheart"
+    },
+    {
+      "number": 172,
+      "content": "Seven"
+    },
+    {
+      "number": 173,
+      "content": "Jumanji"
+    },
+    {
+      "number": 174,
+      "content": "Independence Day"
+    },
+    {
+      "number": 175,
+      "content": "Men in Black"
+    },
+    {
+      "number": 176,
+      "content": "Matrix"
+    },
+    {
+      "number": 177,
+      "content": "La vida es bella"
+    },
+    {
+      "number": 178,
+      "content": "El show de Truman"
+    },
+    {
+      "number": 179,
+      "content": "Salvar al soldado Ryan"
+    },
+    {
+      "number": 180,
+      "content": "El sexto sentido"
+    },
+    {
+      "number": 181,
+      "content": "El señor de los anillos"
+    },
+    {
+      "number": 182,
+      "content": "Harry Potter y la piedra filosofal"
+    },
+    {
+      "number": 183,
+      "content": "Piratas del Caribe"
+    },
+    {
+      "number": 184,
+      "content": "Shrek"
+    },
+    {
+      "number": 185,
+      "content": "Buscando a Nemo"
+    },
+    {
+      "number": 186,
+      "content": "Los Increíbles"
+    },
+    {
+      "number": 187,
+      "content": "Ratatouille"
+    },
+    {
+      "number": 188,
+      "content": "WALL·E"
+    },
+    {
+      "number": 189,
+      "content": "Up"
+    },
+    {
+      "number": 190,
+      "content": "Toy Story 3"
+    },
+    {
+      "number": 191,
+      "content": "Ice Age"
+    },
+    {
+      "number": 192,
+      "content": "Kung Fu Panda"
+    },
+    {
+      "number": 193,
+      "content": "Madagascar"
+    },
+    {
+      "number": 194,
+      "content": "Monstruos, S.A."
+    },
+    {
+      "number": 195,
+      "content": "Avatar"
+    },
+    {
+      "number": 196,
+      "content": "Spider-Man"
+    },
+    {
+      "number": 197,
+      "content": "El caballero oscuro"
+    },
+    {
+      "number": 198,
+      "content": "Cars"
+    },
+    {
+      "number": 199,
+      "content": "X-Men"
+    },
+    {
+      "number": 200,
+      "content": "Iron Man"
+    },
+    {
+      "number": 201,
+      "content": "Origen"
+    },
+    {
+      "number": 202,
+      "content": "Kill Bill"
+    },
+    {
+      "number": 203,
+      "content": "Troya"
+    },
+    {
+      "number": 204,
+      "content": "300"
+    },
+    {
+      "number": 205,
+      "content": "Memento"
+    },
+    {
+      "number": 206,
+      "content": "Chicago"
+    },
+    {
+      "number": 207,
+      "content": "Mamma Mia!"
+    },
+    {
+      "number": 208,
+      "content": "Amélie"
+    },
+    {
+      "number": 209,
+      "content": "Moulin Rouge"
+    },
+    {
+      "number": 210,
+      "content": "Slumdog Millionaire"
+    },
+    {
+      "number": 211,
+      "content": "El diario de Noa"
+    },
+    {
+      "number": 212,
+      "content": "El diablo viste de Prada"
+    },
+    {
+      "number": 213,
+      "content": "Crepúsculo"
+    },
+    {
+      "number": 214,
+      "content": "Charlie y la fábrica de chocolate"
+    },
+    {
+      "number": 215,
+      "content": "Fast & Furious"
+    },
+    {
+      "number": 216,
+      "content": "Las crónicas de Narnia"
+    },
+    {
+      "number": 217,
+      "content": "El pianista"
+    },
+    {
+      "number": 218,
+      "content": "Mar adentro"
+    },
+    {
+      "number": 219,
+      "content": "El laberinto del fauno"
+    },
+    {
+      "number": 220,
+      "content": "Los otros"
     }
   ]
 }

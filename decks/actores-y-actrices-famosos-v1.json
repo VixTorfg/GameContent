@@ -6,7 +6,7 @@
   "subtheme": "Actores y actrices famosos",
   "description": "Rostros que han llenado la pantalla grande: imita su gesto más famoso, susurra una sola pista y deja que tu equipo grite el nombre.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 114,
   "aesthetics": {
     "colorPrimary": "#1B1033",
     "colorSecondary": "#E8B33C",
@@ -173,6 +173,302 @@
     {
       "number": 40,
       "content": "Angelina Jolie"
+    },
+    {
+      "number": 41,
+      "content": "Cate Blanchett"
+    },
+    {
+      "number": 42,
+      "content": "Daniel Day-Lewis"
+    },
+    {
+      "number": 43,
+      "content": "William Dafoe"
+    },
+    {
+      "number": 44,
+      "content": "Hugh Jackman"
+    },
+    {
+      "number": 45,
+      "content": "Dustin Hoffman"
+    },
+    {
+      "number": 46,
+      "content": "Christian Bale"
+    },
+    {
+      "number": 47,
+      "content": "Joaquin Phoenix"
+    },
+    {
+      "number": 48,
+      "content": "Spencer Tracy"
+    },
+    {
+      "number": 49,
+      "content": "James Stewart"
+    },
+    {
+      "number": 50,
+      "content": "Gary Cooper"
+    },
+    {
+      "number": 51,
+      "content": "Gary Oldman"
+    },
+    {
+      "number": 52,
+      "content": "Alec Guinness"
+    },
+    {
+      "number": 53,
+      "content": "Gene Hackman"
+    },
+    {
+      "number": 54,
+      "content": "Richard Dreyfuss"
+    },
+    {
+      "number": 55,
+      "content": "Henry Fonda"
+    },
+    {
+      "number": 56,
+      "content": "Ben Kingsley"
+    },
+    {
+      "number": 57,
+      "content": "Robert Duvall"
+    },
+    {
+      "number": 58,
+      "content": "Paul Newman"
+    },
+    {
+      "number": 59,
+      "content": "Jeff Bridges"
+    },
+    {
+      "number": 60,
+      "content": "Laurence Olivier"
+    },
+    {
+      "number": 61,
+      "content": "Michael Douglas"
+    },
+    {
+      "number": 62,
+      "content": "Ian McKellen"
+    },
+    {
+      "number": 63,
+      "content": "Jake Gyllenhaal"
+    },
+    {
+      "number": 64,
+      "content": "Marcello Mastroianni"
+    },
+    {
+      "number": 65,
+      "content": "Gunnar Björnstrand"
+    },
+    {
+      "number": 66,
+      "content": "Anatoliy Solonitsyn"
+    },
+    {
+      "number": 67,
+      "content": "Max von Sydow"
+    },
+    {
+      "number": 68,
+      "content": "Michael Caine"
+    },
+    {
+      "number": 69,
+      "content": "Christopher Walken"
+    },
+    {
+      "number": 70,
+      "content": "Peter O'Toole"
+    },
+    {
+      "number": 71,
+      "content": "Alain Delon"
+    },
+    {
+      "number": 72,
+      "content": "Orson Welles"
+    },
+    {
+      "number": 73,
+      "content": "Anthony Quinn"
+    },
+    {
+      "number": 74,
+      "content": "Charlton Heston"
+    },
+    {
+      "number": 75,
+      "content": "Gregory Peck"
+    },
+    {
+      "number": 76,
+      "content": "Robert Redford"
+    },
+    {
+      "number": 77,
+      "content": "Charles Laughton"
+    },
+    {
+      "number": 78,
+      "content": "Edward Norton"
+    },
+    {
+      "number": 79,
+      "content": "Edward G. Robinson"
+    },
+    {
+      "number": 80,
+      "content": "Clark Gable"
+    },
+    {
+      "number": 81,
+      "content": "Steve McQueen"
+    },
+    {
+      "number": 82,
+      "content": "Yul Brynner"
+    },
+    {
+      "number": 83,
+      "content": "Philip Seymour Hoffman"
+    },
+    {
+      "number": 84,
+      "content": "Robert Downey Jr."
+    },
+    {
+      "number": 85,
+      "content": "Ralph Fiennes"
+    },
+    {
+      "number": 86,
+      "content": "Viggo Mortensen"
+    },
+    {
+      "number": 87,
+      "content": "Tim Robbins"
+    },
+    {
+      "number": 88,
+      "content": "Sean Penn"
+    },
+    {
+      "number": 89,
+      "content": "Ewan McGregor"
+    },
+    {
+      "number": 90,
+      "content": "Russell Crowe"
+    },
+    {
+      "number": 91,
+      "content": "Tommy Lee Jones"
+    },
+    {
+      "number": 92,
+      "content": "Vittorio Gassman"
+    },
+    {
+      "number": 93,
+      "content": "Joe Pesci"
+    },
+    {
+      "number": 94,
+      "content": "Javier Bardem"
+    },
+    {
+      "number": 95,
+      "content": "James Dean"
+    },
+    {
+      "number": 96,
+      "content": "Kirk Douglas"
+    },
+    {
+      "number": 97,
+      "content": "Sidney Poitier"
+    },
+    {
+      "number": 98,
+      "content": "Michael Keaton"
+    },
+    {
+      "number": 99,
+      "content": "Fernando Fernán Gómez"
+    },
+    {
+      "number": 100,
+      "content": "Richard Burton"
+    },
+    {
+      "number": 101,
+      "content": "Liam Neeson"
+    },
+    {
+      "number": 102,
+      "content": "George C. Scott"
+    },
+    {
+      "number": 103,
+      "content": "Peter Ustinov"
+    },
+    {
+      "number": 104,
+      "content": "Matt Damon"
+    },
+    {
+      "number": 105,
+      "content": "Ethan Hawke"
+    },
+    {
+      "number": 106,
+      "content": "Geoffrey Rush"
+    },
+    {
+      "number": 107,
+      "content": "George Clooney"
+    },
+    {
+      "number": 108,
+      "content": "Bryan Cranston"
+    },
+    {
+      "number": 109,
+      "content": "Christopher Lee"
+    },
+    {
+      "number": 110,
+      "content": "Errol Flynn"
+    },
+    {
+      "number": 111,
+      "content": "Burt Lancaster"
+    },
+    {
+      "number": 112,
+      "content": "Kevin Spacey"
+    },
+    {
+      "number": 113,
+      "content": "Montgomery Clift"
+    },
+    {
+      "number": 114,
+      "content": "James Cagney"
     }
   ]
 }

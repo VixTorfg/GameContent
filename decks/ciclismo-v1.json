@@ -6,7 +6,7 @@
   "subtheme": "Ciclismo",
   "description": "Leyendas del pedal, maillots de colores, puertos míticos y mucha jerga de pelotón: pedalea, describe y mímica hasta cruzar la meta.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#F2C200",
     "colorSecondary": "#1B5E20",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Pelotón"
+    },
+    {
+      "number": 41,
+      "content": "Jacques Anquetil"
+    },
+    {
+      "number": 42,
+      "content": "Gino Bartali"
+    },
+    {
+      "number": 43,
+      "content": "Lance Armstrong"
+    },
+    {
+      "number": 44,
+      "content": "Greg LeMond"
+    },
+    {
+      "number": 45,
+      "content": "Jan Ullrich"
+    },
+    {
+      "number": 46,
+      "content": "Óscar Freire"
+    },
+    {
+      "number": 47,
+      "content": "Roberto Heras"
+    },
+    {
+      "number": 48,
+      "content": "Carlos Sastre"
+    },
+    {
+      "number": 49,
+      "content": "Joaquim Rodríguez"
+    },
+    {
+      "number": 50,
+      "content": "Mikel Landa"
+    },
+    {
+      "number": 51,
+      "content": "Enric Mas"
+    },
+    {
+      "number": 52,
+      "content": "Remco Evenepoel"
+    },
+    {
+      "number": 53,
+      "content": "Primož Roglič"
+    },
+    {
+      "number": 54,
+      "content": "Wout van Aert"
+    },
+    {
+      "number": 55,
+      "content": "Mathieu van der Poel"
+    },
+    {
+      "number": 56,
+      "content": "Joane Somarriba"
+    },
+    {
+      "number": 57,
+      "content": "Tourmalet"
+    },
+    {
+      "number": 58,
+      "content": "Alpe d'Huez"
+    },
+    {
+      "number": 59,
+      "content": "Angliru"
+    },
+    {
+      "number": 60,
+      "content": "Lagos de Covadonga"
+    },
+    {
+      "number": 61,
+      "content": "Mont Ventoux"
+    },
+    {
+      "number": 62,
+      "content": "Stelvio"
+    },
+    {
+      "number": 63,
+      "content": "Navacerrada"
+    },
+    {
+      "number": 64,
+      "content": "Campos Elíseos"
+    },
+    {
+      "number": 65,
+      "content": "Mundial en ruta"
+    },
+    {
+      "number": 66,
+      "content": "Lieja-Bastoña-Lieja"
+    },
+    {
+      "number": 67,
+      "content": "Tour de Flandes"
+    },
+    {
+      "number": 68,
+      "content": "Velódromo"
+    },
+    {
+      "number": 69,
+      "content": "Escapada"
+    },
+    {
+      "number": 70,
+      "content": "Esprint"
+    },
+    {
+      "number": 71,
+      "content": "Esprínter"
+    },
+    {
+      "number": 72,
+      "content": "Escalador"
+    },
+    {
+      "number": 73,
+      "content": "Gregario"
+    },
+    {
+      "number": 74,
+      "content": "Líder del equipo"
+    },
+    {
+      "number": 75,
+      "content": "Contrarreloj"
+    },
+    {
+      "number": 76,
+      "content": "Etapa reina"
+    },
+    {
+      "number": 77,
+      "content": "Meta volante"
+    },
+    {
+      "number": 78,
+      "content": "Puerto de montaña"
+    },
+    {
+      "number": 79,
+      "content": "Descenso"
+    },
+    {
+      "number": 80,
+      "content": "Cuesta"
+    },
+    {
+      "number": 81,
+      "content": "Adoquines"
+    },
+    {
+      "number": 82,
+      "content": "Abanicos"
+    },
+    {
+      "number": 83,
+      "content": "Relevos"
+    },
+    {
+      "number": 84,
+      "content": "Rebufo"
+    },
+    {
+      "number": 85,
+      "content": "Pájara"
+    },
+    {
+      "number": 86,
+      "content": "Demarraje"
+    },
+    {
+      "number": 87,
+      "content": "Montonera"
+    },
+    {
+      "number": 88,
+      "content": "Caída"
+    },
+    {
+      "number": 89,
+      "content": "Farolillo rojo"
+    },
+    {
+      "number": 90,
+      "content": "Coche escoba"
+    },
+    {
+      "number": 91,
+      "content": "Coche de equipo"
+    },
+    {
+      "number": 92,
+      "content": "Avituallamiento"
+    },
+    {
+      "number": 93,
+      "content": "Pinganillo"
+    },
+    {
+      "number": 94,
+      "content": "Podio"
+    },
+    {
+      "number": 95,
+      "content": "Ramo de flores"
+    },
+    {
+      "number": 96,
+      "content": "Control antidopaje"
+    },
+    {
+      "number": 97,
+      "content": "Dorsal"
+    },
+    {
+      "number": 98,
+      "content": "Pancarta de meta"
+    },
+    {
+      "number": 99,
+      "content": "Kilómetro cero"
+    },
+    {
+      "number": 100,
+      "content": "Bicicleta de montaña"
+    },
+    {
+      "number": 101,
+      "content": "BMX"
+    },
+    {
+      "number": 102,
+      "content": "Ciclismo en pista"
+    },
+    {
+      "number": 103,
+      "content": "Bicicleta estática"
+    },
+    {
+      "number": 104,
+      "content": "Tándem"
+    },
+    {
+      "number": 105,
+      "content": "Monociclo"
+    },
+    {
+      "number": 106,
+      "content": "Triciclo"
+    },
+    {
+      "number": 107,
+      "content": "Ruedines"
+    },
+    {
+      "number": 108,
+      "content": "Bicicleta eléctrica"
+    },
+    {
+      "number": 109,
+      "content": "Patinete"
+    },
+    {
+      "number": 110,
+      "content": "Radios"
+    },
+    {
+      "number": 111,
+      "content": "Frenos"
+    },
+    {
+      "number": 112,
+      "content": "Luz trasera"
+    },
+    {
+      "number": 113,
+      "content": "Reflectante"
+    },
+    {
+      "number": 114,
+      "content": "Candado"
+    },
+    {
+      "number": 115,
+      "content": "Cámara de aire"
+    },
+    {
+      "number": 116,
+      "content": "Gafas de sol"
+    },
+    {
+      "number": 117,
+      "content": "Guantes"
+    },
+    {
+      "number": 118,
+      "content": "Calambre"
+    },
+    {
+      "number": 119,
+      "content": "Carril bici"
+    },
+    {
+      "number": 120,
+      "content": "Mecánico"
     }
   ]
 }

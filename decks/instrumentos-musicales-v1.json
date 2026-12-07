@@ -6,7 +6,7 @@
   "subtheme": "Instrumentos musicales",
   "description": "Cuerdas, viento y percusión en estado puro: describe, resume en una palabra y luego hazlo sonar solo con las manos.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 150,
   "aesthetics": {
     "colorPrimary": "#4A2B6B",
     "colorSecondary": "#E0A82E",
@@ -173,6 +173,446 @@
     {
       "number": 40,
       "content": "Gong"
+    },
+    {
+      "number": 41,
+      "content": "Ukelele"
+    },
+    {
+      "number": 42,
+      "content": "Banjo"
+    },
+    {
+      "number": 43,
+      "content": "Mandolina"
+    },
+    {
+      "number": 44,
+      "content": "Laúd"
+    },
+    {
+      "number": 45,
+      "content": "Bandurria"
+    },
+    {
+      "number": 46,
+      "content": "Timple"
+    },
+    {
+      "number": 47,
+      "content": "Charango"
+    },
+    {
+      "number": 48,
+      "content": "Sitar"
+    },
+    {
+      "number": 49,
+      "content": "Balalaika"
+    },
+    {
+      "number": 50,
+      "content": "Lira"
+    },
+    {
+      "number": 51,
+      "content": "Guitarra acústica"
+    },
+    {
+      "number": 52,
+      "content": "Teclado"
+    },
+    {
+      "number": 53,
+      "content": "Sintetizador"
+    },
+    {
+      "number": 54,
+      "content": "Melódica"
+    },
+    {
+      "number": 55,
+      "content": "Organillo"
+    },
+    {
+      "number": 56,
+      "content": "Didyeridú"
+    },
+    {
+      "number": 57,
+      "content": "Flauta de pan"
+    },
+    {
+      "number": 58,
+      "content": "Ocarina"
+    },
+    {
+      "number": 59,
+      "content": "Silbato"
+    },
+    {
+      "number": 60,
+      "content": "Kazoo"
+    },
+    {
+      "number": 61,
+      "content": "Vuvuzela"
+    },
+    {
+      "number": 62,
+      "content": "Caracola"
+    },
+    {
+      "number": 63,
+      "content": "Cuerno de caza"
+    },
+    {
+      "number": 64,
+      "content": "Chirimía"
+    },
+    {
+      "number": 65,
+      "content": "Dulzaina"
+    },
+    {
+      "number": 66,
+      "content": "Txistu"
+    },
+    {
+      "number": 67,
+      "content": "Zambomba"
+    },
+    {
+      "number": 68,
+      "content": "Pandero"
+    },
+    {
+      "number": 69,
+      "content": "Tambor"
+    },
+    {
+      "number": 70,
+      "content": "Botellas con agua"
+    },
+    {
+      "number": 71,
+      "content": "Cajón flamenco"
+    },
+    {
+      "number": 72,
+      "content": "Conga"
+    },
+    {
+      "number": 73,
+      "content": "Tabla india"
+    },
+    {
+      "number": 74,
+      "content": "Güiro"
+    },
+    {
+      "number": 75,
+      "content": "Cencerro"
+    },
+    {
+      "number": 76,
+      "content": "Cascabeles"
+    },
+    {
+      "number": 77,
+      "content": "Carraca"
+    },
+    {
+      "number": 78,
+      "content": "Claves"
+    },
+    {
+      "number": 79,
+      "content": "Matasuegras"
+    },
+    {
+      "number": 80,
+      "content": "Theremín"
+    },
+    {
+      "number": 81,
+      "content": "Caja de música"
+    },
+    {
+      "number": 82,
+      "content": "Botella de anís"
+    },
+    {
+      "number": 83,
+      "content": "Palo de lluvia"
+    },
+    {
+      "number": 84,
+      "content": "Tocar las palmas"
+    },
+    {
+      "number": 85,
+      "content": "Flautín"
+    },
+    {
+      "number": 86,
+      "content": "Músico"
+    },
+    {
+      "number": 87,
+      "content": "Orquesta"
+    },
+    {
+      "number": 88,
+      "content": "Director de orquesta"
+    },
+    {
+      "number": 89,
+      "content": "Batuta"
+    },
+    {
+      "number": 90,
+      "content": "Banda de música"
+    },
+    {
+      "number": 91,
+      "content": "Grupo de rock"
+    },
+    {
+      "number": 92,
+      "content": "Cantante"
+    },
+    {
+      "number": 93,
+      "content": "Coro"
+    },
+    {
+      "number": 94,
+      "content": "Concierto"
+    },
+    {
+      "number": 95,
+      "content": "Escenario"
+    },
+    {
+      "number": 96,
+      "content": "Micrófono"
+    },
+    {
+      "number": 97,
+      "content": "Altavoz"
+    },
+    {
+      "number": 98,
+      "content": "Amplificador"
+    },
+    {
+      "number": 99,
+      "content": "Cascos"
+    },
+    {
+      "number": 100,
+      "content": "Mesa de mezclas"
+    },
+    {
+      "number": 101,
+      "content": "DJ"
+    },
+    {
+      "number": 102,
+      "content": "Partitura"
+    },
+    {
+      "number": 103,
+      "content": "Nota musical"
+    },
+    {
+      "number": 104,
+      "content": "Clave de sol"
+    },
+    {
+      "number": 105,
+      "content": "Pentagrama"
+    },
+    {
+      "number": 106,
+      "content": "Atril"
+    },
+    {
+      "number": 107,
+      "content": "Metrónomo"
+    },
+    {
+      "number": 108,
+      "content": "Diapasón"
+    },
+    {
+      "number": 109,
+      "content": "Púa"
+    },
+    {
+      "number": 110,
+      "content": "Cuerdas"
+    },
+    {
+      "number": 111,
+      "content": "Arco de violín"
+    },
+    {
+      "number": 112,
+      "content": "Baquetas"
+    },
+    {
+      "number": 113,
+      "content": "Boquilla"
+    },
+    {
+      "number": 114,
+      "content": "Teclas"
+    },
+    {
+      "number": 115,
+      "content": "Pedal"
+    },
+    {
+      "number": 116,
+      "content": "Funda de guitarra"
+    },
+    {
+      "number": 117,
+      "content": "Banqueta de piano"
+    },
+    {
+      "number": 118,
+      "content": "Piano de cola"
+    },
+    {
+      "number": 119,
+      "content": "Conservatorio"
+    },
+    {
+      "number": 120,
+      "content": "Clase de música"
+    },
+    {
+      "number": 121,
+      "content": "Solfeo"
+    },
+    {
+      "number": 122,
+      "content": "Ensayo"
+    },
+    {
+      "number": 123,
+      "content": "Desafinar"
+    },
+    {
+      "number": 124,
+      "content": "Afinar"
+    },
+    {
+      "number": 125,
+      "content": "Solo de guitarra"
+    },
+    {
+      "number": 126,
+      "content": "Tocar la guitarra invisible"
+    },
+    {
+      "number": 127,
+      "content": "Serenata"
+    },
+    {
+      "number": 128,
+      "content": "Villancico"
+    },
+    {
+      "number": 129,
+      "content": "Nana"
+    },
+    {
+      "number": 130,
+      "content": "Himno"
+    },
+    {
+      "number": 131,
+      "content": "Rondalla"
+    },
+    {
+      "number": 132,
+      "content": "Tuna"
+    },
+    {
+      "number": 133,
+      "content": "Charanga"
+    },
+    {
+      "number": 134,
+      "content": "Mariachi"
+    },
+    {
+      "number": 135,
+      "content": "Flamenco"
+    },
+    {
+      "number": 136,
+      "content": "Rock"
+    },
+    {
+      "number": 137,
+      "content": "Jazz"
+    },
+    {
+      "number": 138,
+      "content": "Ópera"
+    },
+    {
+      "number": 139,
+      "content": "Karaoke"
+    },
+    {
+      "number": 140,
+      "content": "Tocadiscos"
+    },
+    {
+      "number": 141,
+      "content": "Radio"
+    },
+    {
+      "number": 142,
+      "content": "Tapones para los oídos"
+    },
+    {
+      "number": 143,
+      "content": "Aplausos"
+    },
+    {
+      "number": 144,
+      "content": "Bis"
+    },
+    {
+      "number": 145,
+      "content": "Autógrafo"
+    },
+    {
+      "number": 146,
+      "content": "Beethoven"
+    },
+    {
+      "number": 147,
+      "content": "Mozart"
+    },
+    {
+      "number": 148,
+      "content": "El flautista de Hamelín"
+    },
+    {
+      "number": 149,
+      "content": "Disco de vinilo"
+    },
+    {
+      "number": 150,
+      "content": "Violinista"
     }
   ]
 }

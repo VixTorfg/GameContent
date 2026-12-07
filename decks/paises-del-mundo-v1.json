@@ -6,7 +6,7 @@
   "subtheme": "Países del mundo",
   "description": "Una vuelta al mundo en palabras: describe, resume y haz mímica de países de los cinco continentes antes de que se acabe el tiempo.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1B6CA8",
     "colorSecondary": "#F2C14E",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Indonesia"
+    },
+    {
+      "number": 41,
+      "content": "Estados Unidos"
+    },
+    {
+      "number": 42,
+      "content": "Canadá"
+    },
+    {
+      "number": 43,
+      "content": "México"
+    },
+    {
+      "number": 44,
+      "content": "Guatemala"
+    },
+    {
+      "number": 45,
+      "content": "Honduras"
+    },
+    {
+      "number": 46,
+      "content": "El Salvador"
+    },
+    {
+      "number": 47,
+      "content": "Nicaragua"
+    },
+    {
+      "number": 48,
+      "content": "Costa Rica"
+    },
+    {
+      "number": 49,
+      "content": "Panamá"
+    },
+    {
+      "number": 50,
+      "content": "Cuba"
+    },
+    {
+      "number": 51,
+      "content": "República Dominicana"
+    },
+    {
+      "number": 52,
+      "content": "Haití"
+    },
+    {
+      "number": 53,
+      "content": "Jamaica"
+    },
+    {
+      "number": 54,
+      "content": "Bahamas"
+    },
+    {
+      "number": 55,
+      "content": "Colombia"
+    },
+    {
+      "number": 56,
+      "content": "Venezuela"
+    },
+    {
+      "number": 57,
+      "content": "Ecuador"
+    },
+    {
+      "number": 58,
+      "content": "Perú"
+    },
+    {
+      "number": 59,
+      "content": "Bolivia"
+    },
+    {
+      "number": 60,
+      "content": "Brasil"
+    },
+    {
+      "number": 61,
+      "content": "Paraguay"
+    },
+    {
+      "number": 62,
+      "content": "Uruguay"
+    },
+    {
+      "number": 63,
+      "content": "Argentina"
+    },
+    {
+      "number": 64,
+      "content": "Chile"
+    },
+    {
+      "number": 65,
+      "content": "Australia"
+    },
+    {
+      "number": 66,
+      "content": "Nueva Zelanda"
+    },
+    {
+      "number": 67,
+      "content": "Fiyi"
+    },
+    {
+      "number": 68,
+      "content": "Samoa"
+    },
+    {
+      "number": 69,
+      "content": "Papúa Nueva Guinea"
+    },
+    {
+      "number": 70,
+      "content": "Andorra"
+    },
+    {
+      "number": 71,
+      "content": "Mónaco"
+    },
+    {
+      "number": 72,
+      "content": "San Marino"
+    },
+    {
+      "number": 73,
+      "content": "Ciudad del Vaticano"
+    },
+    {
+      "number": 74,
+      "content": "Luxemburgo"
+    },
+    {
+      "number": 75,
+      "content": "Liechtenstein"
+    },
+    {
+      "number": 76,
+      "content": "Malta"
+    },
+    {
+      "number": 77,
+      "content": "Chipre"
+    },
+    {
+      "number": 78,
+      "content": "República Checa"
+    },
+    {
+      "number": 79,
+      "content": "Hungría"
+    },
+    {
+      "number": 80,
+      "content": "Rumanía"
+    },
+    {
+      "number": 81,
+      "content": "Bulgaria"
+    },
+    {
+      "number": 82,
+      "content": "Croacia"
+    },
+    {
+      "number": 83,
+      "content": "Serbia"
+    },
+    {
+      "number": 84,
+      "content": "Albania"
+    },
+    {
+      "number": 85,
+      "content": "Estonia"
+    },
+    {
+      "number": 86,
+      "content": "Lituania"
+    },
+    {
+      "number": 87,
+      "content": "Senegal"
+    },
+    {
+      "number": 88,
+      "content": "Ghana"
+    },
+    {
+      "number": 89,
+      "content": "Camerún"
+    },
+    {
+      "number": 90,
+      "content": "Costa de Marfil"
+    },
+    {
+      "number": 91,
+      "content": "Malí"
+    },
+    {
+      "number": 92,
+      "content": "Libia"
+    },
+    {
+      "number": 93,
+      "content": "Sudán"
+    },
+    {
+      "number": 94,
+      "content": "Somalia"
+    },
+    {
+      "number": 95,
+      "content": "Tanzania"
+    },
+    {
+      "number": 96,
+      "content": "Uganda"
+    },
+    {
+      "number": 97,
+      "content": "Ruanda"
+    },
+    {
+      "number": 98,
+      "content": "Angola"
+    },
+    {
+      "number": 99,
+      "content": "Mozambique"
+    },
+    {
+      "number": 100,
+      "content": "Namibia"
+    },
+    {
+      "number": 101,
+      "content": "Congo"
+    },
+    {
+      "number": 102,
+      "content": "Irán"
+    },
+    {
+      "number": 103,
+      "content": "Irak"
+    },
+    {
+      "number": 104,
+      "content": "Siria"
+    },
+    {
+      "number": 105,
+      "content": "Líbano"
+    },
+    {
+      "number": 106,
+      "content": "Jordania"
+    },
+    {
+      "number": 107,
+      "content": "Catar"
+    },
+    {
+      "number": 108,
+      "content": "Emiratos Árabes Unidos"
+    },
+    {
+      "number": 109,
+      "content": "Afganistán"
+    },
+    {
+      "number": 110,
+      "content": "Pakistán"
+    },
+    {
+      "number": 111,
+      "content": "Nepal"
+    },
+    {
+      "number": 112,
+      "content": "Bangladés"
+    },
+    {
+      "number": 113,
+      "content": "Sri Lanka"
+    },
+    {
+      "number": 114,
+      "content": "Maldivas"
+    },
+    {
+      "number": 115,
+      "content": "Filipinas"
+    },
+    {
+      "number": 116,
+      "content": "Malasia"
+    },
+    {
+      "number": 117,
+      "content": "Singapur"
+    },
+    {
+      "number": 118,
+      "content": "Camboya"
+    },
+    {
+      "number": 119,
+      "content": "Corea del Norte"
+    },
+    {
+      "number": 120,
+      "content": "Kazajistán"
     }
   ]
 }

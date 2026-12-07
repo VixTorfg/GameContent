@@ -6,7 +6,7 @@
   "subtheme": "Animales marinos",
   "description": "Del delfín al pez globo: sumérgete y haz que tu equipo adivine lo que nada, flota y repta en el fondo del mar.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 79,
   "aesthetics": {
     "colorPrimary": "#0A4D68",
     "colorSecondary": "#4ECDC4",
@@ -173,6 +173,162 @@
     {
       "number": 40,
       "content": "Atún"
+    },
+    {
+      "number": 41,
+      "content": "Pez ángel"
+    },
+    {
+      "number": 42,
+      "content": "Pez ballesta"
+    },
+    {
+      "number": 43,
+      "content": "Barracuda"
+    },
+    {
+      "number": 44,
+      "content": "Gamba"
+    },
+    {
+      "number": 45,
+      "content": "Ballena jorobada"
+    },
+    {
+      "number": 46,
+      "content": "Manta raya"
+    },
+    {
+      "number": 47,
+      "content": "Sepia"
+    },
+    {
+      "number": 48,
+      "content": "Tiburón martillo"
+    },
+    {
+      "number": 49,
+      "content": "Nudibranquio"
+    },
+    {
+      "number": 50,
+      "content": "Plancton bioluminiscente"
+    },
+    {
+      "number": 51,
+      "content": "Cocodrilo"
+    },
+    {
+      "number": 52,
+      "content": "Dorada"
+    },
+    {
+      "number": 53,
+      "content": "Sargo"
+    },
+    {
+      "number": 54,
+      "content": "Mero"
+    },
+    {
+      "number": 55,
+      "content": "Jurel"
+    },
+    {
+      "number": 56,
+      "content": "Alistado"
+    },
+    {
+      "number": 57,
+      "content": "Sardina"
+    },
+    {
+      "number": 58,
+      "content": "Cigala"
+    },
+    {
+      "number": 59,
+      "content": "Langostino"
+    },
+    {
+      "number": 60,
+      "content": "Serpiente marina"
+    },
+    {
+      "number": 61,
+      "content": "Araña de mar"
+    },
+    {
+      "number": 62,
+      "content": "Mariposa de mar"
+    },
+    {
+      "number": 63,
+      "content": "Pez duende"
+    },
+    {
+      "number": 64,
+      "content": "Tiburón peregrino"
+    },
+    {
+      "number": 65,
+      "content": "Tortuga laúd"
+    },
+    {
+      "number": 66,
+      "content": "Pez vela"
+    },
+    {
+      "number": 67,
+      "content": "Pez loro"
+    },
+    {
+      "number": 68,
+      "content": "Pez león"
+    },
+    {
+      "number": 69,
+      "content": "Lenguado"
+    },
+    {
+      "number": 70,
+      "content": "Rape"
+    },
+    {
+      "number": 71,
+      "content": "Almeja"
+    },
+    {
+      "number": 72,
+      "content": "Navaja"
+    },
+    {
+      "number": 73,
+      "content": "Longuerón"
+    },
+    {
+      "number": 74,
+      "content": "Gorgonia"
+    },
+    {
+      "number": 75,
+      "content": "Anémona"
+    },
+    {
+      "number": 76,
+      "content": "Carabela portuguesa"
+    },
+    {
+      "number": 77,
+      "content": "Coquina"
+    },
+    {
+      "number": 78,
+      "content": "Caracol de mar"
+    },
+    {
+      "number": 79,
+      "content": "Cangrejo gigante"
     }
   ]
 }

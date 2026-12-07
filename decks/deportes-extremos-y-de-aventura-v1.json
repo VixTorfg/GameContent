@@ -6,7 +6,7 @@
   "subtheme": "Deportes extremos y de aventura",
   "description": "Adrenalina pura en forma de carta: saltos al vacío, olas gigantes y descensos imposibles. ¿Sabrás hacer adivinar a tu equipo la locura que te ha tocado?",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1B3A5B",
     "colorSecondary": "#F26419",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Sandboard"
+    },
+    {
+      "number": 41,
+      "content": "Snowboard"
+    },
+    {
+      "number": 42,
+      "content": "Esquí extremo"
+    },
+    {
+      "number": 43,
+      "content": "Mushing"
+    },
+    {
+      "number": 44,
+      "content": "Triatlón Ironman"
+    },
+    {
+      "number": 45,
+      "content": "Trekking"
+    },
+    {
+      "number": 46,
+      "content": "Senderismo"
+    },
+    {
+      "number": 47,
+      "content": "Supervivencia"
+    },
+    {
+      "number": 48,
+      "content": "Escalada libre"
+    },
+    {
+      "number": 49,
+      "content": "Highline"
+    },
+    {
+      "number": 50,
+      "content": "Saltos de acantilado"
+    },
+    {
+      "number": 51,
+      "content": "Columpio gigante"
+    },
+    {
+      "number": 52,
+      "content": "Zorbing"
+    },
+    {
+      "number": 53,
+      "content": "Paddle surf"
+    },
+    {
+      "number": 54,
+      "content": "Flyboard"
+    },
+    {
+      "number": 55,
+      "content": "Moto acuática"
+    },
+    {
+      "number": 56,
+      "content": "Vela oceánica"
+    },
+    {
+      "number": 57,
+      "content": "Buceo con tiburones"
+    },
+    {
+      "number": 58,
+      "content": "Inmersión en cuevas"
+    },
+    {
+      "number": 59,
+      "content": "Surf de olas gigantes"
+    },
+    {
+      "number": 60,
+      "content": "Skate en rampa"
+    },
+    {
+      "number": 61,
+      "content": "Karting"
+    },
+    {
+      "number": 62,
+      "content": "Drifting"
+    },
+    {
+      "number": 63,
+      "content": "Salto en moto"
+    },
+    {
+      "number": 64,
+      "content": "Paintball"
+    },
+    {
+      "number": 65,
+      "content": "Airsoft"
+    },
+    {
+      "number": 66,
+      "content": "Safari"
+    },
+    {
+      "number": 67,
+      "content": "Encierro"
+    },
+    {
+      "number": 68,
+      "content": "Vuelo sin motor"
+    },
+    {
+      "number": 69,
+      "content": "Túnel de viento"
+    },
+    {
+      "number": 70,
+      "content": "Montaña rusa"
+    },
+    {
+      "number": 71,
+      "content": "Arnés"
+    },
+    {
+      "number": 72,
+      "content": "Mosquetón"
+    },
+    {
+      "number": 73,
+      "content": "Cuerda"
+    },
+    {
+      "number": 74,
+      "content": "Pies de gato"
+    },
+    {
+      "number": 75,
+      "content": "Magnesio"
+    },
+    {
+      "number": 76,
+      "content": "Piolet"
+    },
+    {
+      "number": 77,
+      "content": "Crampones"
+    },
+    {
+      "number": 78,
+      "content": "Casco"
+    },
+    {
+      "number": 79,
+      "content": "Neopreno"
+    },
+    {
+      "number": 80,
+      "content": "Aletas"
+    },
+    {
+      "number": 81,
+      "content": "Bombona de oxígeno"
+    },
+    {
+      "number": 82,
+      "content": "Gafas de buceo"
+    },
+    {
+      "number": 83,
+      "content": "Tubo de snorkel"
+    },
+    {
+      "number": 84,
+      "content": "Chaleco salvavidas"
+    },
+    {
+      "number": 85,
+      "content": "Rodilleras"
+    },
+    {
+      "number": 86,
+      "content": "Coderas"
+    },
+    {
+      "number": 87,
+      "content": "Cámara en el casco"
+    },
+    {
+      "number": 88,
+      "content": "Paracaídas de emergencia"
+    },
+    {
+      "number": 89,
+      "content": "Altímetro"
+    },
+    {
+      "number": 90,
+      "content": "Brújula"
+    },
+    {
+      "number": 91,
+      "content": "Tienda de campaña"
+    },
+    {
+      "number": 92,
+      "content": "Linterna frontal"
+    },
+    {
+      "number": 93,
+      "content": "Cantimplora"
+    },
+    {
+      "number": 94,
+      "content": "Botiquín"
+    },
+    {
+      "number": 95,
+      "content": "Bengala"
+    },
+    {
+      "number": 96,
+      "content": "Adrenalina"
+    },
+    {
+      "number": 97,
+      "content": "Vértigo"
+    },
+    {
+      "number": 98,
+      "content": "Salto al vacío"
+    },
+    {
+      "number": 99,
+      "content": "Caída libre"
+    },
+    {
+      "number": 100,
+      "content": "Instructor"
+    },
+    {
+      "number": 101,
+      "content": "Cuenta atrás"
+    },
+    {
+      "number": 102,
+      "content": "Grito de pánico"
+    },
+    {
+      "number": 103,
+      "content": "Escayola"
+    },
+    {
+      "number": 104,
+      "content": "Campamento base"
+    },
+    {
+      "number": 105,
+      "content": "Cumbre"
+    },
+    {
+      "number": 106,
+      "content": "Cascada"
+    },
+    {
+      "number": 107,
+      "content": "Cañón"
+    },
+    {
+      "number": 108,
+      "content": "Cueva"
+    },
+    {
+      "number": 109,
+      "content": "Ola gigante"
+    },
+    {
+      "number": 110,
+      "content": "Rápidos"
+    },
+    {
+      "number": 111,
+      "content": "Acantilado"
+    },
+    {
+      "number": 112,
+      "content": "Submarinismo"
+    },
+    {
+      "number": 113,
+      "content": "Felix Baumgartner"
+    },
+    {
+      "number": 114,
+      "content": "Alex Honnold"
+    },
+    {
+      "number": 115,
+      "content": "Edurne Pasaban"
+    },
+    {
+      "number": 116,
+      "content": "Jesús Calleja"
+    },
+    {
+      "number": 117,
+      "content": "Kilian Jornet"
+    },
+    {
+      "number": 118,
+      "content": "Tony Hawk"
+    },
+    {
+      "number": 119,
+      "content": "Bear Grylls"
+    },
+    {
+      "number": 120,
+      "content": "Frank Cuesta"
     }
   ]
 }

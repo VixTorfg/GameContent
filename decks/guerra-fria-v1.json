@@ -6,7 +6,7 @@
   "subtheme": "Guerra Fría",
   "description": "Espías, misiles y un mundo partido en dos: haz adivinar cuarenta años de tensión entre bloques antes de que suene la sirena.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#1F2A44",
     "colorSecondary": "#C62828",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Espía"
+    },
+    {
+      "number": 41,
+      "content": "Muro de Berlín"
+    },
+    {
+      "number": 42,
+      "content": "Estados Unidos"
+    },
+    {
+      "number": 43,
+      "content": "Moscú"
+    },
+    {
+      "number": 44,
+      "content": "Kremlin"
+    },
+    {
+      "number": 45,
+      "content": "Casa Blanca"
+    },
+    {
+      "number": 46,
+      "content": "Pentágono"
+    },
+    {
+      "number": 47,
+      "content": "Cuba"
+    },
+    {
+      "number": 48,
+      "content": "Plaza Roja"
+    },
+    {
+      "number": 49,
+      "content": "Corea del Norte"
+    },
+    {
+      "number": 50,
+      "content": "Harry Truman"
+    },
+    {
+      "number": 51,
+      "content": "Iósif Stalin"
+    },
+    {
+      "number": 52,
+      "content": "Winston Churchill"
+    },
+    {
+      "number": 53,
+      "content": "Fidel Castro"
+    },
+    {
+      "number": 54,
+      "content": "Che Guevara"
+    },
+    {
+      "number": 55,
+      "content": "Margaret Thatcher"
+    },
+    {
+      "number": 56,
+      "content": "Juan Pablo II"
+    },
+    {
+      "number": 57,
+      "content": "Yuri Gagarin"
+    },
+    {
+      "number": 58,
+      "content": "Neil Armstrong"
+    },
+    {
+      "number": 59,
+      "content": "Laika"
+    },
+    {
+      "number": 60,
+      "content": "James Bond"
+    },
+    {
+      "number": 61,
+      "content": "Bobby Fischer"
+    },
+    {
+      "number": 62,
+      "content": "CIA"
+    },
+    {
+      "number": 63,
+      "content": "KGB"
+    },
+    {
+      "number": 64,
+      "content": "Agente doble"
+    },
+    {
+      "number": 65,
+      "content": "Microfilm"
+    },
+    {
+      "number": 66,
+      "content": "Micrófono oculto"
+    },
+    {
+      "number": 67,
+      "content": "Teléfono rojo"
+    },
+    {
+      "number": 68,
+      "content": "Mensaje en clave"
+    },
+    {
+      "number": 69,
+      "content": "Maletín secreto"
+    },
+    {
+      "number": 70,
+      "content": "Gabardina y sombrero"
+    },
+    {
+      "number": 71,
+      "content": "Avión espía"
+    },
+    {
+      "number": 72,
+      "content": "Desertor"
+    },
+    {
+      "number": 73,
+      "content": "Detector de mentiras"
+    },
+    {
+      "number": 74,
+      "content": "Tinta invisible"
+    },
+    {
+      "number": 75,
+      "content": "Sputnik"
+    },
+    {
+      "number": 76,
+      "content": "Apolo 11"
+    },
+    {
+      "number": 77,
+      "content": "Cohete"
+    },
+    {
+      "number": 78,
+      "content": "Satélite"
+    },
+    {
+      "number": 79,
+      "content": "Submarino nuclear"
+    },
+    {
+      "number": 80,
+      "content": "Radar"
+    },
+    {
+      "number": 81,
+      "content": "Helicóptero"
+    },
+    {
+      "number": 82,
+      "content": "Tanque"
+    },
+    {
+      "number": 83,
+      "content": "Kalashnikov"
+    },
+    {
+      "number": 84,
+      "content": "Propaganda"
+    },
+    {
+      "number": 85,
+      "content": "Censura"
+    },
+    {
+      "number": 86,
+      "content": "Comunismo"
+    },
+    {
+      "number": 87,
+      "content": "Capitalismo"
+    },
+    {
+      "number": 88,
+      "content": "Hoz y martillo"
+    },
+    {
+      "number": 89,
+      "content": "Bandera roja"
+    },
+    {
+      "number": 90,
+      "content": "Desfile militar"
+    },
+    {
+      "number": 91,
+      "content": "Boicot olímpico"
+    },
+    {
+      "number": 92,
+      "content": "Gulag"
+    },
+    {
+      "number": 93,
+      "content": "Cumbre de líderes"
+    },
+    {
+      "number": 94,
+      "content": "Apretón de manos"
+    },
+    {
+      "number": 95,
+      "content": "Accidente de Chernóbil"
+    },
+    {
+      "number": 96,
+      "content": "Coca-Cola"
+    },
+    {
+      "number": 97,
+      "content": "Matrioska"
+    },
+    {
+      "number": 98,
+      "content": "Ushanka"
+    },
+    {
+      "number": 99,
+      "content": "Vodka"
+    },
+    {
+      "number": 100,
+      "content": "Tetris"
     }
   ]
 }

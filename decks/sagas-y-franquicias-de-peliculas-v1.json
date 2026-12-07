@@ -6,7 +6,7 @@
   "subtheme": "Sagas y franquicias de películas",
   "description": "Secuelas, precuelas y universos que nunca se acaban: describe, resume en una palabra y mima las grandes sagas del cine. ¡Luces, cámara y acción!",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#1B1B2F",
     "colorSecondary": "#E94560",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Buscando a Nemo"
+    },
+    {
+      "number": 41,
+      "content": "Star Wars"
+    },
+    {
+      "number": 42,
+      "content": "Indiana Jones"
+    },
+    {
+      "number": 43,
+      "content": "Regreso al futuro"
+    },
+    {
+      "number": 44,
+      "content": "Rocky"
+    },
+    {
+      "number": 45,
+      "content": "Alien"
+    },
+    {
+      "number": 46,
+      "content": "El padrino"
+    },
+    {
+      "number": 47,
+      "content": "Los cazafantasmas"
+    },
+    {
+      "number": 48,
+      "content": "Gremlins"
+    },
+    {
+      "number": 49,
+      "content": "Arma letal"
+    },
+    {
+      "number": 50,
+      "content": "Jungla de cristal"
+    },
+    {
+      "number": 51,
+      "content": "Superdetective en Hollywood"
+    },
+    {
+      "number": 52,
+      "content": "Top Gun"
+    },
+    {
+      "number": 53,
+      "content": "Blade Runner"
+    },
+    {
+      "number": 54,
+      "content": "Los Vengadores"
+    },
+    {
+      "number": 55,
+      "content": "Batman"
+    },
+    {
+      "number": 56,
+      "content": "Superman"
+    },
+    {
+      "number": 57,
+      "content": "Spider-Man"
+    },
+    {
+      "number": 58,
+      "content": "X-Men"
+    },
+    {
+      "number": 59,
+      "content": "Iron Man"
+    },
+    {
+      "number": 60,
+      "content": "Deadpool"
+    },
+    {
+      "number": 61,
+      "content": "Guardianes de la Galaxia"
+    },
+    {
+      "number": 62,
+      "content": "Shrek"
+    },
+    {
+      "number": 63,
+      "content": "Ice Age"
+    },
+    {
+      "number": 64,
+      "content": "Madagascar"
+    },
+    {
+      "number": 65,
+      "content": "Kung Fu Panda"
+    },
+    {
+      "number": 66,
+      "content": "Gru, mi villano favorito"
+    },
+    {
+      "number": 67,
+      "content": "Los Minions"
+    },
+    {
+      "number": 68,
+      "content": "Cómo entrenar a tu dragón"
+    },
+    {
+      "number": 69,
+      "content": "Frozen"
+    },
+    {
+      "number": 70,
+      "content": "Los Increíbles"
+    },
+    {
+      "number": 71,
+      "content": "Monstruos, S.A."
+    },
+    {
+      "number": 72,
+      "content": "Del revés"
+    },
+    {
+      "number": 73,
+      "content": "Hotel Transilvania"
+    },
+    {
+      "number": 74,
+      "content": "El rey león"
+    },
+    {
+      "number": 75,
+      "content": "Solo en casa"
+    },
+    {
+      "number": 76,
+      "content": "Noche en el museo"
+    },
+    {
+      "number": 77,
+      "content": "Jumanji"
+    },
+    {
+      "number": 78,
+      "content": "Paddington"
+    },
+    {
+      "number": 79,
+      "content": "Los Pitufos"
+    },
+    {
+      "number": 80,
+      "content": "Sonic"
+    },
+    {
+      "number": 81,
+      "content": "Animales fantásticos"
+    },
+    {
+      "number": 82,
+      "content": "El corredor del laberinto"
+    },
+    {
+      "number": 83,
+      "content": "Divergente"
+    },
+    {
+      "number": 84,
+      "content": "Cincuenta sombras de Grey"
+    },
+    {
+      "number": 85,
+      "content": "Kingsman"
+    },
+    {
+      "number": 86,
+      "content": "Ocean's Eleven"
+    },
+    {
+      "number": 87,
+      "content": "Resacón en Las Vegas"
+    },
+    {
+      "number": 88,
+      "content": "American Pie"
+    },
+    {
+      "number": 89,
+      "content": "Scary Movie"
+    },
+    {
+      "number": 90,
+      "content": "Austin Powers"
+    },
+    {
+      "number": 91,
+      "content": "Agárralo como puedas"
+    },
+    {
+      "number": 92,
+      "content": "Loca academia de policía"
+    },
+    {
+      "number": 93,
+      "content": "Zoolander"
+    },
+    {
+      "number": 94,
+      "content": "Sherlock Holmes"
+    },
+    {
+      "number": 95,
+      "content": "Pesadilla en Elm Street"
+    },
+    {
+      "number": 96,
+      "content": "La matanza de Texas"
+    },
+    {
+      "number": 97,
+      "content": "Destino final"
+    },
+    {
+      "number": 98,
+      "content": "Paranormal Activity"
+    },
+    {
+      "number": 99,
+      "content": "Insidious"
+    },
+    {
+      "number": 100,
+      "content": "Torrente"
     }
   ]
 }

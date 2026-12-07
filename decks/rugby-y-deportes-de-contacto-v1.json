@@ -6,7 +6,7 @@
   "subtheme": "Rugby y deportes de contacto",
   "description": "Melés, nocauts y terceros tiempos: un mazo para los que no temen el barro ni los golpes. Agárrate fuerte y haz adivinar sin soltar el balón.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#14532D",
     "colorSecondary": "#B45309",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Muhammad Ali"
+    },
+    {
+      "number": 41,
+      "content": "Placaje"
+    },
+    {
+      "number": 42,
+      "content": "Balón ovalado"
+    },
+    {
+      "number": 43,
+      "content": "Protector bucal"
+    },
+    {
+      "number": 44,
+      "content": "Zaguero"
+    },
+    {
+      "number": 45,
+      "content": "Capitán"
+    },
+    {
+      "number": 46,
+      "content": "Árbitro"
+    },
+    {
+      "number": 47,
+      "content": "Tarjeta amarilla"
+    },
+    {
+      "number": 48,
+      "content": "Expulsión temporal"
+    },
+    {
+      "number": 49,
+      "content": "Pasillo de honor"
+    },
+    {
+      "number": 50,
+      "content": "Springboks"
+    },
+    {
+      "number": 51,
+      "content": "XV de la Rosa"
+    },
+    {
+      "number": 52,
+      "content": "XV del Gallo"
+    },
+    {
+      "number": 53,
+      "content": "Los Leones de España"
+    },
+    {
+      "number": 54,
+      "content": "Antoine Dupont"
+    },
+    {
+      "number": 55,
+      "content": "Richie McCaw"
+    },
+    {
+      "number": 56,
+      "content": "Grand Slam"
+    },
+    {
+      "number": 57,
+      "content": "Kickboxing"
+    },
+    {
+      "number": 58,
+      "content": "Muay thai"
+    },
+    {
+      "number": 59,
+      "content": "Artes marciales mixtas"
+    },
+    {
+      "number": 60,
+      "content": "UFC"
+    },
+    {
+      "number": 61,
+      "content": "Lucha libre"
+    },
+    {
+      "number": 62,
+      "content": "Sumo"
+    },
+    {
+      "number": 63,
+      "content": "Judo"
+    },
+    {
+      "number": 64,
+      "content": "Kárate"
+    },
+    {
+      "number": 65,
+      "content": "Taekwondo"
+    },
+    {
+      "number": 66,
+      "content": "Jiu-jitsu"
+    },
+    {
+      "number": 67,
+      "content": "Kung fu"
+    },
+    {
+      "number": 68,
+      "content": "Capoeira"
+    },
+    {
+      "number": 69,
+      "content": "Esgrima"
+    },
+    {
+      "number": 70,
+      "content": "Lucha grecorromana"
+    },
+    {
+      "number": 71,
+      "content": "Asalto"
+    },
+    {
+      "number": 72,
+      "content": "Jab"
+    },
+    {
+      "number": 73,
+      "content": "Directo"
+    },
+    {
+      "number": 74,
+      "content": "Uppercut"
+    },
+    {
+      "number": 75,
+      "content": "Patada giratoria"
+    },
+    {
+      "number": 76,
+      "content": "Rodillazo"
+    },
+    {
+      "number": 77,
+      "content": "Codazo"
+    },
+    {
+      "number": 78,
+      "content": "Llave"
+    },
+    {
+      "number": 79,
+      "content": "Derribo"
+    },
+    {
+      "number": 80,
+      "content": "Estrangulación"
+    },
+    {
+      "number": 81,
+      "content": "Golpe bajo"
+    },
+    {
+      "number": 82,
+      "content": "Esquivar"
+    },
+    {
+      "number": 83,
+      "content": "Guardia"
+    },
+    {
+      "number": 84,
+      "content": "Cuenta hasta diez"
+    },
+    {
+      "number": 85,
+      "content": "Pesaje"
+    },
+    {
+      "number": 86,
+      "content": "Careo"
+    },
+    {
+      "number": 87,
+      "content": "Peso pluma"
+    },
+    {
+      "number": 88,
+      "content": "Peso pesado"
+    },
+    {
+      "number": 89,
+      "content": "Chica del cartel"
+    },
+    {
+      "number": 90,
+      "content": "Jaula octogonal"
+    },
+    {
+      "number": 91,
+      "content": "Tatami"
+    },
+    {
+      "number": 92,
+      "content": "Kimono"
+    },
+    {
+      "number": 93,
+      "content": "Cinturón negro"
+    },
+    {
+      "number": 94,
+      "content": "Dojo"
+    },
+    {
+      "number": 95,
+      "content": "Vendas en las manos"
+    },
+    {
+      "number": 96,
+      "content": "Saltar a la comba"
+    },
+    {
+      "number": 97,
+      "content": "Pera de boxeo"
+    },
+    {
+      "number": 98,
+      "content": "Casco protector"
+    },
+    {
+      "number": 99,
+      "content": "Ojo morado"
+    },
+    {
+      "number": 100,
+      "content": "Nariz rota"
+    },
+    {
+      "number": 101,
+      "content": "Máscara de luchador"
+    },
+    {
+      "number": 102,
+      "content": "Salto desde las cuerdas"
+    },
+    {
+      "number": 103,
+      "content": "Silletazo"
+    },
+    {
+      "number": 104,
+      "content": "Mike Tyson"
+    },
+    {
+      "number": 105,
+      "content": "Rocky Balboa"
+    },
+    {
+      "number": 106,
+      "content": "Floyd Mayweather"
+    },
+    {
+      "number": 107,
+      "content": "Manny Pacquiao"
+    },
+    {
+      "number": 108,
+      "content": "George Foreman"
+    },
+    {
+      "number": 109,
+      "content": "Canelo Álvarez"
+    },
+    {
+      "number": 110,
+      "content": "Conor McGregor"
+    },
+    {
+      "number": 111,
+      "content": "Ilia Topuria"
+    },
+    {
+      "number": 112,
+      "content": "Khabib Nurmagomedov"
+    },
+    {
+      "number": 113,
+      "content": "Bruce Lee"
+    },
+    {
+      "number": 114,
+      "content": "Jackie Chan"
+    },
+    {
+      "number": 115,
+      "content": "Chuck Norris"
+    },
+    {
+      "number": 116,
+      "content": "John Cena"
+    },
+    {
+      "number": 117,
+      "content": "The Rock"
+    },
+    {
+      "number": 118,
+      "content": "Hulk Hogan"
+    },
+    {
+      "number": 119,
+      "content": "Rey Mysterio"
+    },
+    {
+      "number": 120,
+      "content": "El Santo"
     }
   ]
 }

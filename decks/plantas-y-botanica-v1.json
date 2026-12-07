@@ -6,7 +6,7 @@
   "subtheme": "Plantas y botánica",
   "description": "Del diente de león a la secuoya: un mazo verde lleno de raíces, pétalos y fotosíntesis para que tu equipo adivine cómo funciona el mundo vegetal.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#2E7D32",
     "colorSecondary": "#A5D6A7",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Polen"
+    },
+    {
+      "number": 41,
+      "content": "Abeto"
+    },
+    {
+      "number": 42,
+      "content": "Cedro"
+    },
+    {
+      "number": 43,
+      "content": "Haya"
+    },
+    {
+      "number": 44,
+      "content": "Encina"
+    },
+    {
+      "number": 45,
+      "content": "Alcornoque"
+    },
+    {
+      "number": 46,
+      "content": "Castaño"
+    },
+    {
+      "number": 47,
+      "content": "Nogal"
+    },
+    {
+      "number": 48,
+      "content": "Almendro"
+    },
+    {
+      "number": 49,
+      "content": "Cerezo"
+    },
+    {
+      "number": 50,
+      "content": "Naranjo"
+    },
+    {
+      "number": 51,
+      "content": "Limonero"
+    },
+    {
+      "number": 52,
+      "content": "Higuera"
+    },
+    {
+      "number": 53,
+      "content": "Manzano"
+    },
+    {
+      "number": 54,
+      "content": "Platanero"
+    },
+    {
+      "number": 55,
+      "content": "Cocotero"
+    },
+    {
+      "number": 56,
+      "content": "Abedul"
+    },
+    {
+      "number": 57,
+      "content": "Chopo"
+    },
+    {
+      "number": 58,
+      "content": "Arce"
+    },
+    {
+      "number": 59,
+      "content": "Magnolio"
+    },
+    {
+      "number": 60,
+      "content": "Drago"
+    },
+    {
+      "number": 61,
+      "content": "Clavel"
+    },
+    {
+      "number": 62,
+      "content": "Lirio"
+    },
+    {
+      "number": 63,
+      "content": "Jazmín"
+    },
+    {
+      "number": 64,
+      "content": "Azucena"
+    },
+    {
+      "number": 65,
+      "content": "Geranio"
+    },
+    {
+      "number": 66,
+      "content": "Hortensia"
+    },
+    {
+      "number": 67,
+      "content": "Violeta"
+    },
+    {
+      "number": 68,
+      "content": "Narciso"
+    },
+    {
+      "number": 69,
+      "content": "Dalia"
+    },
+    {
+      "number": 70,
+      "content": "Crisantemo"
+    },
+    {
+      "number": 71,
+      "content": "Begonia"
+    },
+    {
+      "number": 72,
+      "content": "Camelia"
+    },
+    {
+      "number": 73,
+      "content": "Flor de loto"
+    },
+    {
+      "number": 74,
+      "content": "Buganvilla"
+    },
+    {
+      "number": 75,
+      "content": "Azahar"
+    },
+    {
+      "number": 76,
+      "content": "Romero"
+    },
+    {
+      "number": 77,
+      "content": "Tomillo"
+    },
+    {
+      "number": 78,
+      "content": "Menta"
+    },
+    {
+      "number": 79,
+      "content": "Albahaca"
+    },
+    {
+      "number": 80,
+      "content": "Perejil"
+    },
+    {
+      "number": 81,
+      "content": "Orégano"
+    },
+    {
+      "number": 82,
+      "content": "Laurel"
+    },
+    {
+      "number": 83,
+      "content": "Manzanilla"
+    },
+    {
+      "number": 84,
+      "content": "Aloe vera"
+    },
+    {
+      "number": 85,
+      "content": "Trigo"
+    },
+    {
+      "number": 86,
+      "content": "Maíz"
+    },
+    {
+      "number": 87,
+      "content": "Arroz"
+    },
+    {
+      "number": 88,
+      "content": "Vid"
+    },
+    {
+      "number": 89,
+      "content": "Algodón"
+    },
+    {
+      "number": 90,
+      "content": "Caña de azúcar"
+    },
+    {
+      "number": 91,
+      "content": "Cafeto"
+    },
+    {
+      "number": 92,
+      "content": "Cacao"
+    },
+    {
+      "number": 93,
+      "content": "Tomatera"
+    },
+    {
+      "number": 94,
+      "content": "Junco"
+    },
+    {
+      "number": 95,
+      "content": "Zarza"
+    },
+    {
+      "number": 96,
+      "content": "Enredadera"
+    },
+    {
+      "number": 97,
+      "content": "Césped"
+    },
+    {
+      "number": 98,
+      "content": "Venus atrapamoscas"
+    },
+    {
+      "number": 99,
+      "content": "Fotosíntesis"
+    },
+    {
+      "number": 100,
+      "content": "Clorofila"
+    },
+    {
+      "number": 101,
+      "content": "Savia"
+    },
+    {
+      "number": 102,
+      "content": "Néctar"
+    },
+    {
+      "number": 103,
+      "content": "Pistilo"
+    },
+    {
+      "number": 104,
+      "content": "Estambre"
+    },
+    {
+      "number": 105,
+      "content": "Brote"
+    },
+    {
+      "number": 106,
+      "content": "Capullo"
+    },
+    {
+      "number": 107,
+      "content": "Bulbo"
+    },
+    {
+      "number": 108,
+      "content": "Tronco"
+    },
+    {
+      "number": 109,
+      "content": "Anillos del árbol"
+    },
+    {
+      "number": 110,
+      "content": "Germinación"
+    },
+    {
+      "number": 111,
+      "content": "Polinización"
+    },
+    {
+      "number": 112,
+      "content": "Invernadero"
+    },
+    {
+      "number": 113,
+      "content": "Maceta"
+    },
+    {
+      "number": 114,
+      "content": "Abono"
+    },
+    {
+      "number": 115,
+      "content": "Regadera"
+    },
+    {
+      "number": 116,
+      "content": "Poda"
+    },
+    {
+      "number": 117,
+      "content": "Injerto"
+    },
+    {
+      "number": 118,
+      "content": "Herbario"
+    },
+    {
+      "number": 119,
+      "content": "Jardín botánico"
+    },
+    {
+      "number": 120,
+      "content": "Huerto"
     }
   ]
 }

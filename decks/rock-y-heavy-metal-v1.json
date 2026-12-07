@@ -6,7 +6,7 @@
   "subtheme": "Rock y heavy metal",
   "description": "Sube el volumen: grupos legendarios, guitarristas míticos, gestos de concierto y toda la parafernalia del rock y el metal. ¿Listo para hacer los cuernos?",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1A1A1D",
     "colorSecondary": "#C1121F",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Amplificador"
+    },
+    {
+      "number": 41,
+      "content": "The Beatles"
+    },
+    {
+      "number": 42,
+      "content": "The Who"
+    },
+    {
+      "number": 43,
+      "content": "The Doors"
+    },
+    {
+      "number": 44,
+      "content": "U2"
+    },
+    {
+      "number": 45,
+      "content": "Green Day"
+    },
+    {
+      "number": 46,
+      "content": "Linkin Park"
+    },
+    {
+      "number": 47,
+      "content": "Foo Fighters"
+    },
+    {
+      "number": 48,
+      "content": "Pearl Jam"
+    },
+    {
+      "number": 49,
+      "content": "Oasis"
+    },
+    {
+      "number": 50,
+      "content": "The Police"
+    },
+    {
+      "number": 51,
+      "content": "Eagles"
+    },
+    {
+      "number": 52,
+      "content": "ZZ Top"
+    },
+    {
+      "number": 53,
+      "content": "Def Leppard"
+    },
+    {
+      "number": 54,
+      "content": "Megadeth"
+    },
+    {
+      "number": 55,
+      "content": "System of a Down"
+    },
+    {
+      "number": 56,
+      "content": "Slipknot"
+    },
+    {
+      "number": 57,
+      "content": "Marilyn Manson"
+    },
+    {
+      "number": 58,
+      "content": "Nightwish"
+    },
+    {
+      "number": 59,
+      "content": "Sex Pistols"
+    },
+    {
+      "number": 60,
+      "content": "Ramones"
+    },
+    {
+      "number": 61,
+      "content": "The Clash"
+    },
+    {
+      "number": 62,
+      "content": "Muse"
+    },
+    {
+      "number": 63,
+      "content": "Europe"
+    },
+    {
+      "number": 64,
+      "content": "Twisted Sister"
+    },
+    {
+      "number": 65,
+      "content": "Barón Rojo"
+    },
+    {
+      "number": 66,
+      "content": "Rosendo"
+    },
+    {
+      "number": 67,
+      "content": "Extremoduro"
+    },
+    {
+      "number": 68,
+      "content": "Marea"
+    },
+    {
+      "number": 69,
+      "content": "Fito y Fitipaldis"
+    },
+    {
+      "number": 70,
+      "content": "Loquillo"
+    },
+    {
+      "number": 71,
+      "content": "Ska-P"
+    },
+    {
+      "number": 72,
+      "content": "Elvis Presley"
+    },
+    {
+      "number": 73,
+      "content": "Chuck Berry"
+    },
+    {
+      "number": 74,
+      "content": "Tina Turner"
+    },
+    {
+      "number": 75,
+      "content": "David Bowie"
+    },
+    {
+      "number": 76,
+      "content": "Freddie Mercury"
+    },
+    {
+      "number": 77,
+      "content": "Brian May"
+    },
+    {
+      "number": 78,
+      "content": "John Lennon"
+    },
+    {
+      "number": 79,
+      "content": "Paul McCartney"
+    },
+    {
+      "number": 80,
+      "content": "Jim Morrison"
+    },
+    {
+      "number": 81,
+      "content": "Gene Simmons"
+    },
+    {
+      "number": 82,
+      "content": "Lemmy Kilmister"
+    },
+    {
+      "number": 83,
+      "content": "Dave Grohl"
+    },
+    {
+      "number": 84,
+      "content": "We Will Rock You"
+    },
+    {
+      "number": 85,
+      "content": "Smoke on the Water"
+    },
+    {
+      "number": 86,
+      "content": "Highway to Hell"
+    },
+    {
+      "number": 87,
+      "content": "Enter Sandman"
+    },
+    {
+      "number": 88,
+      "content": "Satisfaction"
+    },
+    {
+      "number": 89,
+      "content": "Stairway to Heaven"
+    },
+    {
+      "number": 90,
+      "content": "The Final Countdown"
+    },
+    {
+      "number": 91,
+      "content": "Sweet Child o' Mine"
+    },
+    {
+      "number": 92,
+      "content": "Smells Like Teen Spirit"
+    },
+    {
+      "number": 93,
+      "content": "Guitarra eléctrica"
+    },
+    {
+      "number": 94,
+      "content": "Batería"
+    },
+    {
+      "number": 95,
+      "content": "Baquetas"
+    },
+    {
+      "number": 96,
+      "content": "Micrófono"
+    },
+    {
+      "number": 97,
+      "content": "Altavoces"
+    },
+    {
+      "number": 98,
+      "content": "Pedal de distorsión"
+    },
+    {
+      "number": 99,
+      "content": "Concierto"
+    },
+    {
+      "number": 100,
+      "content": "Festival de rock"
+    },
+    {
+      "number": 101,
+      "content": "Gira"
+    },
+    {
+      "number": 102,
+      "content": "Pogo"
+    },
+    {
+      "number": 103,
+      "content": "Headbanging"
+    },
+    {
+      "number": 104,
+      "content": "Cuernos con la mano"
+    },
+    {
+      "number": 105,
+      "content": "Air guitar"
+    },
+    {
+      "number": 106,
+      "content": "Romper la guitarra"
+    },
+    {
+      "number": 107,
+      "content": "Saltar al público"
+    },
+    {
+      "number": 108,
+      "content": "Voz gutural"
+    },
+    {
+      "number": 109,
+      "content": "Melena"
+    },
+    {
+      "number": 110,
+      "content": "Chaqueta de cuero"
+    },
+    {
+      "number": 111,
+      "content": "Muñequera de pinchos"
+    },
+    {
+      "number": 112,
+      "content": "Camiseta negra"
+    },
+    {
+      "number": 113,
+      "content": "Maquillaje de calavera"
+    },
+    {
+      "number": 114,
+      "content": "Lengua fuera"
+    },
+    {
+      "number": 115,
+      "content": "Tatuaje"
+    },
+    {
+      "number": 116,
+      "content": "Mechero en alto"
+    },
+    {
+      "number": 117,
+      "content": "Furgoneta de gira"
+    },
+    {
+      "number": 118,
+      "content": "Groupie"
+    },
+    {
+      "number": 119,
+      "content": "Backstage"
+    },
+    {
+      "number": 120,
+      "content": "Disco de vinilo"
     }
   ]
 }

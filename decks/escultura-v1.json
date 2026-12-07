@@ -6,7 +6,7 @@
   "subtheme": "Escultura",
   "description": "Del mármol al bronce: cincela con palabras, con una sola pista y con mímica todo lo que da forma al mundo de la escultura.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#5A5147",
     "colorSecondary": "#C9A227",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Antonio Canova"
+    },
+    {
+      "number": 41,
+      "content": "Estatua"
+    },
+    {
+      "number": 42,
+      "content": "Escultor"
+    },
+    {
+      "number": 43,
+      "content": "Figura"
+    },
+    {
+      "number": 44,
+      "content": "Piedra"
+    },
+    {
+      "number": 45,
+      "content": "Barro"
+    },
+    {
+      "number": 46,
+      "content": "Plastilina"
+    },
+    {
+      "number": 47,
+      "content": "Hielo"
+    },
+    {
+      "number": 48,
+      "content": "Arena"
+    },
+    {
+      "number": 49,
+      "content": "Martillo"
+    },
+    {
+      "number": 50,
+      "content": "Cincel"
+    },
+    {
+      "number": 51,
+      "content": "Lija"
+    },
+    {
+      "number": 52,
+      "content": "Pintura"
+    },
+    {
+      "number": 53,
+      "content": "Taller"
+    },
+    {
+      "number": 54,
+      "content": "Museo"
+    },
+    {
+      "number": 55,
+      "content": "Plaza"
+    },
+    {
+      "number": 56,
+      "content": "Fuente"
+    },
+    {
+      "number": 57,
+      "content": "Esculpir"
+    },
+    {
+      "number": 58,
+      "content": "Amasar"
+    },
+    {
+      "number": 59,
+      "content": "Tallar"
+    },
+    {
+      "number": 60,
+      "content": "Lijar"
+    },
+    {
+      "number": 61,
+      "content": "Posar como una estatua"
+    },
+    {
+      "number": 62,
+      "content": "Estatua humana"
+    },
+    {
+      "number": 63,
+      "content": "El juego de las estatuas"
+    },
+    {
+      "number": 64,
+      "content": "Muñeco de nieve"
+    },
+    {
+      "number": 65,
+      "content": "Castillo de arena"
+    },
+    {
+      "number": 66,
+      "content": "Calabaza de Halloween"
+    },
+    {
+      "number": 67,
+      "content": "Figura de Lego"
+    },
+    {
+      "number": 68,
+      "content": "Maniquí"
+    },
+    {
+      "number": 69,
+      "content": "Muñeca"
+    },
+    {
+      "number": 70,
+      "content": "Soldadito de plomo"
+    },
+    {
+      "number": 71,
+      "content": "Trofeo"
+    },
+    {
+      "number": 72,
+      "content": "Medalla"
+    },
+    {
+      "number": 73,
+      "content": "Ninot de las Fallas"
+    },
+    {
+      "number": 74,
+      "content": "Gárgola"
+    },
+    {
+      "number": 75,
+      "content": "Enano de jardín"
+    },
+    {
+      "number": 76,
+      "content": "Espantapájaros"
+    },
+    {
+      "number": 77,
+      "content": "Figura del belén"
+    },
+    {
+      "number": 78,
+      "content": "Estatua de la Libertad"
+    },
+    {
+      "number": 79,
+      "content": "El David"
+    },
+    {
+      "number": 80,
+      "content": "El pensador"
+    },
+    {
+      "number": 81,
+      "content": "Venus de Milo"
+    },
+    {
+      "number": 82,
+      "content": "Cristo Redentor"
+    },
+    {
+      "number": 83,
+      "content": "La Sirenita"
+    },
+    {
+      "number": 84,
+      "content": "Moáis"
+    },
+    {
+      "number": 85,
+      "content": "La Esfinge"
+    },
+    {
+      "number": 86,
+      "content": "Monte Rushmore"
+    },
+    {
+      "number": 87,
+      "content": "Guerreros de terracota"
+    },
+    {
+      "number": 88,
+      "content": "Manneken Pis"
+    },
+    {
+      "number": 89,
+      "content": "El oso y el madroño"
+    },
+    {
+      "number": 90,
+      "content": "Toro de Wall Street"
+    },
+    {
+      "number": 91,
+      "content": "Fuente de Cibeles"
+    },
+    {
+      "number": 92,
+      "content": "Fontana di Trevi"
+    },
+    {
+      "number": 93,
+      "content": "Discóbolo"
+    },
+    {
+      "number": 94,
+      "content": "La Piedad"
+    },
+    {
+      "number": 95,
+      "content": "Buda gigante"
+    },
+    {
+      "number": 96,
+      "content": "Miguel Ángel"
+    },
+    {
+      "number": 97,
+      "content": "Museo de cera"
+    },
+    {
+      "number": 98,
+      "content": "Medusa"
+    },
+    {
+      "number": 99,
+      "content": "El rey Midas"
+    },
+    {
+      "number": 100,
+      "content": "Pinocho"
     }
   ]
 }

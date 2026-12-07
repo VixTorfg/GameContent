@@ -6,7 +6,7 @@
   "subtheme": "Museos del mundo",
   "description": "Del Prado al Ghibli: recorre las salas más famosas del planeta sin hacer cola. Aquí sí se puede señalar con el dedo.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#5C2233",
     "colorSecondary": "#D9A74A",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Cola de turistas"
+    },
+    {
+      "number": 41,
+      "content": "Museo del Louvre"
+    },
+    {
+      "number": 42,
+      "content": "Museo Guggenheim"
+    },
+    {
+      "number": 43,
+      "content": "Museo de cera"
+    },
+    {
+      "number": 44,
+      "content": "Museo de la ciencia"
+    },
+    {
+      "number": 45,
+      "content": "Museo del Real Madrid"
+    },
+    {
+      "number": 46,
+      "content": "Museo del Barça"
+    },
+    {
+      "number": 47,
+      "content": "Museo del chocolate"
+    },
+    {
+      "number": 48,
+      "content": "Museo del juguete"
+    },
+    {
+      "number": 49,
+      "content": "Museo del ferrocarril"
+    },
+    {
+      "number": 50,
+      "content": "Museo Sorolla"
+    },
+    {
+      "number": 51,
+      "content": "Planetario"
+    },
+    {
+      "number": 52,
+      "content": "Acuario"
+    },
+    {
+      "number": 53,
+      "content": "La Mona Lisa"
+    },
+    {
+      "number": 54,
+      "content": "Las meninas"
+    },
+    {
+      "number": 55,
+      "content": "La noche estrellada"
+    },
+    {
+      "number": 56,
+      "content": "El Guernica"
+    },
+    {
+      "number": 57,
+      "content": "El grito"
+    },
+    {
+      "number": 58,
+      "content": "La joven de la perla"
+    },
+    {
+      "number": 59,
+      "content": "La Venus de Milo"
+    },
+    {
+      "number": 60,
+      "content": "El David"
+    },
+    {
+      "number": 61,
+      "content": "La piedra de Rosetta"
+    },
+    {
+      "number": 62,
+      "content": "Busto de Nefertiti"
+    },
+    {
+      "number": 63,
+      "content": "Momia egipcia"
+    },
+    {
+      "number": 64,
+      "content": "Sarcófago"
+    },
+    {
+      "number": 65,
+      "content": "Esqueleto de dinosaurio"
+    },
+    {
+      "number": 66,
+      "content": "Armadura"
+    },
+    {
+      "number": 67,
+      "content": "Meteorito"
+    },
+    {
+      "number": 68,
+      "content": "Fósil"
+    },
+    {
+      "number": 69,
+      "content": "Corona real"
+    },
+    {
+      "number": 70,
+      "content": "Moneda antigua"
+    },
+    {
+      "number": 71,
+      "content": "Jarrón antiguo"
+    },
+    {
+      "number": 72,
+      "content": "Estatua"
+    },
+    {
+      "number": 73,
+      "content": "Cuadro"
+    },
+    {
+      "number": 74,
+      "content": "Escultura"
+    },
+    {
+      "number": 75,
+      "content": "Vitrina"
+    },
+    {
+      "number": 76,
+      "content": "Marco dorado"
+    },
+    {
+      "number": 77,
+      "content": "Cartel de no tocar"
+    },
+    {
+      "number": 78,
+      "content": "Prohibido hacer fotos"
+    },
+    {
+      "number": 79,
+      "content": "Guía turístico"
+    },
+    {
+      "number": 80,
+      "content": "Vigilante de seguridad"
+    },
+    {
+      "number": 81,
+      "content": "Alarma"
+    },
+    {
+      "number": 82,
+      "content": "Cámara de seguridad"
+    },
+    {
+      "number": 83,
+      "content": "Rayo láser"
+    },
+    {
+      "number": 84,
+      "content": "Ladrón de cuadros"
+    },
+    {
+      "number": 85,
+      "content": "Restaurador"
+    },
+    {
+      "number": 86,
+      "content": "Tienda de recuerdos"
+    },
+    {
+      "number": 87,
+      "content": "Imán de nevera"
+    },
+    {
+      "number": 88,
+      "content": "Postal"
+    },
+    {
+      "number": 89,
+      "content": "Silencio, por favor"
+    },
+    {
+      "number": 90,
+      "content": "Excursión del colegio"
+    },
+    {
+      "number": 91,
+      "content": "Turista"
+    },
+    {
+      "number": 92,
+      "content": "Mochila en la consigna"
+    },
+    {
+      "number": 93,
+      "content": "Dolor de pies"
+    },
+    {
+      "number": 94,
+      "content": "Exposición temporal"
+    },
+    {
+      "number": 95,
+      "content": "Inauguración"
+    },
+    {
+      "number": 96,
+      "content": "Sala de exposiciones"
+    },
+    {
+      "number": 97,
+      "content": "Cordón de seguridad"
+    },
+    {
+      "number": 98,
+      "content": "Noche de los museos"
+    },
+    {
+      "number": 99,
+      "content": "Realidad virtual"
+    },
+    {
+      "number": 100,
+      "content": "Cafetería"
     }
   ]
 }

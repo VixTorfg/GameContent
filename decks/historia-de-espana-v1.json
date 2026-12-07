@@ -6,7 +6,7 @@
   "subtheme": "Historia de España",
   "description": "De las cuevas de Altamira al 78: siglos de reyes, batallas y cuadros famosos que tendrás que explicar, resumir en una palabra y acabar haciendo con mímica.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#8C1C13",
     "colorSecondary": "#D4A017",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Guerra de la Independencia"
+    },
+    {
+      "number": 41,
+      "content": "Atapuerca"
+    },
+    {
+      "number": 42,
+      "content": "Iberos"
+    },
+    {
+      "number": 43,
+      "content": "Acueducto de Segovia"
+    },
+    {
+      "number": 44,
+      "content": "Trajano"
+    },
+    {
+      "number": 45,
+      "content": "Séneca"
+    },
+    {
+      "number": 46,
+      "content": "Mezquita de Córdoba"
+    },
+    {
+      "number": 47,
+      "content": "La Alhambra"
+    },
+    {
+      "number": 48,
+      "content": "Abderramán III"
+    },
+    {
+      "number": 49,
+      "content": "Batalla de las Navas de Tolosa"
+    },
+    {
+      "number": 50,
+      "content": "Jaime I el Conquistador"
+    },
+    {
+      "number": 51,
+      "content": "Santa Inquisición"
+    },
+    {
+      "number": 52,
+      "content": "Expulsión de los judíos"
+    },
+    {
+      "number": 53,
+      "content": "Juana la Loca"
+    },
+    {
+      "number": 54,
+      "content": "Felipe el Hermoso"
+    },
+    {
+      "number": 55,
+      "content": "Cristóbal Colón"
+    },
+    {
+      "number": 56,
+      "content": "Comuneros de Castilla"
+    },
+    {
+      "number": 57,
+      "content": "Batalla de Lepanto"
+    },
+    {
+      "number": 58,
+      "content": "Miguel de Cervantes"
+    },
+    {
+      "number": 59,
+      "content": "Don Quijote de la Mancha"
+    },
+    {
+      "number": 60,
+      "content": "Francisco de Quevedo"
+    },
+    {
+      "number": 61,
+      "content": "Santa Teresa de Jesús"
+    },
+    {
+      "number": 62,
+      "content": "Pícaro"
+    },
+    {
+      "number": 63,
+      "content": "Felipe V"
+    },
+    {
+      "number": 64,
+      "content": "Carlos III"
+    },
+    {
+      "number": 65,
+      "content": "Puerta de Alcalá"
+    },
+    {
+      "number": 66,
+      "content": "Batalla de Trafalgar"
+    },
+    {
+      "number": 67,
+      "content": "Dos de Mayo"
+    },
+    {
+      "number": 68,
+      "content": "Los fusilamientos del 3 de mayo"
+    },
+    {
+      "number": 69,
+      "content": "Agustina de Aragón"
+    },
+    {
+      "number": 70,
+      "content": "José Bonaparte"
+    },
+    {
+      "number": 71,
+      "content": "Cortes de Cádiz"
+    },
+    {
+      "number": 72,
+      "content": "Fernando VII"
+    },
+    {
+      "number": 73,
+      "content": "Isabel II"
+    },
+    {
+      "number": 74,
+      "content": "Guerras carlistas"
+    },
+    {
+      "number": 75,
+      "content": "Bandoleros"
+    },
+    {
+      "number": 76,
+      "content": "Desastre del 98"
+    },
+    {
+      "number": 77,
+      "content": "Santiago Ramón y Cajal"
+    },
+    {
+      "number": 78,
+      "content": "Antonio Gaudí"
+    },
+    {
+      "number": 79,
+      "content": "Segunda República"
+    },
+    {
+      "number": 80,
+      "content": "Guerra Civil"
+    },
+    {
+      "number": 81,
+      "content": "El Guernica"
+    },
+    {
+      "number": 82,
+      "content": "Pablo Picasso"
+    },
+    {
+      "number": 83,
+      "content": "Federico García Lorca"
+    },
+    {
+      "number": 84,
+      "content": "Clara Campoamor"
+    },
+    {
+      "number": 85,
+      "content": "Francisco Franco"
+    },
+    {
+      "number": 86,
+      "content": "El Seiscientos"
+    },
+    {
+      "number": 87,
+      "content": "Transición"
+    },
+    {
+      "number": 88,
+      "content": "Adolfo Suárez"
+    },
+    {
+      "number": 89,
+      "content": "Constitución de 1978"
+    },
+    {
+      "number": 90,
+      "content": "Juan Carlos I"
+    },
+    {
+      "number": 91,
+      "content": "23-F"
+    },
+    {
+      "number": 92,
+      "content": "Entrada en la Unión Europea"
+    },
+    {
+      "number": 93,
+      "content": "Expo de Sevilla"
+    },
+    {
+      "number": 94,
+      "content": "Barcelona 92"
+    },
+    {
+      "number": 95,
+      "content": "La peseta"
+    },
+    {
+      "number": 96,
+      "content": "Llegada del euro"
+    },
+    {
+      "number": 97,
+      "content": "Movida madrileña"
+    },
+    {
+      "number": 98,
+      "content": "Mundial de Sudáfrica 2010"
+    },
+    {
+      "number": 99,
+      "content": "Espada Tizona"
+    },
+    {
+      "number": 100,
+      "content": "Molinos de viento"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "subtheme": "Superhéroes y cómics",
   "description": "Capas al viento, villanos de risa malvada y poderes imposibles: ponte el antifaz y haz que tu equipo adivine a los héroes de papel y pantalla.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1B2A5E",
     "colorSecondary": "#E63946",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Kriptonita"
+    },
+    {
+      "number": 41,
+      "content": "Ojo de Halcón"
+    },
+    {
+      "number": 42,
+      "content": "Bruja Escarlata"
+    },
+    {
+      "number": 43,
+      "content": "Visión"
+    },
+    {
+      "number": 44,
+      "content": "Ant-Man"
+    },
+    {
+      "number": 45,
+      "content": "La Avispa"
+    },
+    {
+      "number": 46,
+      "content": "Halcón"
+    },
+    {
+      "number": 47,
+      "content": "Daredevil"
+    },
+    {
+      "number": 48,
+      "content": "Punisher"
+    },
+    {
+      "number": 49,
+      "content": "Ghost Rider"
+    },
+    {
+      "number": 50,
+      "content": "Miles Morales"
+    },
+    {
+      "number": 51,
+      "content": "Spider-Gwen"
+    },
+    {
+      "number": 52,
+      "content": "Mister Fantástico"
+    },
+    {
+      "number": 53,
+      "content": "La Mujer Invisible"
+    },
+    {
+      "number": 54,
+      "content": "La Antorcha Humana"
+    },
+    {
+      "number": 55,
+      "content": "La Cosa"
+    },
+    {
+      "number": 56,
+      "content": "Profesor X"
+    },
+    {
+      "number": 57,
+      "content": "Cíclope"
+    },
+    {
+      "number": 58,
+      "content": "Tormenta"
+    },
+    {
+      "number": 59,
+      "content": "Mística"
+    },
+    {
+      "number": 60,
+      "content": "Supergirl"
+    },
+    {
+      "number": 61,
+      "content": "Batgirl"
+    },
+    {
+      "number": 62,
+      "content": "Shazam"
+    },
+    {
+      "number": 63,
+      "content": "Flecha Verde"
+    },
+    {
+      "number": 64,
+      "content": "Hellboy"
+    },
+    {
+      "number": 65,
+      "content": "Rocket Raccoon"
+    },
+    {
+      "number": 66,
+      "content": "Star-Lord"
+    },
+    {
+      "number": 67,
+      "content": "Gamora"
+    },
+    {
+      "number": 68,
+      "content": "Nick Furia"
+    },
+    {
+      "number": 69,
+      "content": "Mary Jane"
+    },
+    {
+      "number": 70,
+      "content": "Lois Lane"
+    },
+    {
+      "number": 71,
+      "content": "Comisario Gordon"
+    },
+    {
+      "number": 72,
+      "content": "Venom"
+    },
+    {
+      "number": 73,
+      "content": "Ultrón"
+    },
+    {
+      "number": 74,
+      "content": "Cráneo Rojo"
+    },
+    {
+      "number": 75,
+      "content": "Kingpin"
+    },
+    {
+      "number": 76,
+      "content": "Electro"
+    },
+    {
+      "number": 77,
+      "content": "Doctor Doom"
+    },
+    {
+      "number": 78,
+      "content": "Galactus"
+    },
+    {
+      "number": 79,
+      "content": "Pingüino"
+    },
+    {
+      "number": 80,
+      "content": "Dos Caras"
+    },
+    {
+      "number": 81,
+      "content": "Hiedra Venenosa"
+    },
+    {
+      "number": 82,
+      "content": "Espantapájaros"
+    },
+    {
+      "number": 83,
+      "content": "Bane"
+    },
+    {
+      "number": 84,
+      "content": "X-Men"
+    },
+    {
+      "number": 85,
+      "content": "Escuadrón Suicida"
+    },
+    {
+      "number": 86,
+      "content": "Los Increíbles"
+    },
+    {
+      "number": 87,
+      "content": "Watchmen"
+    },
+    {
+      "number": 88,
+      "content": "Astérix"
+    },
+    {
+      "number": 89,
+      "content": "Obélix"
+    },
+    {
+      "number": 90,
+      "content": "Tintín"
+    },
+    {
+      "number": 91,
+      "content": "Mafalda"
+    },
+    {
+      "number": 92,
+      "content": "Snoopy"
+    },
+    {
+      "number": 93,
+      "content": "Garfield"
+    },
+    {
+      "number": 94,
+      "content": "Zipi y Zape"
+    },
+    {
+      "number": 95,
+      "content": "Superlópez"
+    },
+    {
+      "number": 96,
+      "content": "El Capitán Trueno"
+    },
+    {
+      "number": 97,
+      "content": "Lucky Luke"
+    },
+    {
+      "number": 98,
+      "content": "Los Pitufos"
+    },
+    {
+      "number": 99,
+      "content": "Martillo de Thor"
+    },
+    {
+      "number": 100,
+      "content": "Escudo del Capitán América"
+    },
+    {
+      "number": 101,
+      "content": "Telaraña"
+    },
+    {
+      "number": 102,
+      "content": "Guantelete del Infinito"
+    },
+    {
+      "number": 103,
+      "content": "Garras de adamantium"
+    },
+    {
+      "number": 104,
+      "content": "Lazo de la verdad"
+    },
+    {
+      "number": 105,
+      "content": "Anillo de poder"
+    },
+    {
+      "number": 106,
+      "content": "Batcueva"
+    },
+    {
+      "number": 107,
+      "content": "Gotham"
+    },
+    {
+      "number": 108,
+      "content": "Metrópolis"
+    },
+    {
+      "number": 109,
+      "content": "Wakanda"
+    },
+    {
+      "number": 110,
+      "content": "Asgard"
+    },
+    {
+      "number": 111,
+      "content": "Daily Planet"
+    },
+    {
+      "number": 112,
+      "content": "Identidad secreta"
+    },
+    {
+      "number": 113,
+      "content": "Superpoderes"
+    },
+    {
+      "number": 114,
+      "content": "Sentido arácnido"
+    },
+    {
+      "number": 115,
+      "content": "Invisibilidad"
+    },
+    {
+      "number": 116,
+      "content": "Telepatía"
+    },
+    {
+      "number": 117,
+      "content": "Villano"
+    },
+    {
+      "number": 118,
+      "content": "Viñeta"
+    },
+    {
+      "number": 119,
+      "content": "Bocadillo"
+    },
+    {
+      "number": 120,
+      "content": "Stan Lee"
     }
   ]
 }

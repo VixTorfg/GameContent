@@ -6,7 +6,7 @@
   "subtheme": "Moda y diseñadores",
   "description": "De la aguja a la pasarela: diseñadores legendarios, prendas icónicas y todo el glamour del mundo de la moda esperando que lo adivines.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#1F1B24",
     "colorSecondary": "#D9A3B3",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Percha"
+    },
+    {
+      "number": 41,
+      "content": "Vestido"
+    },
+    {
+      "number": 42,
+      "content": "Falda"
+    },
+    {
+      "number": 43,
+      "content": "Minifalda"
+    },
+    {
+      "number": 44,
+      "content": "Pantalón"
+    },
+    {
+      "number": 45,
+      "content": "Vaqueros"
+    },
+    {
+      "number": 46,
+      "content": "Camiseta"
+    },
+    {
+      "number": 47,
+      "content": "Jersey"
+    },
+    {
+      "number": 48,
+      "content": "Chaqueta"
+    },
+    {
+      "number": 49,
+      "content": "Abrigo"
+    },
+    {
+      "number": 50,
+      "content": "Traje"
+    },
+    {
+      "number": 51,
+      "content": "Esmoquin"
+    },
+    {
+      "number": 52,
+      "content": "Corbata"
+    },
+    {
+      "number": 53,
+      "content": "Pajarita"
+    },
+    {
+      "number": 54,
+      "content": "Bikini"
+    },
+    {
+      "number": 55,
+      "content": "Pijama"
+    },
+    {
+      "number": 56,
+      "content": "Chándal"
+    },
+    {
+      "number": 57,
+      "content": "Vestido de novia"
+    },
+    {
+      "number": 58,
+      "content": "Zapatos de tacón"
+    },
+    {
+      "number": 59,
+      "content": "Zapatillas"
+    },
+    {
+      "number": 60,
+      "content": "Botas"
+    },
+    {
+      "number": 61,
+      "content": "Chanclas"
+    },
+    {
+      "number": 62,
+      "content": "Calcetines"
+    },
+    {
+      "number": 63,
+      "content": "Guantes"
+    },
+    {
+      "number": 64,
+      "content": "Bufanda"
+    },
+    {
+      "number": 65,
+      "content": "Gorra"
+    },
+    {
+      "number": 66,
+      "content": "Sombrero"
+    },
+    {
+      "number": 67,
+      "content": "Boina"
+    },
+    {
+      "number": 68,
+      "content": "Cinturón"
+    },
+    {
+      "number": 69,
+      "content": "Bolso"
+    },
+    {
+      "number": 70,
+      "content": "Gafas de sol"
+    },
+    {
+      "number": 71,
+      "content": "Collar"
+    },
+    {
+      "number": 72,
+      "content": "Pendientes"
+    },
+    {
+      "number": 73,
+      "content": "Anillo"
+    },
+    {
+      "number": 74,
+      "content": "Tirantes"
+    },
+    {
+      "number": 75,
+      "content": "Corsé"
+    },
+    {
+      "number": 76,
+      "content": "Pintalabios"
+    },
+    {
+      "number": 77,
+      "content": "Maquillaje"
+    },
+    {
+      "number": 78,
+      "content": "Perfume"
+    },
+    {
+      "number": 79,
+      "content": "Peluquería"
+    },
+    {
+      "number": 80,
+      "content": "Probador"
+    },
+    {
+      "number": 81,
+      "content": "Espejo"
+    },
+    {
+      "number": 82,
+      "content": "Escaparate"
+    },
+    {
+      "number": 83,
+      "content": "Rebajas"
+    },
+    {
+      "number": 84,
+      "content": "Armario"
+    },
+    {
+      "number": 85,
+      "content": "Plancha"
+    },
+    {
+      "number": 86,
+      "content": "Tijeras"
+    },
+    {
+      "number": 87,
+      "content": "Aguja e hilo"
+    },
+    {
+      "number": 88,
+      "content": "Botón"
+    },
+    {
+      "number": 89,
+      "content": "Cremallera"
+    },
+    {
+      "number": 90,
+      "content": "Lentejuelas"
+    },
+    {
+      "number": 91,
+      "content": "Estampado de leopardo"
+    },
+    {
+      "number": 92,
+      "content": "Zara"
+    },
+    {
+      "number": 93,
+      "content": "Gucci"
+    },
+    {
+      "number": 94,
+      "content": "Amancio Ortega"
+    },
+    {
+      "number": 95,
+      "content": "Posar"
+    },
+    {
+      "number": 96,
+      "content": "Selfi en el espejo"
+    },
+    {
+      "number": 97,
+      "content": "Alfombra roja"
+    },
+    {
+      "number": 98,
+      "content": "Disfraz"
+    },
+    {
+      "number": 99,
+      "content": "Traje de flamenca"
+    },
+    {
+      "number": 100,
+      "content": "Kimono"
     }
   ]
 }

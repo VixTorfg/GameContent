@@ -6,7 +6,7 @@
   "subtheme": "Parques naturales",
   "description": "De Doñana al Serengeti: senderos, miradores y prismáticos para adivinar los rincones salvajes más famosos del planeta.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1B5E20",
     "colorSecondary": "#A5D6A7",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Bastón de senderismo"
+    },
+    {
+      "number": 41,
+      "content": "Picos de Europa"
+    },
+    {
+      "number": 42,
+      "content": "Teide"
+    },
+    {
+      "number": 43,
+      "content": "Sierra Nevada"
+    },
+    {
+      "number": 44,
+      "content": "Archipiélago de Cabrera"
+    },
+    {
+      "number": 45,
+      "content": "Sierra de las Nieves"
+    },
+    {
+      "number": 46,
+      "content": "Sierra de Cazorla"
+    },
+    {
+      "number": 47,
+      "content": "Cabo de Gata"
+    },
+    {
+      "number": 48,
+      "content": "Albufera de Valencia"
+    },
+    {
+      "number": 49,
+      "content": "Delta del Ebro"
+    },
+    {
+      "number": 50,
+      "content": "Montseny"
+    },
+    {
+      "number": 51,
+      "content": "Montserrat"
+    },
+    {
+      "number": 52,
+      "content": "Fragas del Eume"
+    },
+    {
+      "number": 53,
+      "content": "Dunas de Corrubedo"
+    },
+    {
+      "number": 54,
+      "content": "Arribes del Duero"
+    },
+    {
+      "number": 55,
+      "content": "Hoces del Duratón"
+    },
+    {
+      "number": 56,
+      "content": "Cañón del Río Lobos"
+    },
+    {
+      "number": 57,
+      "content": "Sierra de Gredos"
+    },
+    {
+      "number": 58,
+      "content": "Alto Tajo"
+    },
+    {
+      "number": 59,
+      "content": "Lagunas de Ruidera"
+    },
+    {
+      "number": 60,
+      "content": "Torcal de Antequera"
+    },
+    {
+      "number": 61,
+      "content": "Los Alcornocales"
+    },
+    {
+      "number": 62,
+      "content": "Sierra de Grazalema"
+    },
+    {
+      "number": 63,
+      "content": "Sierra Espuña"
+    },
+    {
+      "number": 64,
+      "content": "Urbasa y Andía"
+    },
+    {
+      "number": 65,
+      "content": "Gorbea"
+    },
+    {
+      "number": 66,
+      "content": "Redes"
+    },
+    {
+      "number": 67,
+      "content": "Moncayo"
+    },
+    {
+      "number": 68,
+      "content": "Selva de Irati"
+    },
+    {
+      "number": 69,
+      "content": "Gran Cañón"
+    },
+    {
+      "number": 70,
+      "content": "Zion"
+    },
+    {
+      "number": 71,
+      "content": "Bryce Canyon"
+    },
+    {
+      "number": 72,
+      "content": "Grand Teton"
+    },
+    {
+      "number": 73,
+      "content": "Valle de la Muerte"
+    },
+    {
+      "number": 74,
+      "content": "Parque de las Secuoyas"
+    },
+    {
+      "number": 75,
+      "content": "Denali"
+    },
+    {
+      "number": 76,
+      "content": "Jasper"
+    },
+    {
+      "number": 77,
+      "content": "Los Glaciares"
+    },
+    {
+      "number": 78,
+      "content": "Corcovado"
+    },
+    {
+      "number": 79,
+      "content": "Tortuguero"
+    },
+    {
+      "number": 80,
+      "content": "Canaima"
+    },
+    {
+      "number": 81,
+      "content": "Tayrona"
+    },
+    {
+      "number": 82,
+      "content": "Manu"
+    },
+    {
+      "number": 83,
+      "content": "Rapa Nui"
+    },
+    {
+      "number": 84,
+      "content": "Amboseli"
+    },
+    {
+      "number": 85,
+      "content": "Tsavo"
+    },
+    {
+      "number": 86,
+      "content": "Etosha"
+    },
+    {
+      "number": 87,
+      "content": "Chobe"
+    },
+    {
+      "number": 88,
+      "content": "Virunga"
+    },
+    {
+      "number": 89,
+      "content": "Kilimanjaro"
+    },
+    {
+      "number": 90,
+      "content": "Bosque de Bwindi"
+    },
+    {
+      "number": 91,
+      "content": "Sagarmatha"
+    },
+    {
+      "number": 92,
+      "content": "Chitwan"
+    },
+    {
+      "number": 93,
+      "content": "Ranthambore"
+    },
+    {
+      "number": 94,
+      "content": "Zhangjiajie"
+    },
+    {
+      "number": 95,
+      "content": "Jiuzhaigou"
+    },
+    {
+      "number": 96,
+      "content": "Bahía de Ha-Long"
+    },
+    {
+      "number": 97,
+      "content": "Kakadu"
+    },
+    {
+      "number": 98,
+      "content": "Uluru"
+    },
+    {
+      "number": 99,
+      "content": "Fiordland"
+    },
+    {
+      "number": 100,
+      "content": "Gran Barrera de Coral"
+    },
+    {
+      "number": 101,
+      "content": "Vatnajökull"
+    },
+    {
+      "number": 102,
+      "content": "Cinque Terre"
+    },
+    {
+      "number": 103,
+      "content": "Triglav"
+    },
+    {
+      "number": 104,
+      "content": "Calanques"
+    },
+    {
+      "number": 105,
+      "content": "Lake District"
+    },
+    {
+      "number": 106,
+      "content": "Selva Negra"
+    },
+    {
+      "number": 107,
+      "content": "Bialowieza"
+    },
+    {
+      "number": 108,
+      "content": "Dolomitas"
+    },
+    {
+      "number": 109,
+      "content": "Sundarbans"
+    },
+    {
+      "number": 110,
+      "content": "Abruzo"
+    },
+    {
+      "number": 111,
+      "content": "Reserva de la biosfera"
+    },
+    {
+      "number": 112,
+      "content": "Especie protegida"
+    },
+    {
+      "number": 113,
+      "content": "Incendio forestal"
+    },
+    {
+      "number": 114,
+      "content": "Torre de vigilancia"
+    },
+    {
+      "number": 115,
+      "content": "Pasarela de madera"
+    },
+    {
+      "number": 116,
+      "content": "Panel informativo"
+    },
+    {
+      "number": 117,
+      "content": "Mapa de rutas"
+    },
+    {
+      "number": 118,
+      "content": "Senderista"
+    },
+    {
+      "number": 119,
+      "content": "Safari fotográfico"
+    },
+    {
+      "number": 120,
+      "content": "Prohibido hacer fuego"
     }
   ]
 }

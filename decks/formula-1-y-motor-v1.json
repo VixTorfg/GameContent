@@ -6,7 +6,7 @@
   "subtheme": "Formula 1 y motor",
   "description": "Motores al límite, adelantamientos imposibles y leyendas del asfalto: ponte el casco y haz que tu equipo cruce la meta antes que nadie.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#C8102E",
     "colorSecondary": "#1C1C1C",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Bandera a cuadros"
+    },
+    {
+      "number": 41,
+      "content": "Nigel Mansell"
+    },
+    {
+      "number": 42,
+      "content": "Nelson Piquet"
+    },
+    {
+      "number": 43,
+      "content": "James Hunt"
+    },
+    {
+      "number": 44,
+      "content": "Mika Häkkinen"
+    },
+    {
+      "number": 45,
+      "content": "Jenson Button"
+    },
+    {
+      "number": 46,
+      "content": "Nico Rosberg"
+    },
+    {
+      "number": 47,
+      "content": "Felipe Massa"
+    },
+    {
+      "number": 48,
+      "content": "Daniel Ricciardo"
+    },
+    {
+      "number": 49,
+      "content": "Charles Leclerc"
+    },
+    {
+      "number": 50,
+      "content": "Lando Norris"
+    },
+    {
+      "number": 51,
+      "content": "George Russell"
+    },
+    {
+      "number": 52,
+      "content": "Pedro de la Rosa"
+    },
+    {
+      "number": 53,
+      "content": "Sébastien Loeb"
+    },
+    {
+      "number": 54,
+      "content": "Dani Pedrosa"
+    },
+    {
+      "number": 55,
+      "content": "Jorge Martín"
+    },
+    {
+      "number": 56,
+      "content": "Pecco Bagnaia"
+    },
+    {
+      "number": 57,
+      "content": "Laia Sanz"
+    },
+    {
+      "number": 58,
+      "content": "Flavio Briatore"
+    },
+    {
+      "number": 59,
+      "content": "Adrian Newey"
+    },
+    {
+      "number": 60,
+      "content": "Toto Wolff"
+    },
+    {
+      "number": 61,
+      "content": "Antonio Lobato"
+    },
+    {
+      "number": 62,
+      "content": "Aston Martin"
+    },
+    {
+      "number": 63,
+      "content": "Alpine"
+    },
+    {
+      "number": 64,
+      "content": "Renault"
+    },
+    {
+      "number": 65,
+      "content": "Audi"
+    },
+    {
+      "number": 66,
+      "content": "Ducati"
+    },
+    {
+      "number": 67,
+      "content": "Yamaha"
+    },
+    {
+      "number": 68,
+      "content": "Honda"
+    },
+    {
+      "number": 69,
+      "content": "Porsche"
+    },
+    {
+      "number": 70,
+      "content": "Lamborghini"
+    },
+    {
+      "number": 71,
+      "content": "Pirelli"
+    },
+    {
+      "number": 72,
+      "content": "Circuito del Jarama"
+    },
+    {
+      "number": 73,
+      "content": "Circuito de Jerez"
+    },
+    {
+      "number": 74,
+      "content": "Indianápolis 500"
+    },
+    {
+      "number": 75,
+      "content": "NASCAR"
+    },
+    {
+      "number": 76,
+      "content": "Rally"
+    },
+    {
+      "number": 77,
+      "content": "Karting"
+    },
+    {
+      "number": 78,
+      "content": "Motocross"
+    },
+    {
+      "number": 79,
+      "content": "Pole position"
+    },
+    {
+      "number": 80,
+      "content": "Parrilla de salida"
+    },
+    {
+      "number": 81,
+      "content": "Semáforo"
+    },
+    {
+      "number": 82,
+      "content": "Vuelta rápida"
+    },
+    {
+      "number": 83,
+      "content": "Adelantamiento"
+    },
+    {
+      "number": 84,
+      "content": "Rebufo"
+    },
+    {
+      "number": 85,
+      "content": "DRS"
+    },
+    {
+      "number": 86,
+      "content": "Trompo"
+    },
+    {
+      "number": 87,
+      "content": "Accidente"
+    },
+    {
+      "number": 88,
+      "content": "Safety car"
+    },
+    {
+      "number": 89,
+      "content": "Bandera amarilla"
+    },
+    {
+      "number": 90,
+      "content": "Bandera roja"
+    },
+    {
+      "number": 91,
+      "content": "Bandera azul"
+    },
+    {
+      "number": 92,
+      "content": "Penalización"
+    },
+    {
+      "number": 93,
+      "content": "Podio"
+    },
+    {
+      "number": 94,
+      "content": "Champán"
+    },
+    {
+      "number": 95,
+      "content": "Trofeo"
+    },
+    {
+      "number": 96,
+      "content": "Mecánico"
+    },
+    {
+      "number": 97,
+      "content": "Ingeniero de pista"
+    },
+    {
+      "number": 98,
+      "content": "Radio del equipo"
+    },
+    {
+      "number": 99,
+      "content": "Pit lane"
+    },
+    {
+      "number": 100,
+      "content": "Chicane"
+    },
+    {
+      "number": 101,
+      "content": "Curva cerrada"
+    },
+    {
+      "number": 102,
+      "content": "Recta de meta"
+    },
+    {
+      "number": 103,
+      "content": "Grava"
+    },
+    {
+      "number": 104,
+      "content": "Barrera de neumáticos"
+    },
+    {
+      "number": 105,
+      "content": "Halo"
+    },
+    {
+      "number": 106,
+      "content": "Alerón delantero"
+    },
+    {
+      "number": 107,
+      "content": "Motor"
+    },
+    {
+      "number": 108,
+      "content": "Turbo"
+    },
+    {
+      "number": 109,
+      "content": "Caja de cambios"
+    },
+    {
+      "number": 110,
+      "content": "Combustible"
+    },
+    {
+      "number": 111,
+      "content": "Tubo de escape"
+    },
+    {
+      "number": 112,
+      "content": "Cronómetro"
+    },
+    {
+      "number": 113,
+      "content": "Simulador"
+    },
+    {
+      "number": 114,
+      "content": "Escudería"
+    },
+    {
+      "number": 115,
+      "content": "Campeón del mundo"
+    },
+    {
+      "number": 116,
+      "content": "Derrape"
+    },
+    {
+      "number": 117,
+      "content": "Pinchazo"
+    },
+    {
+      "number": 118,
+      "content": "Caballito"
+    },
+    {
+      "number": 119,
+      "content": "Rodilla al suelo"
+    },
+    {
+      "number": 120,
+      "content": "Moto"
     }
   ]
 }

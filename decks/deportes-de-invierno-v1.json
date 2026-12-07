@@ -6,7 +6,7 @@
   "subtheme": "Deportes de invierno",
   "description": "Pistas heladas, saltos imposibles y mucho frío: descifra el mundo de los deportes de invierno antes de que se te congelen las palabras.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1E5F9C",
     "colorSecondary": "#A8DAFF",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Telesquí"
+    },
+    {
+      "number": 41,
+      "content": "Eslalon"
+    },
+    {
+      "number": 42,
+      "content": "Eslalon gigante"
+    },
+    {
+      "number": 43,
+      "content": "Descenso"
+    },
+    {
+      "number": 44,
+      "content": "Supergigante"
+    },
+    {
+      "number": 45,
+      "content": "Snowboard cross"
+    },
+    {
+      "number": 46,
+      "content": "Halfpipe"
+    },
+    {
+      "number": 47,
+      "content": "Big air"
+    },
+    {
+      "number": 48,
+      "content": "Combinada nórdica"
+    },
+    {
+      "number": 49,
+      "content": "Short track"
+    },
+    {
+      "number": 50,
+      "content": "Danza sobre hielo"
+    },
+    {
+      "number": 51,
+      "content": "Patinaje en parejas"
+    },
+    {
+      "number": 52,
+      "content": "Esquí de travesía"
+    },
+    {
+      "number": 53,
+      "content": "Esquí fuera de pista"
+    },
+    {
+      "number": 54,
+      "content": "Heliesquí"
+    },
+    {
+      "number": 55,
+      "content": "Mushing"
+    },
+    {
+      "number": 56,
+      "content": "Escalada en hielo"
+    },
+    {
+      "number": 57,
+      "content": "Raquetas de nieve"
+    },
+    {
+      "number": 58,
+      "content": "Pesca en hielo"
+    },
+    {
+      "number": 59,
+      "content": "Motonieve"
+    },
+    {
+      "number": 60,
+      "content": "Paquito Fernández Ochoa"
+    },
+    {
+      "number": 61,
+      "content": "Queralt Castellet"
+    },
+    {
+      "number": 62,
+      "content": "Lucas Eguibar"
+    },
+    {
+      "number": 63,
+      "content": "Alberto Tomba"
+    },
+    {
+      "number": 64,
+      "content": "Hermann Maier"
+    },
+    {
+      "number": 65,
+      "content": "Mikaela Shiffrin"
+    },
+    {
+      "number": 66,
+      "content": "Chloe Kim"
+    },
+    {
+      "number": 67,
+      "content": "Yuzuru Hanyu"
+    },
+    {
+      "number": 68,
+      "content": "Wayne Gretzky"
+    },
+    {
+      "number": 69,
+      "content": "Tonya Harding"
+    },
+    {
+      "number": 70,
+      "content": "Sierra Nevada"
+    },
+    {
+      "number": 71,
+      "content": "Formigal"
+    },
+    {
+      "number": 72,
+      "content": "Cerler"
+    },
+    {
+      "number": 73,
+      "content": "La Molina"
+    },
+    {
+      "number": 74,
+      "content": "Navacerrada"
+    },
+    {
+      "number": 75,
+      "content": "Jaca"
+    },
+    {
+      "number": 76,
+      "content": "Andorra"
+    },
+    {
+      "number": 77,
+      "content": "Alpes"
+    },
+    {
+      "number": 78,
+      "content": "Pirineos"
+    },
+    {
+      "number": 79,
+      "content": "Aspen"
+    },
+    {
+      "number": 80,
+      "content": "Sochi"
+    },
+    {
+      "number": 81,
+      "content": "Milán-Cortina 2026"
+    },
+    {
+      "number": 82,
+      "content": "Laponia"
+    },
+    {
+      "number": 83,
+      "content": "NHL"
+    },
+    {
+      "number": 84,
+      "content": "Pista verde"
+    },
+    {
+      "number": 85,
+      "content": "Pista roja"
+    },
+    {
+      "number": 86,
+      "content": "Pista negra"
+    },
+    {
+      "number": 87,
+      "content": "Forfait"
+    },
+    {
+      "number": 88,
+      "content": "Cañón de nieve"
+    },
+    {
+      "number": 89,
+      "content": "Máquina pisapistas"
+    },
+    {
+      "number": 90,
+      "content": "Nieve polvo"
+    },
+    {
+      "number": 91,
+      "content": "Placa de hielo"
+    },
+    {
+      "number": 92,
+      "content": "Alud"
+    },
+    {
+      "number": 93,
+      "content": "Cuña"
+    },
+    {
+      "number": 94,
+      "content": "Monitor de esquí"
+    },
+    {
+      "number": 95,
+      "content": "Culetazo"
+    },
+    {
+      "number": 96,
+      "content": "Pierna escayolada"
+    },
+    {
+      "number": 97,
+      "content": "Après-ski"
+    },
+    {
+      "number": 98,
+      "content": "Chocolate caliente"
+    },
+    {
+      "number": 99,
+      "content": "Refugio"
+    },
+    {
+      "number": 100,
+      "content": "Chimenea"
+    },
+    {
+      "number": 101,
+      "content": "Mono de esquí"
+    },
+    {
+      "number": 102,
+      "content": "Guantes de nieve"
+    },
+    {
+      "number": 103,
+      "content": "Pasamontañas"
+    },
+    {
+      "number": 104,
+      "content": "Crema protectora"
+    },
+    {
+      "number": 105,
+      "content": "Marca de las gafas"
+    },
+    {
+      "number": 106,
+      "content": "Cadenas para el coche"
+    },
+    {
+      "number": 107,
+      "content": "Pista de hielo"
+    },
+    {
+      "number": 108,
+      "content": "Triple axel"
+    },
+    {
+      "number": 109,
+      "content": "Pirueta"
+    },
+    {
+      "number": 110,
+      "content": "Portería de hockey"
+    },
+    {
+      "number": 111,
+      "content": "Pelea en el hockey"
+    },
+    {
+      "number": 112,
+      "content": "Zamboni"
+    },
+    {
+      "number": 113,
+      "content": "Banderines de eslalon"
+    },
+    {
+      "number": 114,
+      "content": "Trampolín de saltos"
+    },
+    {
+      "number": 115,
+      "content": "Medalla de oro"
+    },
+    {
+      "number": 116,
+      "content": "Perro husky"
+    },
+    {
+      "number": 117,
+      "content": "Muñeco de nieve"
+    },
+    {
+      "number": 118,
+      "content": "Guerra de bolas"
+    },
+    {
+      "number": 119,
+      "content": "Iglú"
+    },
+    {
+      "number": 120,
+      "content": "Carámbano"
     }
   ]
 }

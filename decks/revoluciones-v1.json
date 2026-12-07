@@ -6,7 +6,7 @@
   "subtheme": "Revoluciones",
   "description": "Barricadas, pancartas y cabezas coronadas rodando: sube al escenario de las revoluciones que cambiaron el mundo y haz que tu equipo lo adivine.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 100,
   "aesthetics": {
     "colorPrimary": "#B3202C",
     "colorSecondary": "#F2D3A0",
@@ -173,6 +173,246 @@
     {
       "number": 40,
       "content": "Emiliano Zapata"
+    },
+    {
+      "number": 41,
+      "content": "Voltaire"
+    },
+    {
+      "number": 42,
+      "content": "Rousseau"
+    },
+    {
+      "number": 43,
+      "content": "Danton"
+    },
+    {
+      "number": 44,
+      "content": "La Libertad guiando al pueblo"
+    },
+    {
+      "number": 45,
+      "content": "Escarapela tricolor"
+    },
+    {
+      "number": 46,
+      "content": "El Terror"
+    },
+    {
+      "number": 47,
+      "content": "Versalles"
+    },
+    {
+      "number": 48,
+      "content": "Que coman pasteles"
+    },
+    {
+      "number": 49,
+      "content": "Benjamin Franklin"
+    },
+    {
+      "number": 50,
+      "content": "Thomas Jefferson"
+    },
+    {
+      "number": 51,
+      "content": "Casacas rojas"
+    },
+    {
+      "number": 52,
+      "content": "Estatua de la Libertad"
+    },
+    {
+      "number": 53,
+      "content": "Simón Bolívar"
+    },
+    {
+      "number": 54,
+      "content": "José de San Martín"
+    },
+    {
+      "number": 55,
+      "content": "Miguel Hidalgo"
+    },
+    {
+      "number": 56,
+      "content": "Grito de Dolores"
+    },
+    {
+      "number": 57,
+      "content": "Revolución de los Claveles"
+    },
+    {
+      "number": 58,
+      "content": "Primavera de Praga"
+    },
+    {
+      "number": 59,
+      "content": "Mayo del 68"
+    },
+    {
+      "number": 60,
+      "content": "Primavera Árabe"
+    },
+    {
+      "number": 61,
+      "content": "Caída del Muro de Berlín"
+    },
+    {
+      "number": 62,
+      "content": "Revolución cultural china"
+    },
+    {
+      "number": 63,
+      "content": "Mao Zedong"
+    },
+    {
+      "number": 64,
+      "content": "Gandhi"
+    },
+    {
+      "number": 65,
+      "content": "Marcha de la Sal"
+    },
+    {
+      "number": 66,
+      "content": "Nelson Mandela"
+    },
+    {
+      "number": 67,
+      "content": "Martin Luther King"
+    },
+    {
+      "number": 68,
+      "content": "Rosa Parks"
+    },
+    {
+      "number": 69,
+      "content": "Sufragistas"
+    },
+    {
+      "number": 70,
+      "content": "Revolución digital"
+    },
+    {
+      "number": 71,
+      "content": "James Watt"
+    },
+    {
+      "number": 72,
+      "content": "Carbón"
+    },
+    {
+      "number": 73,
+      "content": "Ferrocarril"
+    },
+    {
+      "number": 74,
+      "content": "Fábrica"
+    },
+    {
+      "number": 75,
+      "content": "Obrero"
+    },
+    {
+      "number": 76,
+      "content": "Cadena de montaje"
+    },
+    {
+      "number": 77,
+      "content": "Electricidad"
+    },
+    {
+      "number": 78,
+      "content": "Bombilla"
+    },
+    {
+      "number": 79,
+      "content": "Imprenta"
+    },
+    {
+      "number": 80,
+      "content": "Internet"
+    },
+    {
+      "number": 81,
+      "content": "Barricada"
+    },
+    {
+      "number": 82,
+      "content": "Pancarta"
+    },
+    {
+      "number": 83,
+      "content": "Manifestación"
+    },
+    {
+      "number": 84,
+      "content": "Megáfono"
+    },
+    {
+      "number": 85,
+      "content": "Puño en alto"
+    },
+    {
+      "number": 86,
+      "content": "Bandera roja"
+    },
+    {
+      "number": 87,
+      "content": "Golpe de Estado"
+    },
+    {
+      "number": 88,
+      "content": "Dictador"
+    },
+    {
+      "number": 89,
+      "content": "Monarquía"
+    },
+    {
+      "number": 90,
+      "content": "República"
+    },
+    {
+      "number": 91,
+      "content": "Constitución"
+    },
+    {
+      "number": 92,
+      "content": "Exilio"
+    },
+    {
+      "number": 93,
+      "content": "Asamblea"
+    },
+    {
+      "number": 94,
+      "content": "Voto femenino"
+    },
+    {
+      "number": 95,
+      "content": "Guerrilla"
+    },
+    {
+      "number": 96,
+      "content": "Boina con estrella"
+    },
+    {
+      "number": 97,
+      "content": "Puro habano"
+    },
+    {
+      "number": 98,
+      "content": "Sombrero charro"
+    },
+    {
+      "number": 99,
+      "content": "Discurso en el balcón"
+    },
+    {
+      "number": 100,
+      "content": "Esclavitud abolida"
     }
   ]
 }

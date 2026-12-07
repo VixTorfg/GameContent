@@ -6,7 +6,7 @@
   "subtheme": "Pop internacional",
   "description": "Estrellas, himnos y coreografías que todo el mundo ha cantado alguna vez: sube al escenario y haz que tu equipo lo adivine antes de que acabe la canción.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#E91E8C",
     "colorSecondary": "#2B1A4A",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "BTS"
+    },
+    {
+      "number": 41,
+      "content": "Mariah Carey"
+    },
+    {
+      "number": 42,
+      "content": "Celine Dion"
+    },
+    {
+      "number": 43,
+      "content": "Christina Aguilera"
+    },
+    {
+      "number": 44,
+      "content": "Justin Timberlake"
+    },
+    {
+      "number": 45,
+      "content": "Robbie Williams"
+    },
+    {
+      "number": 46,
+      "content": "Cyndi Lauper"
+    },
+    {
+      "number": 47,
+      "content": "Selena Gomez"
+    },
+    {
+      "number": 48,
+      "content": "Olivia Rodrigo"
+    },
+    {
+      "number": 49,
+      "content": "Sabrina Carpenter"
+    },
+    {
+      "number": 50,
+      "content": "Shawn Mendes"
+    },
+    {
+      "number": 51,
+      "content": "Sia"
+    },
+    {
+      "number": 52,
+      "content": "Sam Smith"
+    },
+    {
+      "number": 53,
+      "content": "Pink"
+    },
+    {
+      "number": 54,
+      "content": "Alicia Keys"
+    },
+    {
+      "number": 55,
+      "content": "Ricky Martin"
+    },
+    {
+      "number": 56,
+      "content": "Enrique Iglesias"
+    },
+    {
+      "number": 57,
+      "content": "Camila Cabello"
+    },
+    {
+      "number": 58,
+      "content": "Frank Sinatra"
+    },
+    {
+      "number": 59,
+      "content": "Queen"
+    },
+    {
+      "number": 60,
+      "content": "NSYNC"
+    },
+    {
+      "number": 61,
+      "content": "Jonas Brothers"
+    },
+    {
+      "number": 62,
+      "content": "Destiny's Child"
+    },
+    {
+      "number": 63,
+      "content": "The Black Eyed Peas"
+    },
+    {
+      "number": 64,
+      "content": "Maroon 5"
+    },
+    {
+      "number": 65,
+      "content": "Imagine Dragons"
+    },
+    {
+      "number": 66,
+      "content": "Blackpink"
+    },
+    {
+      "number": 67,
+      "content": "U2"
+    },
+    {
+      "number": 68,
+      "content": "The Rolling Stones"
+    },
+    {
+      "number": 69,
+      "content": "Boney M."
+    },
+    {
+      "number": 70,
+      "content": "Village People"
+    },
+    {
+      "number": 71,
+      "content": "Aqua"
+    },
+    {
+      "number": 72,
+      "content": "Las Ketchup"
+    },
+    {
+      "number": 73,
+      "content": "Thriller"
+    },
+    {
+      "number": 74,
+      "content": "Like a Virgin"
+    },
+    {
+      "number": 75,
+      "content": "Bohemian Rhapsody"
+    },
+    {
+      "number": 76,
+      "content": "Imagine"
+    },
+    {
+      "number": 77,
+      "content": "Dancing Queen"
+    },
+    {
+      "number": 78,
+      "content": "Wannabe"
+    },
+    {
+      "number": 79,
+      "content": "Baby One More Time"
+    },
+    {
+      "number": 80,
+      "content": "Single Ladies"
+    },
+    {
+      "number": 81,
+      "content": "Waka Waka"
+    },
+    {
+      "number": 82,
+      "content": "Despacito"
+    },
+    {
+      "number": 83,
+      "content": "Gangnam Style"
+    },
+    {
+      "number": 84,
+      "content": "Barbie Girl"
+    },
+    {
+      "number": 85,
+      "content": "YMCA"
+    },
+    {
+      "number": 86,
+      "content": "Macarena"
+    },
+    {
+      "number": 87,
+      "content": "Let It Go"
+    },
+    {
+      "number": 88,
+      "content": "Shape of You"
+    },
+    {
+      "number": 89,
+      "content": "Happy"
+    },
+    {
+      "number": 90,
+      "content": "All I Want for Christmas Is You"
+    },
+    {
+      "number": 91,
+      "content": "I Will Always Love You"
+    },
+    {
+      "number": 92,
+      "content": "Aserejé"
+    },
+    {
+      "number": 93,
+      "content": "Concierto"
+    },
+    {
+      "number": 94,
+      "content": "Gira mundial"
+    },
+    {
+      "number": 95,
+      "content": "Escenario"
+    },
+    {
+      "number": 96,
+      "content": "Micrófono"
+    },
+    {
+      "number": 97,
+      "content": "Coreografía"
+    },
+    {
+      "number": 98,
+      "content": "Bailarines"
+    },
+    {
+      "number": 99,
+      "content": "Videoclip"
+    },
+    {
+      "number": 100,
+      "content": "Estribillo"
+    },
+    {
+      "number": 101,
+      "content": "Disco de oro"
+    },
+    {
+      "number": 102,
+      "content": "Premio Grammy"
+    },
+    {
+      "number": 103,
+      "content": "Número uno"
+    },
+    {
+      "number": 104,
+      "content": "Fan"
+    },
+    {
+      "number": 105,
+      "content": "Club de fans"
+    },
+    {
+      "number": 106,
+      "content": "Póster"
+    },
+    {
+      "number": 107,
+      "content": "Autógrafo"
+    },
+    {
+      "number": 108,
+      "content": "Entrada agotada"
+    },
+    {
+      "number": 109,
+      "content": "Playback"
+    },
+    {
+      "number": 110,
+      "content": "Karaoke"
+    },
+    {
+      "number": 111,
+      "content": "Gallo al cantar"
+    },
+    {
+      "number": 112,
+      "content": "Moonwalk"
+    },
+    {
+      "number": 113,
+      "content": "Guante de lentejuelas"
+    },
+    {
+      "number": 114,
+      "content": "Disco de vinilo"
+    },
+    {
+      "number": 115,
+      "content": "Lista de reproducción"
+    },
+    {
+      "number": 116,
+      "content": "Spotify"
+    },
+    {
+      "number": 117,
+      "content": "Eurovisión"
+    },
+    {
+      "number": 118,
+      "content": "Boy band"
+    },
+    {
+      "number": 119,
+      "content": "Canción del verano"
+    },
+    {
+      "number": 120,
+      "content": "Luces del móvil"
     }
   ]
 }

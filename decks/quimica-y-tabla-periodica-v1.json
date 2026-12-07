@@ -6,7 +6,7 @@
   "subtheme": "Química y tabla periódica",
   "description": "Del átomo al matraz: elementos, reacciones y cacharros de laboratorio para describir, resumir en una palabra y acabar haciendo mímica de una explosión.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#0E5C63",
     "colorSecondary": "#F2B541",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Uranio"
+    },
+    {
+      "number": 41,
+      "content": "Litio"
+    },
+    {
+      "number": 42,
+      "content": "Flúor"
+    },
+    {
+      "number": 43,
+      "content": "Silicio"
+    },
+    {
+      "number": 44,
+      "content": "Fósforo"
+    },
+    {
+      "number": 45,
+      "content": "Argón"
+    },
+    {
+      "number": 46,
+      "content": "Titanio"
+    },
+    {
+      "number": 47,
+      "content": "Cromo"
+    },
+    {
+      "number": 48,
+      "content": "Cobalto"
+    },
+    {
+      "number": 49,
+      "content": "Níquel"
+    },
+    {
+      "number": 50,
+      "content": "Arsénico"
+    },
+    {
+      "number": 51,
+      "content": "Estaño"
+    },
+    {
+      "number": 52,
+      "content": "Wolframio"
+    },
+    {
+      "number": 53,
+      "content": "Platino"
+    },
+    {
+      "number": 54,
+      "content": "Mercurio"
+    },
+    {
+      "number": 55,
+      "content": "Radio"
+    },
+    {
+      "number": 56,
+      "content": "Polonio"
+    },
+    {
+      "number": 57,
+      "content": "Plutonio"
+    },
+    {
+      "number": 58,
+      "content": "Agua"
+    },
+    {
+      "number": 59,
+      "content": "Sal común"
+    },
+    {
+      "number": 60,
+      "content": "Azúcar"
+    },
+    {
+      "number": 61,
+      "content": "Alcohol"
+    },
+    {
+      "number": 62,
+      "content": "Amoniaco"
+    },
+    {
+      "number": 63,
+      "content": "Lejía"
+    },
+    {
+      "number": 64,
+      "content": "Vinagre"
+    },
+    {
+      "number": 65,
+      "content": "Bicarbonato"
+    },
+    {
+      "number": 66,
+      "content": "Dióxido de carbono"
+    },
+    {
+      "number": 67,
+      "content": "Ozono"
+    },
+    {
+      "number": 68,
+      "content": "Metano"
+    },
+    {
+      "number": 69,
+      "content": "Butano"
+    },
+    {
+      "number": 70,
+      "content": "Agua oxigenada"
+    },
+    {
+      "number": 71,
+      "content": "Ácido sulfúrico"
+    },
+    {
+      "number": 72,
+      "content": "Nitroglicerina"
+    },
+    {
+      "number": 73,
+      "content": "Pólvora"
+    },
+    {
+      "number": 74,
+      "content": "Cal"
+    },
+    {
+      "number": 75,
+      "content": "Yeso"
+    },
+    {
+      "number": 76,
+      "content": "Vidrio"
+    },
+    {
+      "number": 77,
+      "content": "Plástico"
+    },
+    {
+      "number": 78,
+      "content": "Petróleo"
+    },
+    {
+      "number": 79,
+      "content": "Acero"
+    },
+    {
+      "number": 80,
+      "content": "Bronce"
+    },
+    {
+      "number": 81,
+      "content": "Diamante"
+    },
+    {
+      "number": 82,
+      "content": "Grafito"
+    },
+    {
+      "number": 83,
+      "content": "Matraz"
+    },
+    {
+      "number": 84,
+      "content": "Tubo de ensayo"
+    },
+    {
+      "number": 85,
+      "content": "Probeta"
+    },
+    {
+      "number": 86,
+      "content": "Pipeta"
+    },
+    {
+      "number": 87,
+      "content": "Vaso de precipitados"
+    },
+    {
+      "number": 88,
+      "content": "Mechero Bunsen"
+    },
+    {
+      "number": 89,
+      "content": "Embudo"
+    },
+    {
+      "number": 90,
+      "content": "Mortero"
+    },
+    {
+      "number": 91,
+      "content": "Microscopio"
+    },
+    {
+      "number": 92,
+      "content": "Balanza"
+    },
+    {
+      "number": 93,
+      "content": "Gafas de protección"
+    },
+    {
+      "number": 94,
+      "content": "Bata de laboratorio"
+    },
+    {
+      "number": 95,
+      "content": "Laboratorio"
+    },
+    {
+      "number": 96,
+      "content": "Sólido"
+    },
+    {
+      "number": 97,
+      "content": "Líquido"
+    },
+    {
+      "number": 98,
+      "content": "Gas"
+    },
+    {
+      "number": 99,
+      "content": "Plasma"
+    },
+    {
+      "number": 100,
+      "content": "Fusión"
+    },
+    {
+      "number": 101,
+      "content": "Congelación"
+    },
+    {
+      "number": 102,
+      "content": "Evaporación"
+    },
+    {
+      "number": 103,
+      "content": "Condensación"
+    },
+    {
+      "number": 104,
+      "content": "Ebullición"
+    },
+    {
+      "number": 105,
+      "content": "Filtración"
+    },
+    {
+      "number": 106,
+      "content": "Disolución"
+    },
+    {
+      "number": 107,
+      "content": "Mezcla"
+    },
+    {
+      "number": 108,
+      "content": "Cristalización"
+    },
+    {
+      "number": 109,
+      "content": "Fermentación"
+    },
+    {
+      "number": 110,
+      "content": "Electrólisis"
+    },
+    {
+      "number": 111,
+      "content": "Catalizador"
+    },
+    {
+      "number": 112,
+      "content": "Radiactividad"
+    },
+    {
+      "number": 113,
+      "content": "Corrosión"
+    },
+    {
+      "number": 114,
+      "content": "Burbujas"
+    },
+    {
+      "number": 115,
+      "content": "Humo"
+    },
+    {
+      "number": 116,
+      "content": "Veneno"
+    },
+    {
+      "number": 117,
+      "content": "Fórmula"
+    },
+    {
+      "number": 118,
+      "content": "Mendeléyev"
+    },
+    {
+      "number": 119,
+      "content": "Alquimista"
+    },
+    {
+      "number": 120,
+      "content": "Piedra filosofal"
     }
   ]
 }

@@ -6,7 +6,7 @@
   "subtheme": "Fútbol americano y béisbol",
   "description": "Cascos, bates y touchdowns: los dos grandes deportes de Estados Unidos aterrizan en tu salón. ¿Sabrás explicar un ponche sin decir \"béisbol\"?",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#14532D",
     "colorSecondary": "#B45309",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Jardinero"
+    },
+    {
+      "number": 41,
+      "content": "Corredor"
+    },
+    {
+      "number": 42,
+      "content": "Receptor abierto"
+    },
+    {
+      "number": 43,
+      "content": "Línea ofensiva"
+    },
+    {
+      "number": 44,
+      "content": "Linebacker"
+    },
+    {
+      "number": 45,
+      "content": "Safety"
+    },
+    {
+      "number": 46,
+      "content": "Pateador"
+    },
+    {
+      "number": 47,
+      "content": "Entrenador en jefe"
+    },
+    {
+      "number": 48,
+      "content": "Draft de la NFL"
+    },
+    {
+      "number": 49,
+      "content": "Pase Hail Mary"
+    },
+    {
+      "number": 50,
+      "content": "Captura al quarterback"
+    },
+    {
+      "number": 51,
+      "content": "Punto extra"
+    },
+    {
+      "number": 52,
+      "content": "Conversión de dos puntos"
+    },
+    {
+      "number": 53,
+      "content": "Despeje"
+    },
+    {
+      "number": 54,
+      "content": "Huddle"
+    },
+    {
+      "number": 55,
+      "content": "Snap"
+    },
+    {
+      "number": 56,
+      "content": "Spike del balón"
+    },
+    {
+      "number": 57,
+      "content": "Baile de celebración"
+    },
+    {
+      "number": 58,
+      "content": "Palos de gol"
+    },
+    {
+      "number": 59,
+      "content": "Pintura bajo los ojos"
+    },
+    {
+      "number": 60,
+      "content": "Camiseta con número"
+    },
+    {
+      "number": 61,
+      "content": "Ducha de Gatorade"
+    },
+    {
+      "number": 62,
+      "content": "Anillo de campeón"
+    },
+    {
+      "number": 63,
+      "content": "Salón de la Fama"
+    },
+    {
+      "number": 64,
+      "content": "Playoffs"
+    },
+    {
+      "number": 65,
+      "content": "Prórroga"
+    },
+    {
+      "number": 66,
+      "content": "Tiempo muerto"
+    },
+    {
+      "number": 67,
+      "content": "Fiesta de aparcamiento"
+    },
+    {
+      "number": 68,
+      "content": "Dedo de gomaespuma"
+    },
+    {
+      "number": 69,
+      "content": "Peyton Manning"
+    },
+    {
+      "number": 70,
+      "content": "Jerry Rice"
+    },
+    {
+      "number": 71,
+      "content": "Travis Kelce"
+    },
+    {
+      "number": 72,
+      "content": "Aaron Rodgers"
+    },
+    {
+      "number": 73,
+      "content": "New England Patriots"
+    },
+    {
+      "number": 74,
+      "content": "Kansas City Chiefs"
+    },
+    {
+      "number": 75,
+      "content": "San Francisco 49ers"
+    },
+    {
+      "number": 76,
+      "content": "Pittsburgh Steelers"
+    },
+    {
+      "number": 77,
+      "content": "Miami Dolphins"
+    },
+    {
+      "number": 78,
+      "content": "Philadelphia Eagles"
+    },
+    {
+      "number": 79,
+      "content": "Chicago Bears"
+    },
+    {
+      "number": 80,
+      "content": "Las Vegas Raiders"
+    },
+    {
+      "number": 81,
+      "content": "Home run"
+    },
+    {
+      "number": 82,
+      "content": "Strike"
+    },
+    {
+      "number": 83,
+      "content": "Bola"
+    },
+    {
+      "number": 84,
+      "content": "Ponche"
+    },
+    {
+      "number": 85,
+      "content": "Base por bolas"
+    },
+    {
+      "number": 86,
+      "content": "Robo de base"
+    },
+    {
+      "number": 87,
+      "content": "Deslizarse en la base"
+    },
+    {
+      "number": 88,
+      "content": "Primera base"
+    },
+    {
+      "number": 89,
+      "content": "Segunda base"
+    },
+    {
+      "number": 90,
+      "content": "Tercera base"
+    },
+    {
+      "number": 91,
+      "content": "Home"
+    },
+    {
+      "number": 92,
+      "content": "Montículo"
+    },
+    {
+      "number": 93,
+      "content": "Diamante"
+    },
+    {
+      "number": 94,
+      "content": "Campo corto"
+    },
+    {
+      "number": 95,
+      "content": "Entrada"
+    },
+    {
+      "number": 96,
+      "content": "Out"
+    },
+    {
+      "number": 97,
+      "content": "Doble play"
+    },
+    {
+      "number": 98,
+      "content": "Grand slam"
+    },
+    {
+      "number": 99,
+      "content": "Toque de bola"
+    },
+    {
+      "number": 100,
+      "content": "Bola curva"
+    },
+    {
+      "number": 101,
+      "content": "Bola rápida"
+    },
+    {
+      "number": 102,
+      "content": "Escupir pipas"
+    },
+    {
+      "number": 103,
+      "content": "Chicle"
+    },
+    {
+      "number": 104,
+      "content": "Perrito caliente"
+    },
+    {
+      "number": 105,
+      "content": "Cromos de béisbol"
+    },
+    {
+      "number": 106,
+      "content": "Cazar la pelota en la grada"
+    },
+    {
+      "number": 107,
+      "content": "Sóftbol"
+    },
+    {
+      "number": 108,
+      "content": "Pelea de banquillos"
+    },
+    {
+      "number": 109,
+      "content": "Mascota del equipo"
+    },
+    {
+      "number": 110,
+      "content": "Babe Ruth"
+    },
+    {
+      "number": 111,
+      "content": "Joe DiMaggio"
+    },
+    {
+      "number": 112,
+      "content": "Jackie Robinson"
+    },
+    {
+      "number": 113,
+      "content": "Shohei Ohtani"
+    },
+    {
+      "number": 114,
+      "content": "Derek Jeter"
+    },
+    {
+      "number": 115,
+      "content": "New York Yankees"
+    },
+    {
+      "number": 116,
+      "content": "Boston Red Sox"
+    },
+    {
+      "number": 117,
+      "content": "Los Angeles Dodgers"
+    },
+    {
+      "number": 118,
+      "content": "Chicago Cubs"
+    },
+    {
+      "number": 119,
+      "content": "Séptima entrada"
+    },
+    {
+      "number": 120,
+      "content": "Marcador"
     }
   ]
 }

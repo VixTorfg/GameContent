@@ -6,7 +6,7 @@
   "subtheme": "Planetas y sistema solar",
   "description": "Despega hacia lo desconocido: astronautas, misiones legendarias y fenómenos del cosmos que tendrás que explicar, resumir en una palabra y hasta hacer con mímica.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1B1F3B",
     "colorSecondary": "#F2A93B",
@@ -16,123 +16,123 @@
   "cards": [
     {
       "number": 1,
-      "content": "Astronauta"
+      "content": "Planeta"
     },
     {
       "number": 2,
-      "content": "Traje espacial"
+      "content": "Lluvia de estrellas"
     },
     {
       "number": 3,
-      "content": "Casco espacial"
+      "content": "Cuarto menguante"
     },
     {
       "number": 4,
-      "content": "Estación espacial"
+      "content": "Fases de la Luna"
     },
     {
       "number": 5,
-      "content": "Transbordador espacial"
+      "content": "Eclipse total"
     },
     {
       "number": 6,
-      "content": "Cápsula espacial"
+      "content": "Penumbra"
     },
     {
       "number": 7,
-      "content": "Satélite artificial"
+      "content": "Deimos"
     },
     {
       "number": 8,
-      "content": "Sonda espacial"
+      "content": "Oberón"
     },
     {
       "number": 9,
-      "content": "Rover marciano"
+      "content": "Titania"
     },
     {
       "number": 10,
-      "content": "Alunizaje"
+      "content": "Vesta"
     },
     {
       "number": 11,
-      "content": "Paseo espacial"
+      "content": "Eris"
     },
     {
       "number": 12,
-      "content": "Cuenta atrás"
+      "content": "Meteoroide"
     },
     {
       "number": 13,
-      "content": "Despegue"
+      "content": "Bola de fuego"
     },
     {
       "number": 14,
-      "content": "Control de misión"
+      "content": "Lucero del alba"
     },
     {
       "number": 15,
-      "content": "NASA"
+      "content": "Amanecer"
     },
     {
       "number": 16,
-      "content": "Apolo 11"
+      "content": "Atardecer"
     },
     {
       "number": 17,
-      "content": "Sputnik"
+      "content": "Mediodía"
     },
     {
       "number": 18,
-      "content": "Laika"
+      "content": "Medianoche"
     },
     {
       "number": 19,
-      "content": "Neil Armstrong"
+      "content": "Sol de medianoche"
     },
     {
       "number": 20,
-      "content": "Yuri Gagarin"
+      "content": "Hemisferio"
     },
     {
       "number": 21,
-      "content": "Galileo Galilei"
+      "content": "Polo Sur"
     },
     {
       "number": 22,
-      "content": "Nicolás Copérnico"
+      "content": "Trópico"
     },
     {
       "number": 23,
-      "content": "Isaac Newton"
+      "content": "Meridiano"
     },
     {
       "number": 24,
-      "content": "Bandera en la Luna"
+      "content": "Zona horaria"
     },
     {
       "number": 25,
-      "content": "Comida de astronauta"
+      "content": "Núcleo terrestre"
     },
     {
       "number": 26,
-      "content": "Turismo espacial"
+      "content": "Manto terrestre"
     },
     {
       "number": 27,
-      "content": "Basura espacial"
+      "content": "Corteza terrestre"
     },
     {
       "number": 28,
-      "content": "Extraterrestre"
+      "content": "Campo magnético"
     },
     {
       "number": 29,
-      "content": "Platillo volante"
+      "content": "Brújula"
     },
     {
       "number": 30,
-      "content": "Ovni"
+      "content": "Océano"
     },
     {
       "number": 31,
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Capa de ozono"
+    },
+    {
+      "number": 41,
+      "content": "Sol"
+    },
+    {
+      "number": 42,
+      "content": "Mercurio"
+    },
+    {
+      "number": 43,
+      "content": "Venus"
+    },
+    {
+      "number": 44,
+      "content": "Tierra"
+    },
+    {
+      "number": 45,
+      "content": "Marte"
+    },
+    {
+      "number": 46,
+      "content": "Júpiter"
+    },
+    {
+      "number": 47,
+      "content": "Saturno"
+    },
+    {
+      "number": 48,
+      "content": "Urano"
+    },
+    {
+      "number": 49,
+      "content": "Neptuno"
+    },
+    {
+      "number": 50,
+      "content": "Plutón"
+    },
+    {
+      "number": 51,
+      "content": "Ceres"
+    },
+    {
+      "number": 52,
+      "content": "Luna"
+    },
+    {
+      "number": 53,
+      "content": "Fobos"
+    },
+    {
+      "number": 54,
+      "content": "Ío"
+    },
+    {
+      "number": 55,
+      "content": "Europa"
+    },
+    {
+      "number": 56,
+      "content": "Ganímedes"
+    },
+    {
+      "number": 57,
+      "content": "Calisto"
+    },
+    {
+      "number": 58,
+      "content": "Titán"
+    },
+    {
+      "number": 59,
+      "content": "Encélado"
+    },
+    {
+      "number": 60,
+      "content": "Tritón"
+    },
+    {
+      "number": 61,
+      "content": "Caronte"
+    },
+    {
+      "number": 62,
+      "content": "Sistema solar"
+    },
+    {
+      "number": 63,
+      "content": "Planeta enano"
+    },
+    {
+      "number": 64,
+      "content": "Planeta rocoso"
+    },
+    {
+      "number": 65,
+      "content": "Gigante gaseoso"
+    },
+    {
+      "number": 66,
+      "content": "Satélite natural"
+    },
+    {
+      "number": 67,
+      "content": "Anillos de Saturno"
+    },
+    {
+      "number": 68,
+      "content": "Gran Mancha Roja"
+    },
+    {
+      "number": 69,
+      "content": "Estratosfera"
+    },
+    {
+      "number": 70,
+      "content": "Cinturón de asteroides"
+    },
+    {
+      "number": 71,
+      "content": "Cinturón de Kuiper"
+    },
+    {
+      "number": 72,
+      "content": "Nube de Oort"
+    },
+    {
+      "number": 73,
+      "content": "Asteroide"
+    },
+    {
+      "number": 74,
+      "content": "Cometa"
+    },
+    {
+      "number": 75,
+      "content": "Cola del cometa"
+    },
+    {
+      "number": 76,
+      "content": "Cometa Halley"
+    },
+    {
+      "number": 77,
+      "content": "Meteorito"
+    },
+    {
+      "number": 78,
+      "content": "Estrella fugaz"
+    },
+    {
+      "number": 79,
+      "content": "Cráter"
+    },
+    {
+      "number": 80,
+      "content": "Mar de la Tranquilidad"
+    },
+    {
+      "number": 81,
+      "content": "Cara oculta de la Luna"
+    },
+    {
+      "number": 82,
+      "content": "Monte Olimpo"
+    },
+    {
+      "number": 83,
+      "content": "Agua en Marte"
+    },
+    {
+      "number": 84,
+      "content": "Continente"
+    },
+    {
+      "number": 85,
+      "content": "Corona solar"
+    },
+    {
+      "number": 86,
+      "content": "Mancha solar"
+    },
+    {
+      "number": 87,
+      "content": "Llamarada solar"
+    },
+    {
+      "number": 88,
+      "content": "Viento solar"
+    },
+    {
+      "number": 89,
+      "content": "Aurora polar"
+    },
+    {
+      "number": 90,
+      "content": "Eclipse solar"
+    },
+    {
+      "number": 91,
+      "content": "Luna llena"
+    },
+    {
+      "number": 92,
+      "content": "Cuarto creciente"
+    },
+    {
+      "number": 93,
+      "content": "Superluna"
+    },
+    {
+      "number": 94,
+      "content": "Luna de sangre"
+    },
+    {
+      "number": 95,
+      "content": "Órbita"
+    },
+    {
+      "number": 96,
+      "content": "Rotación"
+    },
+    {
+      "number": 97,
+      "content": "Traslación"
+    },
+    {
+      "number": 98,
+      "content": "Gravedad"
+    },
+    {
+      "number": 99,
+      "content": "Makemake"
+    },
+    {
+      "number": 100,
+      "content": "Año bisiesto"
+    },
+    {
+      "number": 101,
+      "content": "Día y noche"
+    },
+    {
+      "number": 102,
+      "content": "Ecuador"
+    },
+    {
+      "number": 103,
+      "content": "Polo Norte"
+    },
+    {
+      "number": 104,
+      "content": "Efecto invernadero"
+    },
+    {
+      "number": 105,
+      "content": "Volcán"
+    },
+    {
+      "number": 106,
+      "content": "Terremoto"
+    },
+    {
+      "number": 107,
+      "content": "Arcoíris"
+    },
+    {
+      "number": 108,
+      "content": "Primavera"
+    },
+    {
+      "number": 109,
+      "content": "Verano"
+    },
+    {
+      "number": 110,
+      "content": "Otoño"
+    },
+    {
+      "number": 111,
+      "content": "Invierno"
+    },
+    {
+      "number": 112,
+      "content": "Calendario"
+    },
+    {
+      "number": 113,
+      "content": "Luz solar"
+    },
+    {
+      "number": 114,
+      "content": "Calentamiento global"
+    },
+    {
+      "number": 115,
+      "content": "Casquete polar"
+    },
+    {
+      "number": 116,
+      "content": "Tormenta de arena"
+    },
+    {
+      "number": 117,
+      "content": "Extinción de los dinosaurios"
+    },
+    {
+      "number": 118,
+      "content": "Miranda"
+    },
+    {
+      "number": 119,
+      "content": "Haumea"
+    },
+    {
+      "number": 120,
+      "content": "Paralelo"
     }
   ]
 }

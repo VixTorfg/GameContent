@@ -6,7 +6,7 @@
   "subtheme": "Grecia clásica",
   "description": "Dioses, héroes y hoplitas: baja al Egeo y haz que tu equipo adivine la cuna de la filosofía, el teatro y la democracia.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#1B5E8C",
     "colorSecondary": "#E8DCC0",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Perseo"
+    },
+    {
+      "number": 41,
+      "content": "Aristóteles"
+    },
+    {
+      "number": 42,
+      "content": "Pitágoras"
+    },
+    {
+      "number": 43,
+      "content": "Arquímedes"
+    },
+    {
+      "number": 44,
+      "content": "Hipócrates"
+    },
+    {
+      "number": 45,
+      "content": "Heródoto"
+    },
+    {
+      "number": 46,
+      "content": "Euclides"
+    },
+    {
+      "number": 47,
+      "content": "Diógenes"
+    },
+    {
+      "number": 48,
+      "content": "Esopo"
+    },
+    {
+      "number": 49,
+      "content": "Atenas"
+    },
+    {
+      "number": 50,
+      "content": "Olimpia"
+    },
+    {
+      "number": 51,
+      "content": "Monte Olimpo"
+    },
+    {
+      "number": 52,
+      "content": "Creta"
+    },
+    {
+      "number": 53,
+      "content": "Maratón"
+    },
+    {
+      "number": 54,
+      "content": "Partenón"
+    },
+    {
+      "number": 55,
+      "content": "Laberinto"
+    },
+    {
+      "number": 56,
+      "content": "Coloso de Rodas"
+    },
+    {
+      "number": 57,
+      "content": "Minotauro"
+    },
+    {
+      "number": 58,
+      "content": "Medusa"
+    },
+    {
+      "number": 59,
+      "content": "Hércules"
+    },
+    {
+      "number": 60,
+      "content": "Ulises"
+    },
+    {
+      "number": 61,
+      "content": "Jasón"
+    },
+    {
+      "number": 62,
+      "content": "El vellocino de oro"
+    },
+    {
+      "number": 63,
+      "content": "Ícaro"
+    },
+    {
+      "number": 64,
+      "content": "Dédalo"
+    },
+    {
+      "number": 65,
+      "content": "Edipo"
+    },
+    {
+      "number": 66,
+      "content": "Narciso"
+    },
+    {
+      "number": 67,
+      "content": "Midas"
+    },
+    {
+      "number": 68,
+      "content": "Sísifo"
+    },
+    {
+      "number": 69,
+      "content": "Orfeo"
+    },
+    {
+      "number": 70,
+      "content": "Penélope"
+    },
+    {
+      "number": 71,
+      "content": "Paris"
+    },
+    {
+      "number": 72,
+      "content": "Héctor"
+    },
+    {
+      "number": 73,
+      "content": "Ariadna"
+    },
+    {
+      "number": 74,
+      "content": "Atlas"
+    },
+    {
+      "number": 75,
+      "content": "Cronos"
+    },
+    {
+      "number": 76,
+      "content": "Perséfone"
+    },
+    {
+      "number": 77,
+      "content": "Eros"
+    },
+    {
+      "number": 78,
+      "content": "Pan"
+    },
+    {
+      "number": 79,
+      "content": "Quimera"
+    },
+    {
+      "number": 80,
+      "content": "Esfinge"
+    },
+    {
+      "number": 81,
+      "content": "Fénix"
+    },
+    {
+      "number": 82,
+      "content": "Sátiro"
+    },
+    {
+      "number": 83,
+      "content": "Musa"
+    },
+    {
+      "number": 84,
+      "content": "Medea"
+    },
+    {
+      "number": 85,
+      "content": "Talón de Aquiles"
+    },
+    {
+      "number": 86,
+      "content": "Hilo de Ariadna"
+    },
+    {
+      "number": 87,
+      "content": "Manzana de la discordia"
+    },
+    {
+      "number": 88,
+      "content": "Rayo de Zeus"
+    },
+    {
+      "number": 89,
+      "content": "Tridente"
+    },
+    {
+      "number": 90,
+      "content": "Democracia"
+    },
+    {
+      "number": 91,
+      "content": "Filosofía"
+    },
+    {
+      "number": 92,
+      "content": "Teatro"
+    },
+    {
+      "number": 93,
+      "content": "Tragedia"
+    },
+    {
+      "number": 94,
+      "content": "Comedia"
+    },
+    {
+      "number": 95,
+      "content": "Anfiteatro"
+    },
+    {
+      "number": 96,
+      "content": "Máscara de teatro"
+    },
+    {
+      "number": 97,
+      "content": "Juegos Olímpicos"
+    },
+    {
+      "number": 98,
+      "content": "Corona de laurel"
+    },
+    {
+      "number": 99,
+      "content": "Lanzador de disco"
+    },
+    {
+      "number": 100,
+      "content": "Carrera de cuadrigas"
+    },
+    {
+      "number": 101,
+      "content": "Gimnasio"
+    },
+    {
+      "number": 102,
+      "content": "Hoplita"
+    },
+    {
+      "number": 103,
+      "content": "Escudo"
+    },
+    {
+      "number": 104,
+      "content": "Lanza"
+    },
+    {
+      "number": 105,
+      "content": "Casco con penacho"
+    },
+    {
+      "number": 106,
+      "content": "Trirreme"
+    },
+    {
+      "number": 107,
+      "content": "Batalla de Salamina"
+    },
+    {
+      "number": 108,
+      "content": "Túnica"
+    },
+    {
+      "number": 109,
+      "content": "Sandalias"
+    },
+    {
+      "number": 110,
+      "content": "Ánfora"
+    },
+    {
+      "number": 111,
+      "content": "Columna dórica"
+    },
+    {
+      "number": 112,
+      "content": "Templo"
+    },
+    {
+      "number": 113,
+      "content": "Estatua de mármol"
+    },
+    {
+      "number": 114,
+      "content": "Lira"
+    },
+    {
+      "number": 115,
+      "content": "Aceitunas"
+    },
+    {
+      "number": 116,
+      "content": "Vino"
+    },
+    {
+      "number": 117,
+      "content": "Esclavo"
+    },
+    {
+      "number": 118,
+      "content": "¡Eureka!"
+    },
+    {
+      "number": 119,
+      "content": "Cicuta"
+    },
+    {
+      "number": 120,
+      "content": "Alfabeto griego"
     }
   ]
 }

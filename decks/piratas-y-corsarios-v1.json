@@ -6,7 +6,7 @@
   "subtheme": "Piratas y corsarios",
   "description": "Iza la bandera negra y afila el ingenio: tesoros, abordajes y leyendas del mar en un mazo para tripulaciones sin miedo.",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 180,
   "aesthetics": {
     "colorPrimary": "#1B2A41",
     "colorSecondary": "#C8A24A",
@@ -24,11 +24,11 @@
     },
     {
       "number": 3,
-      "content": "Bucanero"
+      "content": "Tripulación"
     },
     {
       "number": 4,
-      "content": "Filibustero"
+      "content": "Capitán pirata"
     },
     {
       "number": 5,
@@ -36,23 +36,23 @@
     },
     {
       "number": 6,
-      "content": "Francis Drake"
+      "content": "Anillo"
     },
     {
       "number": 7,
-      "content": "Henry Morgan"
+      "content": "Capitán Garfio"
     },
     {
       "number": 8,
-      "content": "Anne Bonny"
+      "content": "Jack Sparrow"
     },
     {
       "number": 9,
-      "content": "Mary Read"
+      "content": "Peter Pan"
     },
     {
       "number": 10,
-      "content": "Long John Silver"
+      "content": "Barbarroja"
     },
     {
       "number": 11,
@@ -60,7 +60,7 @@
     },
     {
       "number": 12,
-      "content": "Holandés Errante"
+      "content": "Isla misteriosa"
     },
     {
       "number": 13,
@@ -72,7 +72,7 @@
     },
     {
       "number": 15,
-      "content": "Fragata"
+      "content": "Pingüino"
     },
     {
       "number": 16,
@@ -96,7 +96,7 @@
     },
     {
       "number": 21,
-      "content": "Sombrero de tricornio"
+      "content": "Sombrero pirata"
     },
     {
       "number": 22,
@@ -104,11 +104,11 @@
     },
     {
       "number": 23,
-      "content": "Sextante"
+      "content": "Brújula"
     },
     {
       "number": 24,
-      "content": "Carta náutica"
+      "content": "Isla desierta"
     },
     {
       "number": 25,
@@ -148,7 +148,7 @@
     },
     {
       "number": 34,
-      "content": "Trabuco"
+      "content": "Flecha"
     },
     {
       "number": 35,
@@ -160,11 +160,11 @@
     },
     {
       "number": 37,
-      "content": "Palo mayor"
+      "content": "Foca"
     },
     {
       "number": 38,
-      "content": "Cofa"
+      "content": "Vigía"
     },
     {
       "number": 39,
@@ -173,6 +173,566 @@
     {
       "number": 40,
       "content": "Caminar por la tabla"
+    },
+    {
+      "number": 41,
+      "content": "Barco"
+    },
+    {
+      "number": 42,
+      "content": "Velero"
+    },
+    {
+      "number": 43,
+      "content": "Bote de remos"
+    },
+    {
+      "number": 44,
+      "content": "Balsa"
+    },
+    {
+      "number": 45,
+      "content": "Remo"
+    },
+    {
+      "number": 46,
+      "content": "Vela"
+    },
+    {
+      "number": 47,
+      "content": "Mástil"
+    },
+    {
+      "number": 48,
+      "content": "Cubierta"
+    },
+    {
+      "number": 49,
+      "content": "Bodega"
+    },
+    {
+      "number": 50,
+      "content": "Camarote"
+    },
+    {
+      "number": 51,
+      "content": "Puerto"
+    },
+    {
+      "number": 52,
+      "content": "Muelle"
+    },
+    {
+      "number": 53,
+      "content": "Faro"
+    },
+    {
+      "number": 54,
+      "content": "Isla"
+    },
+    {
+      "number": 55,
+      "content": "Playa"
+    },
+    {
+      "number": 56,
+      "content": "Cueva"
+    },
+    {
+      "number": 57,
+      "content": "Arena"
+    },
+    {
+      "number": 58,
+      "content": "Palmera"
+    },
+    {
+      "number": 59,
+      "content": "Coco"
+    },
+    {
+      "number": 60,
+      "content": "Océano"
+    },
+    {
+      "number": 61,
+      "content": "Ola"
+    },
+    {
+      "number": 62,
+      "content": "Tormenta"
+    },
+    {
+      "number": 63,
+      "content": "Rayo"
+    },
+    {
+      "number": 64,
+      "content": "Niebla"
+    },
+    {
+      "number": 65,
+      "content": "Naufragio"
+    },
+    {
+      "number": 66,
+      "content": "Remolino"
+    },
+    {
+      "number": 67,
+      "content": "Tiburón"
+    },
+    {
+      "number": 68,
+      "content": "Ballena"
+    },
+    {
+      "number": 69,
+      "content": "Pulpo"
+    },
+    {
+      "number": 70,
+      "content": "Calamar gigante"
+    },
+    {
+      "number": 71,
+      "content": "Delfín"
+    },
+    {
+      "number": 72,
+      "content": "Cangrejo"
+    },
+    {
+      "number": 73,
+      "content": "Gaviota"
+    },
+    {
+      "number": 74,
+      "content": "Mono"
+    },
+    {
+      "number": 75,
+      "content": "Rata"
+    },
+    {
+      "number": 76,
+      "content": "Cocodrilo"
+    },
+    {
+      "number": 77,
+      "content": "Loro"
+    },
+    {
+      "number": 78,
+      "content": "Sirena"
+    },
+    {
+      "number": 79,
+      "content": "Kraken"
+    },
+    {
+      "number": 80,
+      "content": "Monstruo marino"
+    },
+    {
+      "number": 81,
+      "content": "Fantasma"
+    },
+    {
+      "number": 82,
+      "content": "Esqueleto"
+    },
+    {
+      "number": 83,
+      "content": "Estrella de mar"
+    },
+    {
+      "number": 84,
+      "content": "Caracola"
+    },
+    {
+      "number": 85,
+      "content": "Medusa"
+    },
+    {
+      "number": 86,
+      "content": "Luna llena"
+    },
+    {
+      "number": 87,
+      "content": "Capitán"
+    },
+    {
+      "number": 88,
+      "content": "Grumete"
+    },
+    {
+      "number": 89,
+      "content": "Marinero"
+    },
+    {
+      "number": 90,
+      "content": "Cocinero del barco"
+    },
+    {
+      "number": 91,
+      "content": "Prisionero"
+    },
+    {
+      "number": 92,
+      "content": "Princesa raptada"
+    },
+    {
+      "number": 93,
+      "content": "Náufrago"
+    },
+    {
+      "number": 94,
+      "content": "Espada"
+    },
+    {
+      "number": 95,
+      "content": "Pistola"
+    },
+    {
+      "number": 96,
+      "content": "Cañón"
+    },
+    {
+      "number": 97,
+      "content": "Cuchillo en los dientes"
+    },
+    {
+      "number": 98,
+      "content": "Hacha"
+    },
+    {
+      "number": 99,
+      "content": "Gancho"
+    },
+    {
+      "number": 100,
+      "content": "Cuerda"
+    },
+    {
+      "number": 101,
+      "content": "Llave"
+    },
+    {
+      "number": 102,
+      "content": "Oro"
+    },
+    {
+      "number": 103,
+      "content": "Plata"
+    },
+    {
+      "number": 104,
+      "content": "Monedas"
+    },
+    {
+      "number": 105,
+      "content": "Joyas"
+    },
+    {
+      "number": 106,
+      "content": "Perlas"
+    },
+    {
+      "number": 107,
+      "content": "Corona"
+    },
+    {
+      "number": 108,
+      "content": "Collar"
+    },
+    {
+      "number": 109,
+      "content": "Diamante"
+    },
+    {
+      "number": 110,
+      "content": "Saco de monedas"
+    },
+    {
+      "number": 111,
+      "content": "Mapa"
+    },
+    {
+      "number": 112,
+      "content": "La X en el mapa"
+    },
+    {
+      "number": 113,
+      "content": "Pala"
+    },
+    {
+      "number": 114,
+      "content": "Excavar"
+    },
+    {
+      "number": 115,
+      "content": "Linterna"
+    },
+    {
+      "number": 116,
+      "content": "Antorcha"
+    },
+    {
+      "number": 117,
+      "content": "Botella"
+    },
+    {
+      "number": 118,
+      "content": "Mensaje en una botella"
+    },
+    {
+      "number": 119,
+      "content": "Barril"
+    },
+    {
+      "number": 120,
+      "content": "Queso"
+    },
+    {
+      "number": 121,
+      "content": "Naranja"
+    },
+    {
+      "number": 122,
+      "content": "Pescado"
+    },
+    {
+      "number": 123,
+      "content": "Bandera blanca"
+    },
+    {
+      "number": 124,
+      "content": "Pañuelo en la cabeza"
+    },
+    {
+      "number": 125,
+      "content": "Pendiente de aro"
+    },
+    {
+      "number": 126,
+      "content": "Botas"
+    },
+    {
+      "number": 127,
+      "content": "Barba"
+    },
+    {
+      "number": 128,
+      "content": "Tatuaje"
+    },
+    {
+      "number": 129,
+      "content": "Diente de oro"
+    },
+    {
+      "number": 130,
+      "content": "Cicatriz"
+    },
+    {
+      "number": 131,
+      "content": "Abordaje"
+    },
+    {
+      "number": 132,
+      "content": "Saltar con una cuerda"
+    },
+    {
+      "number": 133,
+      "content": "Duelo de espadas"
+    },
+    {
+      "number": 134,
+      "content": "Motín"
+    },
+    {
+      "number": 135,
+      "content": "Rendición"
+    },
+    {
+      "number": 136,
+      "content": "Saqueo"
+    },
+    {
+      "number": 137,
+      "content": "Nadar"
+    },
+    {
+      "number": 138,
+      "content": "Bucear"
+    },
+    {
+      "number": 139,
+      "content": "Pescar"
+    },
+    {
+      "number": 140,
+      "content": "Remar"
+    },
+    {
+      "number": 141,
+      "content": "Escalar el mástil"
+    },
+    {
+      "number": 142,
+      "content": "Fregar la cubierta"
+    },
+    {
+      "number": 143,
+      "content": "Levar anclas"
+    },
+    {
+      "number": 144,
+      "content": "Izar la bandera"
+    },
+    {
+      "number": 145,
+      "content": "Disparar el cañón"
+    },
+    {
+      "number": 146,
+      "content": "Esconder el tesoro"
+    },
+    {
+      "number": 147,
+      "content": "Hundir un barco"
+    },
+    {
+      "number": 148,
+      "content": "Mareo"
+    },
+    {
+      "number": 149,
+      "content": "Canción pirata"
+    },
+    {
+      "number": 150,
+      "content": "Brindis"
+    },
+    {
+      "number": 151,
+      "content": "¡Al abordaje!"
+    },
+    {
+      "number": 152,
+      "content": "¡Tierra a la vista!"
+    },
+    {
+      "number": 153,
+      "content": "¡Hombre al agua!"
+    },
+    {
+      "number": 154,
+      "content": "El Caribe"
+    },
+    {
+      "number": 155,
+      "content": "Piratas del Caribe"
+    },
+    {
+      "number": 156,
+      "content": "Campanilla"
+    },
+    {
+      "number": 157,
+      "content": "Hamaca"
+    },
+    {
+      "number": 158,
+      "content": "Sol"
+    },
+    {
+      "number": 159,
+      "content": "Viento"
+    },
+    {
+      "number": 160,
+      "content": "Tortuga"
+    },
+    {
+      "number": 161,
+      "content": "Serpiente"
+    },
+    {
+      "number": 162,
+      "content": "Selva"
+    },
+    {
+      "number": 163,
+      "content": "Volcán"
+    },
+    {
+      "number": 164,
+      "content": "Hoguera"
+    },
+    {
+      "number": 165,
+      "content": "Barco hundido"
+    },
+    {
+      "number": 166,
+      "content": "Disfraz de pirata"
+    },
+    {
+      "number": 167,
+      "content": "Nadar con tiburones"
+    },
+    {
+      "number": 168,
+      "content": "Cofre vacío"
+    },
+    {
+      "number": 169,
+      "content": "Fuego"
+    },
+    {
+      "number": 170,
+      "content": "Humo"
+    },
+    {
+      "number": 171,
+      "content": "Pólvora"
+    },
+    {
+      "number": 172,
+      "content": "Campana"
+    },
+    {
+      "number": 173,
+      "content": "Escalera de cuerda"
+    },
+    {
+      "number": 174,
+      "content": "Cubo y fregona"
+    },
+    {
+      "number": 175,
+      "content": "Piraña"
+    },
+    {
+      "number": 176,
+      "content": "Piña"
+    },
+    {
+      "number": 177,
+      "content": "Plátano"
+    },
+    {
+      "number": 178,
+      "content": "Caña de pescar"
+    },
+    {
+      "number": 179,
+      "content": "Persecución"
+    },
+    {
+      "number": 180,
+      "content": "Rescate"
     }
   ]
 }

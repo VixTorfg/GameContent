@@ -6,7 +6,7 @@
   "subtheme": "Influencers, YouTubers y streamers",
   "description": "Del botón de suscribirse a las madrugadas en directo: adivina las caras y la jerga que mandan en internet. ¡Dale al like y haz mímica!",
   "language": "es",
-  "cardCount": 40,
+  "cardCount": 120,
   "aesthetics": {
     "colorPrimary": "#6441A5",
     "colorSecondary": "#FF4D6D",
@@ -173,6 +173,326 @@
     {
       "number": 40,
       "content": "Podcast"
+    },
+    {
+      "number": 41,
+      "content": "Mangel"
+    },
+    {
+      "number": 42,
+      "content": "AlexBY11"
+    },
+    {
+      "number": 43,
+      "content": "sTaXx"
+    },
+    {
+      "number": 44,
+      "content": "ElMariana"
+    },
+    {
+      "number": 45,
+      "content": "Loulogio"
+    },
+    {
+      "number": 46,
+      "content": "Spreen"
+    },
+    {
+      "number": 47,
+      "content": "Coscu"
+    },
+    {
+      "number": 48,
+      "content": "Biyín"
+    },
+    {
+      "number": 49,
+      "content": "Cristinini"
+    },
+    {
+      "number": 50,
+      "content": "Mayichi"
+    },
+    {
+      "number": 51,
+      "content": "Reven"
+    },
+    {
+      "number": 52,
+      "content": "ByViruZz"
+    },
+    {
+      "number": 53,
+      "content": "Nil Ojeda"
+    },
+    {
+      "number": 54,
+      "content": "Plex"
+    },
+    {
+      "number": 55,
+      "content": "Folagor"
+    },
+    {
+      "number": 56,
+      "content": "Alexelcapo"
+    },
+    {
+      "number": 57,
+      "content": "Wismichu"
+    },
+    {
+      "number": 58,
+      "content": "Nate Gentile"
+    },
+    {
+      "number": 59,
+      "content": "QuantumFracture"
+    },
+    {
+      "number": 60,
+      "content": "Jaime Altozano"
+    },
+    {
+      "number": 61,
+      "content": "Patry Jordán"
+    },
+    {
+      "number": 62,
+      "content": "Laura Escanes"
+    },
+    {
+      "number": 63,
+      "content": "Lola Lolita"
+    },
+    {
+      "number": 64,
+      "content": "Violeta Mangriñán"
+    },
+    {
+      "number": 65,
+      "content": "Georgina Rodríguez"
+    },
+    {
+      "number": 66,
+      "content": "Tamara Falcó"
+    },
+    {
+      "number": 67,
+      "content": "Marina Rivers"
+    },
+    {
+      "number": 68,
+      "content": "Enchufe.tv"
+    },
+    {
+      "number": 69,
+      "content": "Kimberly Loaiza"
+    },
+    {
+      "number": 70,
+      "content": "Juanpa Zurita"
+    },
+    {
+      "number": 71,
+      "content": "Charli D'Amelio"
+    },
+    {
+      "number": 72,
+      "content": "Kylie Jenner"
+    },
+    {
+      "number": 73,
+      "content": "Chiara Ferragni"
+    },
+    {
+      "number": 74,
+      "content": "Ninja"
+    },
+    {
+      "number": 75,
+      "content": "IShowSpeed"
+    },
+    {
+      "number": 76,
+      "content": "Kai Cenat"
+    },
+    {
+      "number": 77,
+      "content": "Logan Paul"
+    },
+    {
+      "number": 78,
+      "content": "KSI"
+    },
+    {
+      "number": 79,
+      "content": "Dude Perfect"
+    },
+    {
+      "number": 80,
+      "content": "Like"
+    },
+    {
+      "number": 81,
+      "content": "Dislike"
+    },
+    {
+      "number": 82,
+      "content": "Suscriptor"
+    },
+    {
+      "number": 83,
+      "content": "Seguidor"
+    },
+    {
+      "number": 84,
+      "content": "Hater"
+    },
+    {
+      "number": 85,
+      "content": "Troll"
+    },
+    {
+      "number": 86,
+      "content": "Hashtag"
+    },
+    {
+      "number": 87,
+      "content": "Selfie"
+    },
+    {
+      "number": 88,
+      "content": "Story"
+    },
+    {
+      "number": 89,
+      "content": "Filtro"
+    },
+    {
+      "number": 90,
+      "content": "Aro de luz"
+    },
+    {
+      "number": 91,
+      "content": "Trípode"
+    },
+    {
+      "number": 92,
+      "content": "Micrófono"
+    },
+    {
+      "number": 93,
+      "content": "Webcam"
+    },
+    {
+      "number": 94,
+      "content": "Croma"
+    },
+    {
+      "number": 95,
+      "content": "Silla gamer"
+    },
+    {
+      "number": 96,
+      "content": "Chat en directo"
+    },
+    {
+      "number": 97,
+      "content": "Donación"
+    },
+    {
+      "number": 98,
+      "content": "Emote"
+    },
+    {
+      "number": 99,
+      "content": "Moderador"
+    },
+    {
+      "number": 100,
+      "content": "Baneo"
+    },
+    {
+      "number": 101,
+      "content": "Colaboración"
+    },
+    {
+      "number": 102,
+      "content": "Publicidad encubierta"
+    },
+    {
+      "number": 103,
+      "content": "Código de descuento"
+    },
+    {
+      "number": 104,
+      "content": "Sorteo"
+    },
+    {
+      "number": 105,
+      "content": "Monetización"
+    },
+    {
+      "number": 106,
+      "content": "Algoritmo"
+    },
+    {
+      "number": 107,
+      "content": "Tendencia"
+    },
+    {
+      "number": 108,
+      "content": "Meme"
+    },
+    {
+      "number": 109,
+      "content": "Mukbang"
+    },
+    {
+      "number": 110,
+      "content": "ASMR"
+    },
+    {
+      "number": 111,
+      "content": "Gameplay"
+    },
+    {
+      "number": 112,
+      "content": "Room tour"
+    },
+    {
+      "number": 113,
+      "content": "Haul"
+    },
+    {
+      "number": 114,
+      "content": "Storytime"
+    },
+    {
+      "number": 115,
+      "content": "Beef"
+    },
+    {
+      "number": 116,
+      "content": "Salseo"
+    },
+    {
+      "number": 117,
+      "content": "Cancelación"
+    },
+    {
+      "number": 118,
+      "content": "Verificado"
+    },
+    {
+      "number": 119,
+      "content": "La Velada del Año"
+    },
+    {
+      "number": 120,
+      "content": "Kings League"
     }
   ]
 }
