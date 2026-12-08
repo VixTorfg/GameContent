@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "decks": [
     {
       "id": "animales-marinos",
@@ -631,8 +631,8 @@
       "language": "es",
       "cardCount": 180,
       "difficulty": "easy",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#4C1D95",
         "colorSecondary": "#22D3EE",
@@ -671,8 +671,8 @@
       "language": "es",
       "cardCount": 120,
       "difficulty": "easy",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#2E1A4A",
         "colorSecondary": "#FFC94D",
@@ -731,8 +731,8 @@
       "language": "es",
       "cardCount": 120,
       "difficulty": "medium",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#D1612A",
         "colorSecondary": "#1B2430",
@@ -751,8 +751,8 @@
       "language": "es",
       "cardCount": 120,
       "difficulty": "medium",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#1B6B3A",
         "colorSecondary": "#D8F25B",
@@ -1351,8 +1351,8 @@
       "language": "es",
       "cardCount": 100,
       "difficulty": "medium",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#5A5147",
         "colorSecondary": "#C9A227",
@@ -1451,8 +1451,8 @@
       "language": "es",
       "cardCount": 150,
       "difficulty": "easy",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#4A2B6B",
         "colorSecondary": "#E0A82E",
