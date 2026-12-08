@@ -6,7 +6,7 @@
   "subtheme": "Acciones",
   "description": "Gestos y tareas de todos los días para describir, resumir en una palabra o representar con mímica.",
   "language": "es",
-  "cardCount": 95,
+  "cardCount": 176,
   "aesthetics": {
     "colorPrimary": "#6A1B9A",
     "colorSecondary": "#FFB74D",
@@ -393,6 +393,330 @@
     {
       "number": 95,
       "content": "Pintar un cuadro"
+    },
+    {
+      "number": 96,
+      "content": "Hacer el pino"
+    },
+    {
+      "number": 97,
+      "content": "Hacer malabares"
+    },
+    {
+      "number": 98,
+      "content": "Hacer una pompa de chicle"
+    },
+    {
+      "number": 99,
+      "content": "Inflar un globo"
+    },
+    {
+      "number": 100,
+      "content": "Tirarse a la piscina"
+    },
+    {
+      "number": 101,
+      "content": "Hacer surf"
+    },
+    {
+      "number": 102,
+      "content": "Esquiar"
+    },
+    {
+      "number": 103,
+      "content": "Patinar sobre hielo"
+    },
+    {
+      "number": 104,
+      "content": "Escalar una montaña"
+    },
+    {
+      "number": 105,
+      "content": "Hacer yoga"
+    },
+    {
+      "number": 106,
+      "content": "Levantar pesas"
+    },
+    {
+      "number": 107,
+      "content": "Saltar a la comba"
+    },
+    {
+      "number": 108,
+      "content": "Jugar a la Wii"
+    },
+    {
+      "number": 109,
+      "content": "Hacer un selfie"
+    },
+    {
+      "number": 110,
+      "content": "Hacer un directo en redes"
+    },
+    {
+      "number": 111,
+      "content": "Bailar reguetón"
+    },
+    {
+      "number": 112,
+      "content": "Tocar la guitarra eléctrica"
+    },
+    {
+      "number": 113,
+      "content": "Tocar la batería"
+    },
+    {
+      "number": 114,
+      "content": "Dirigir una orquesta"
+    },
+    {
+      "number": 115,
+      "content": "Cantar ópera"
+    },
+    {
+      "number": 116,
+      "content": "Hacer karaoke"
+    },
+    {
+      "number": 117,
+      "content": "Contar un chiste"
+    },
+    {
+      "number": 118,
+      "content": "Tirarse un pedo"
+    },
+    {
+      "number": 119,
+      "content": "Eructar"
+    },
+    {
+      "number": 120,
+      "content": "Estornudar"
+    },
+    {
+      "number": 121,
+      "content": "Roncar"
+    },
+    {
+      "number": 122,
+      "content": "Hacer cosquillas"
+    },
+    {
+      "number": 123,
+      "content": "Morderse las uñas"
+    },
+    {
+      "number": 124,
+      "content": "Sonarse la nariz"
+    },
+    {
+      "number": 125,
+      "content": "Hacer el ridículo"
+    },
+    {
+      "number": 126,
+      "content": "Hacer la croqueta"
+    },
+    {
+      "number": 127,
+      "content": "Caerse de culo"
+    },
+    {
+      "number": 128,
+      "content": "Resbalar con una piel de plátano"
+    },
+    {
+      "number": 129,
+      "content": "Pisar una caca"
+    },
+    {
+      "number": 130,
+      "content": "Perder las llaves"
+    },
+    {
+      "number": 131,
+      "content": "Quedarse encerrado"
+    },
+    {
+      "number": 132,
+      "content": "Llegar tarde"
+    },
+    {
+      "number": 133,
+      "content": "Hacerse el dormido"
+    },
+    {
+      "number": 134,
+      "content": "Hacerse el muerto"
+    },
+    {
+      "number": 135,
+      "content": "Espiar a los vecinos"
+    },
+    {
+      "number": 136,
+      "content": "Cotillear"
+    },
+    {
+      "number": 137,
+      "content": "Ligar"
+    },
+    {
+      "number": 138,
+      "content": "Tirar los tejos"
+    },
+    {
+      "number": 139,
+      "content": "Dar calabazas"
+    },
+    {
+      "number": 140,
+      "content": "Pedir matrimonio"
+    },
+    {
+      "number": 141,
+      "content": "Dar un beso"
+    },
+    {
+      "number": 142,
+      "content": "Abrazar un árbol"
+    },
+    {
+      "number": 143,
+      "content": "Tener hipo"
+    },
+    {
+      "number": 144,
+      "content": "Tener resaca"
+    },
+    {
+      "number": 145,
+      "content": "Ponerse morado comiendo"
+    },
+    {
+      "number": 146,
+      "content": "Comer espaguetis"
+    },
+    {
+      "number": 147,
+      "content": "Pelar una cebolla y llorar"
+    },
+    {
+      "number": 148,
+      "content": "Abrir un bote que no se abre"
+    },
+    {
+      "number": 149,
+      "content": "Montar un mueble de Ikea"
+    },
+    {
+      "number": 150,
+      "content": "Cambiar un pañal"
+    },
+    {
+      "number": 151,
+      "content": "Ordeñar una vaca"
+    },
+    {
+      "number": 152,
+      "content": "Dar de comer a las palomas"
+    },
+    {
+      "number": 153,
+      "content": "Huir de una avispa"
+    },
+    {
+      "number": 154,
+      "content": "Matar un mosquito"
+    },
+    {
+      "number": 155,
+      "content": "Atrapar una mosca"
+    },
+    {
+      "number": 156,
+      "content": "Hacer autostop"
+    },
+    {
+      "number": 157,
+      "content": "Perseguir el autobús"
+    },
+    {
+      "number": 158,
+      "content": "Pedir un taxi"
+    },
+    {
+      "number": 159,
+      "content": "Hacer cola"
+    },
+    {
+      "number": 160,
+      "content": "Regatear en un mercadillo"
+    },
+    {
+      "number": 161,
+      "content": "Atracar un banco"
+    },
+    {
+      "number": 162,
+      "content": "Hacer de estatua viviente"
+    },
+    {
+      "number": 163,
+      "content": "Caminar por la cuerda floja"
+    },
+    {
+      "number": 164,
+      "content": "Domar a un león"
+    },
+    {
+      "number": 165,
+      "content": "Hacer magia"
+    },
+    {
+      "number": 166,
+      "content": "Sacar un conejo de la chistera"
+    },
+    {
+      "number": 167,
+      "content": "Hipnotizar a alguien"
+    },
+    {
+      "number": 168,
+      "content": "Hacer un exorcismo"
+    },
+    {
+      "number": 169,
+      "content": "Ver una peli de miedo"
+    },
+    {
+      "number": 170,
+      "content": "Bañarse en agua helada"
+    },
+    {
+      "number": 171,
+      "content": "Subir escaleras con prisa"
+    },
+    {
+      "number": 172,
+      "content": "Desenredarse el pelo"
+    },
+    {
+      "number": 173,
+      "content": "Hacer la ola"
+    },
+    {
+      "number": 174,
+      "content": "Celebrar un gol"
+    },
+    {
+      "number": 175,
+      "content": "Parar un penalti"
+    },
+    {
+      "number": 176,
+      "content": "Hacer pucheros"
     }
   ]
 }
