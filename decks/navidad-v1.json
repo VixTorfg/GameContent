@@ -1,0 +1,354 @@
+{
+  "id": "navidad",
+  "name": "Navidad",
+  "version": 1,
+  "theme": "Popurrí",
+  "subtheme": "Navidad",
+  "description": "Turrón, villancicos, campanadas y roscón: todo lo que llena las fiestas, del Belén a la cabalgata, listo para adivinar en la sobremesa navideña.",
+  "language": "es",
+  "cardCount": 84,
+  "aesthetics": {
+    "colorPrimary": "#B71C1C",
+    "colorSecondary": "#2E7D32",
+    "colorText": "#FFFFFF",
+    "emoji": "🎄"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Papá Noel"
+    },
+    {
+      "number": 2,
+      "content": "Reyes Magos"
+    },
+    {
+      "number": 3,
+      "content": "Melchor"
+    },
+    {
+      "number": 4,
+      "content": "Gaspar"
+    },
+    {
+      "number": 5,
+      "content": "Baltasar"
+    },
+    {
+      "number": 6,
+      "content": "Belén"
+    },
+    {
+      "number": 7,
+      "content": "Niño Jesús"
+    },
+    {
+      "number": 8,
+      "content": "Virgen María"
+    },
+    {
+      "number": 9,
+      "content": "San José"
+    },
+    {
+      "number": 10,
+      "content": "Pastorcillo"
+    },
+    {
+      "number": 11,
+      "content": "Estrella de Belén"
+    },
+    {
+      "number": 12,
+      "content": "Mula y buey"
+    },
+    {
+      "number": 13,
+      "content": "Portal"
+    },
+    {
+      "number": 14,
+      "content": "Ángel"
+    },
+    {
+      "number": 15,
+      "content": "Árbol de Navidad"
+    },
+    {
+      "number": 16,
+      "content": "Espumillón"
+    },
+    {
+      "number": 17,
+      "content": "Bola de Navidad"
+    },
+    {
+      "number": 18,
+      "content": "Luces de Navidad"
+    },
+    {
+      "number": 19,
+      "content": "Corona de adviento"
+    },
+    {
+      "number": 20,
+      "content": "Muérdago"
+    },
+    {
+      "number": 21,
+      "content": "Flor de Pascua"
+    },
+    {
+      "number": 22,
+      "content": "Acebo"
+    },
+    {
+      "number": 23,
+      "content": "Calcetín navideño"
+    },
+    {
+      "number": 24,
+      "content": "Chimenea"
+    },
+    {
+      "number": 25,
+      "content": "Trineo"
+    },
+    {
+      "number": 26,
+      "content": "Reno"
+    },
+    {
+      "number": 27,
+      "content": "Rudolph"
+    },
+    {
+      "number": 28,
+      "content": "Elfo"
+    },
+    {
+      "number": 29,
+      "content": "Duende"
+    },
+    {
+      "number": 30,
+      "content": "Muñeco de nieve"
+    },
+    {
+      "number": 31,
+      "content": "Nieve"
+    },
+    {
+      "number": 32,
+      "content": "Copo de nieve"
+    },
+    {
+      "number": 33,
+      "content": "Bufanda"
+    },
+    {
+      "number": 34,
+      "content": "Gorro de Papá Noel"
+    },
+    {
+      "number": 35,
+      "content": "Turrón"
+    },
+    {
+      "number": 36,
+      "content": "Polvorón"
+    },
+    {
+      "number": 37,
+      "content": "Mazapán"
+    },
+    {
+      "number": 38,
+      "content": "Roscón de Reyes"
+    },
+    {
+      "number": 39,
+      "content": "Haba del roscón"
+    },
+    {
+      "number": 40,
+      "content": "Uvas de la suerte"
+    },
+    {
+      "number": 41,
+      "content": "Cava"
+    },
+    {
+      "number": 42,
+      "content": "Brindis"
+    },
+    {
+      "number": 43,
+      "content": "Cena de Nochebuena"
+    },
+    {
+      "number": 44,
+      "content": "Cordero asado"
+    },
+    {
+      "number": 45,
+      "content": "Pavo relleno"
+    },
+    {
+      "number": 46,
+      "content": "Langostinos"
+    },
+    {
+      "number": 47,
+      "content": "Mantecado"
+    },
+    {
+      "number": 48,
+      "content": "Chocolate caliente"
+    },
+    {
+      "number": 49,
+      "content": "Nochebuena"
+    },
+    {
+      "number": 50,
+      "content": "Navidad"
+    },
+    {
+      "number": 51,
+      "content": "Nochevieja"
+    },
+    {
+      "number": 52,
+      "content": "Año Nuevo"
+    },
+    {
+      "number": 53,
+      "content": "Campanadas"
+    },
+    {
+      "number": 54,
+      "content": "Puerta del Sol"
+    },
+    {
+      "number": 55,
+      "content": "Día de Reyes"
+    },
+    {
+      "number": 56,
+      "content": "Cabalgata"
+    },
+    {
+      "number": 57,
+      "content": "Caramelos"
+    },
+    {
+      "number": 58,
+      "content": "Carbón dulce"
+    },
+    {
+      "number": 59,
+      "content": "Carta a los Reyes"
+    },
+    {
+      "number": 60,
+      "content": "Regalo"
+    },
+    {
+      "number": 61,
+      "content": "Papel de regalo"
+    },
+    {
+      "number": 62,
+      "content": "Lazo"
+    },
+    {
+      "number": 63,
+      "content": "Amigo invisible"
+    },
+    {
+      "number": 64,
+      "content": "Villancico"
+    },
+    {
+      "number": 65,
+      "content": "Pandereta"
+    },
+    {
+      "number": 66,
+      "content": "Zambomba"
+    },
+    {
+      "number": 67,
+      "content": "Campanilla"
+    },
+    {
+      "number": 68,
+      "content": "Lotería de Navidad"
+    },
+    {
+      "number": 69,
+      "content": "El Gordo"
+    },
+    {
+      "number": 70,
+      "content": "Niños de San Ildefonso"
+    },
+    {
+      "number": 71,
+      "content": "Mercadillo navideño"
+    },
+    {
+      "number": 72,
+      "content": "Ropa interior roja"
+    },
+    {
+      "number": 73,
+      "content": "Cotillón"
+    },
+    {
+      "number": 74,
+      "content": "Matasuegras"
+    },
+    {
+      "number": 75,
+      "content": "Felicitación navideña"
+    },
+    {
+      "number": 76,
+      "content": "Jersey navideño"
+    },
+    {
+      "number": 77,
+      "content": "Cuñado"
+    },
+    {
+      "number": 78,
+      "content": "Discurso del Rey"
+    },
+    {
+      "number": 79,
+      "content": "Misa del Gallo"
+    },
+    {
+      "number": 80,
+      "content": "Inocentes"
+    },
+    {
+      "number": 81,
+      "content": "Patinaje sobre hielo"
+    },
+    {
+      "number": 82,
+      "content": "Belén viviente"
+    },
+    {
+      "number": 83,
+      "content": "Calendario de adviento"
+    },
+    {
+      "number": 84,
+      "content": "Grinch"
+    }
+  ]
+}

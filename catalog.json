@@ -1581,6 +1581,26 @@
       },
       "version": 1,
       "url": "decks/acciones-v1.json"
+    },
+    {
+      "id": "navidad",
+      "name": "Navidad",
+      "theme": "Popurrí",
+      "subtheme": "Navidad",
+      "description": "Turrón, villancicos, campanadas y roscón: todo lo que llena las fiestas, del Belén a la cabalgata, listo para adivinar en la sobremesa navideña.",
+      "language": "es",
+      "cardCount": 84,
+      "difficulty": "easy",
+      "premium": false,
+      "priceCoins": 0,
+      "aesthetics": {
+        "colorPrimary": "#B71C1C",
+        "colorSecondary": "#2E7D32",
+        "colorText": "#FFFFFF",
+        "emoji": "🎄"
+      },
+      "version": 1,
+      "url": "decks/navidad-v1.json"
     }
   ]
 }
