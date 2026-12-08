@@ -1,6 +1,6 @@
 {
   "catalogVersion": 1,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-08",
   "decks": [
     {
       "id": "animales-marinos",
@@ -1561,6 +1561,26 @@
       },
       "version": 1,
       "url": "decks/rock-y-heavy-metal-v1.json"
+    },
+    {
+      "id": "acciones",
+      "name": "Acciones",
+      "theme": "Popurrí",
+      "subtheme": "Acciones",
+      "description": "Del desayuno a la siesta y de la fregona al avión: gestos y tareas de todos los días para describir, resumir en una palabra o representar con mímica.",
+      "language": "es",
+      "cardCount": 95,
+      "difficulty": "easy",
+      "premium": false,
+      "priceCoins": 0,
+      "aesthetics": {
+        "colorPrimary": "#6A1B9A",
+        "colorSecondary": "#FFB74D",
+        "colorText": "#FFFFFF",
+        "emoji": "🤸"
+      },
+      "version": 1,
+      "url": "decks/acciones-v1.json"
     }
   ]
 }
