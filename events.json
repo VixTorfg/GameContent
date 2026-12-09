@@ -25,7 +25,7 @@
       "cardsPerGame": 30,
       "turnSeconds": 60,
       "skipPenaltySeconds": 3,
-      "deckIds": ["navidad", "cine-de-animacion"],
+      "deckIds": ["navidad", "cine-de-animacion", "tenis"],
       "from": "2026-12-01",
       "to": "2026-12-31"
     }
