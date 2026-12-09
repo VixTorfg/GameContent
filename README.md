@@ -55,7 +55,19 @@ actualizacion.
 
 ## Validar antes de publicar
 
-Desde el repo de la app, con este repo clonado como carpeta hermana
+Desde este repo:
+
+```bash
+node validate.mjs
+```
+
+Dice `OK` o lista cada error por fichero, y sale con codigo 1 si algo falla.
+Usa los schemas de la app, asi que necesita el repo de la app en `../PartyGame`
+(o su ruta en `APP_DIR`) con `pnpm install` hecho. Ademas del schema comprueba
+la coherencia catalogo <-> mazo, las urls `-vN`, que los mazos de
+`events.json` existan, los rangos de fechas y que la imagen del banner exista.
+
+Tambien desde el repo de la app, con este repo clonado como carpeta hermana
 (`../GameContent`) o indicado con `CONTENT_DIR`:
 
 ```bash
