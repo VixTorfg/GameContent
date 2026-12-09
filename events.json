@@ -1,6 +1,12 @@
 {
   "featuredDeckId": null,
-  "banner": null,
+  "banner": {
+    "id": "navidad-2026",
+    "image": "banners/navidad-2026.webp",
+    "alt": "Llega el modo Navidad",
+    "from": "2026-12-01",
+    "to": "2026-12-31"
+  },
   "offers": [
     {
       "deckId": "animales-marinos",
