@@ -15,5 +15,19 @@
       "from": "2026-11-28",
       "to": "2026-12-07"
     }
+  ],
+  "featuredGameModes": [
+    {
+      "id": "navidad",
+      "name": "Navidad",
+      "description": "Palabras navideñas con mímica y tarareo.",
+      "rounds": ["free-description", "mime", "hum"],
+      "cardsPerGame": 30,
+      "turnSeconds": 60,
+      "skipPenaltySeconds": 3,
+      "deckIds": ["navidad", "cine-de-animacion"],
+      "from": "2026-12-01",
+      "to": "2026-12-31"
+    }
   ]
 }
