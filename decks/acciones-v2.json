@@ -1,0 +1,722 @@
+{
+  "id": "acciones",
+  "name": "Acciones",
+  "version": 2,
+  "theme": "Popurrí",
+  "subtheme": "Acciones",
+  "description": "Gestos y tareas de todos los días para describir, resumir en una palabra o representar con mímica.",
+  "language": "es",
+  "cardCount": 176,
+  "aesthetics": {
+    "colorPrimary": "#6A1B9A",
+    "colorSecondary": "#FFB74D",
+    "colorText": "#FFFFFF",
+    "emoji": "🤸"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Hacer la cama"
+    },
+    {
+      "number": 2,
+      "content": "Poner la mesa"
+    },
+    {
+      "number": 3,
+      "content": "Comer"
+    },
+    {
+      "number": 4,
+      "content": "Cenar"
+    },
+    {
+      "number": 5,
+      "content": "Almorzar"
+    },
+    {
+      "number": 6,
+      "content": "Merendar"
+    },
+    {
+      "number": 7,
+      "content": "Desayunar"
+    },
+    {
+      "number": 8,
+      "content": "Jugar"
+    },
+    {
+      "number": 9,
+      "content": "Cantar"
+    },
+    {
+      "number": 10,
+      "content": "Lavarse"
+    },
+    {
+      "number": 11,
+      "content": "Ducharse"
+    },
+    {
+      "number": 12,
+      "content": "Planchar la ropa"
+    },
+    {
+      "number": 13,
+      "content": "Bailar"
+    },
+    {
+      "number": 14,
+      "content": "Cocinar"
+    },
+    {
+      "number": 15,
+      "content": "Hacer la colada"
+    },
+    {
+      "number": 16,
+      "content": "Hacer deporte"
+    },
+    {
+      "number": 17,
+      "content": "Entrenar"
+    },
+    {
+      "number": 18,
+      "content": "Estudiar"
+    },
+    {
+      "number": 19,
+      "content": "Leer un libro"
+    },
+    {
+      "number": 20,
+      "content": "Nadar en la playa"
+    },
+    {
+      "number": 21,
+      "content": "Echarse la siesta"
+    },
+    {
+      "number": 22,
+      "content": "Imitar"
+    },
+    {
+      "number": 23,
+      "content": "Cantar en la ducha"
+    },
+    {
+      "number": 24,
+      "content": "Afeitarse"
+    },
+    {
+      "number": 25,
+      "content": "Salir de fiesta"
+    },
+    {
+      "number": 26,
+      "content": "Subirse al bus"
+    },
+    {
+      "number": 27,
+      "content": "Coger un avión"
+    },
+    {
+      "number": 28,
+      "content": "Viajar"
+    },
+    {
+      "number": 29,
+      "content": "Leer el periódico"
+    },
+    {
+      "number": 30,
+      "content": "Coser"
+    },
+    {
+      "number": 31,
+      "content": "Hilvanar"
+    },
+    {
+      "number": 32,
+      "content": "Arreglar algo"
+    },
+    {
+      "number": 33,
+      "content": "Montar un puzzle"
+    },
+    {
+      "number": 34,
+      "content": "Montar una maqueta"
+    },
+    {
+      "number": 35,
+      "content": "Empezar"
+    },
+    {
+      "number": 36,
+      "content": "Ayudar"
+    },
+    {
+      "number": 37,
+      "content": "Aprender un idioma"
+    },
+    {
+      "number": 38,
+      "content": "Conocer a alguien"
+    },
+    {
+      "number": 39,
+      "content": "Jugar al fútbol"
+    },
+    {
+      "number": 40,
+      "content": "Jugar al tenis"
+    },
+    {
+      "number": 41,
+      "content": "Jugar al baloncesto"
+    },
+    {
+      "number": 42,
+      "content": "Jugar al golf"
+    },
+    {
+      "number": 43,
+      "content": "Montar a caballo"
+    },
+    {
+      "number": 44,
+      "content": "Ver una película"
+    },
+    {
+      "number": 45,
+      "content": "Ver una serie"
+    },
+    {
+      "number": 46,
+      "content": "Pelearse"
+    },
+    {
+      "number": 47,
+      "content": "Enfadarse"
+    },
+    {
+      "number": 48,
+      "content": "Ir con prisas"
+    },
+    {
+      "number": 49,
+      "content": "Esperar"
+    },
+    {
+      "number": 50,
+      "content": "Echar gasolina"
+    },
+    {
+      "number": 51,
+      "content": "Conducir un coche"
+    },
+    {
+      "number": 52,
+      "content": "Conducir una moto"
+    },
+    {
+      "number": 53,
+      "content": "Plantar"
+    },
+    {
+      "number": 54,
+      "content": "Cosechar"
+    },
+    {
+      "number": 55,
+      "content": "Arar"
+    },
+    {
+      "number": 56,
+      "content": "Desbrozar"
+    },
+    {
+      "number": 57,
+      "content": "Podar un árbol"
+    },
+    {
+      "number": 58,
+      "content": "Ir de compras"
+    },
+    {
+      "number": 59,
+      "content": "Jugar a las cartas"
+    },
+    {
+      "number": 60,
+      "content": "Tomar el sol"
+    },
+    {
+      "number": 61,
+      "content": "Echarse crema"
+    },
+    {
+      "number": 62,
+      "content": "Jugar en la arena"
+    },
+    {
+      "number": 63,
+      "content": "Salir a cenar"
+    },
+    {
+      "number": 64,
+      "content": "Beber vino"
+    },
+    {
+      "number": 65,
+      "content": "Beber cerveza"
+    },
+    {
+      "number": 66,
+      "content": "Beber una copa"
+    },
+    {
+      "number": 67,
+      "content": "Beber leche"
+    },
+    {
+      "number": 68,
+      "content": "Beber un café"
+    },
+    {
+      "number": 69,
+      "content": "Beber un colacao"
+    },
+    {
+      "number": 70,
+      "content": "Beber"
+    },
+    {
+      "number": 71,
+      "content": "Estar concentrado"
+    },
+    {
+      "number": 72,
+      "content": "Rezar"
+    },
+    {
+      "number": 73,
+      "content": "Mirarse al espejo"
+    },
+    {
+      "number": 74,
+      "content": "Maquillarse"
+    },
+    {
+      "number": 75,
+      "content": "Tender la ropa"
+    },
+    {
+      "number": 76,
+      "content": "Pasar la escoba"
+    },
+    {
+      "number": 77,
+      "content": "Pasar la fregona"
+    },
+    {
+      "number": 78,
+      "content": "Tener una idea"
+    },
+    {
+      "number": 79,
+      "content": "Pensar"
+    },
+    {
+      "number": 80,
+      "content": "Encender la luz"
+    },
+    {
+      "number": 81,
+      "content": "Apagar la luz"
+    },
+    {
+      "number": 82,
+      "content": "Enchufar algo"
+    },
+    {
+      "number": 83,
+      "content": "Regalar"
+    },
+    {
+      "number": 84,
+      "content": "Regañar"
+    },
+    {
+      "number": 85,
+      "content": "Pasear al perro"
+    },
+    {
+      "number": 86,
+      "content": "Ir al baño"
+    },
+    {
+      "number": 87,
+      "content": "Plantar un pino"
+    },
+    {
+      "number": 88,
+      "content": "Cambiarle el agua al canario"
+    },
+    {
+      "number": 89,
+      "content": "Pilotar"
+    },
+    {
+      "number": 90,
+      "content": "Mandar un mensaje"
+    },
+    {
+      "number": 91,
+      "content": "Escribir un libro"
+    },
+    {
+      "number": 92,
+      "content": "Escribir un mensaje"
+    },
+    {
+      "number": 93,
+      "content": "Escribir una carta"
+    },
+    {
+      "number": 94,
+      "content": "Dibujar"
+    },
+    {
+      "number": 95,
+      "content": "Pintar un cuadro"
+    },
+    {
+      "number": 96,
+      "content": "Hacer el pino"
+    },
+    {
+      "number": 97,
+      "content": "Hacer malabares"
+    },
+    {
+      "number": 98,
+      "content": "Masticar"
+    },
+    {
+      "number": 99,
+      "content": "Inflar un globo"
+    },
+    {
+      "number": 100,
+      "content": "Tirarse a la piscina"
+    },
+    {
+      "number": 101,
+      "content": "Hacer surf"
+    },
+    {
+      "number": 102,
+      "content": "Esquiar"
+    },
+    {
+      "number": 103,
+      "content": "Patinar sobre hielo"
+    },
+    {
+      "number": 104,
+      "content": "Escalar una montaña"
+    },
+    {
+      "number": 105,
+      "content": "Hacer yoga"
+    },
+    {
+      "number": 106,
+      "content": "Levantar pesas"
+    },
+    {
+      "number": 107,
+      "content": "Saltar a la comba"
+    },
+    {
+      "number": 108,
+      "content": "Jugar a la Wii"
+    },
+    {
+      "number": 109,
+      "content": "Hacer un selfie"
+    },
+    {
+      "number": 110,
+      "content": "Hacer un directo"
+    },
+    {
+      "number": 111,
+      "content": "Bailar reguetón"
+    },
+    {
+      "number": 112,
+      "content": "Tocar la guitarra"
+    },
+    {
+      "number": 113,
+      "content": "Tocar la batería"
+    },
+    {
+      "number": 114,
+      "content": "Dirigir una orquesta"
+    },
+    {
+      "number": 115,
+      "content": "Cantar ópera"
+    },
+    {
+      "number": 116,
+      "content": "Hacer karaoke"
+    },
+    {
+      "number": 117,
+      "content": "Contar un chiste"
+    },
+    {
+      "number": 118,
+      "content": "Tirarse un pedo"
+    },
+    {
+      "number": 119,
+      "content": "Eructar"
+    },
+    {
+      "number": 120,
+      "content": "Estornudar"
+    },
+    {
+      "number": 121,
+      "content": "Roncar"
+    },
+    {
+      "number": 122,
+      "content": "Hacer cosquillas"
+    },
+    {
+      "number": 123,
+      "content": "Morderse las uñas"
+    },
+    {
+      "number": 124,
+      "content": "Sonarse la nariz"
+    },
+    {
+      "number": 125,
+      "content": "Hacer el ridículo"
+    },
+    {
+      "number": 126,
+      "content": "Hacer la croqueta"
+    },
+    {
+      "number": 127,
+      "content": "Caerse de culo"
+    },
+    {
+      "number": 128,
+      "content": "Resbalarse"
+    },
+    {
+      "number": 129,
+      "content": "Pisar una caca"
+    },
+    {
+      "number": 130,
+      "content": "Perder las llaves"
+    },
+    {
+      "number": 131,
+      "content": "Quedarse encerrado"
+    },
+    {
+      "number": 132,
+      "content": "Llegar tarde"
+    },
+    {
+      "number": 133,
+      "content": "Hacerse el dormido"
+    },
+    {
+      "number": 134,
+      "content": "Hacerse el muerto"
+    },
+    {
+      "number": 135,
+      "content": "Espiar"
+    },
+    {
+      "number": 136,
+      "content": "Cotillear"
+    },
+    {
+      "number": 137,
+      "content": "Ligar"
+    },
+    {
+      "number": 138,
+      "content": "Tirar los tejos"
+    },
+    {
+      "number": 139,
+      "content": "Dar calabazas"
+    },
+    {
+      "number": 140,
+      "content": "Pedir matrimonio"
+    },
+    {
+      "number": 141,
+      "content": "Dar un beso"
+    },
+    {
+      "number": 142,
+      "content": "Abrazar"
+    },
+    {
+      "number": 143,
+      "content": "Tener hipo"
+    },
+    {
+      "number": 144,
+      "content": "Tener resaca"
+    },
+    {
+      "number": 145,
+      "content": "Ponerse morado comiendo"
+    },
+    {
+      "number": 146,
+      "content": "Comer espaguetis"
+    },
+    {
+      "number": 147,
+      "content": "Pelar una cebolla"
+    },
+    {
+      "number": 148,
+      "content": "Abrir un bote"
+    },
+    {
+      "number": 149,
+      "content": "Montar un mueble"
+    },
+    {
+      "number": 150,
+      "content": "Cambiar un pañal"
+    },
+    {
+      "number": 151,
+      "content": "Ordeñar una vaca"
+    },
+    {
+      "number": 152,
+      "content": "Dar de comer"
+    },
+    {
+      "number": 153,
+      "content": "Huir"
+    },
+    {
+      "number": 154,
+      "content": "Matar un mosquito"
+    },
+    {
+      "number": 155,
+      "content": "Atrapar una mosca"
+    },
+    {
+      "number": 156,
+      "content": "Hacer autostop"
+    },
+    {
+      "number": 157,
+      "content": "Perseguir el autobús"
+    },
+    {
+      "number": 158,
+      "content": "Pedir un taxi"
+    },
+    {
+      "number": 159,
+      "content": "Hacer cola"
+    },
+    {
+      "number": 160,
+      "content": "Regatear en un mercadillo"
+    },
+    {
+      "number": 161,
+      "content": "Atracar un banco"
+    },
+    {
+      "number": 162,
+      "content": "Sentarse en el sofá"
+    },
+    {
+      "number": 163,
+      "content": "Correr"
+    },
+    {
+      "number": 164,
+      "content": "Domar a un león"
+    },
+    {
+      "number": 165,
+      "content": "Hacer magia"
+    },
+    {
+      "number": 166,
+      "content": "Aprender"
+    },
+    {
+      "number": 167,
+      "content": "Hipnotizar a alguien"
+    },
+    {
+      "number": 168,
+      "content": "Hacer una uija"
+    },
+    {
+      "number": 169,
+      "content": "Ver una peli de miedo"
+    },
+    {
+      "number": 170,
+      "content": "Bañarse en agua helada"
+    },
+    {
+      "number": 171,
+      "content": "Subir escaleras"
+    },
+    {
+      "number": 172,
+      "content": "Desenredarse el pelo"
+    },
+    {
+      "number": 173,
+      "content": "Hacer la ola"
+    },
+    {
+      "number": 174,
+      "content": "Celebrar un gol"
+    },
+    {
+      "number": 175,
+      "content": "Parar un penalti"
+    },
+    {
+      "number": 176,
+      "content": "Estar triste"
+    }
+  ]
+}

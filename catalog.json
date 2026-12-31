@@ -1,6 +1,6 @@
 {
-  "catalogVersion": 1,
-  "updatedAt": "2026-12-09",
+  "catalogVersion": 2,
+  "updatedAt": "2026-12-31",
   "decks": [
     {
       "id": "animales-marinos",
@@ -59,8 +59,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🦅"
       },
-      "version": 1,
-      "url": "decks/animales-de-espana-v1.json"
+      "version": 2,
+      "url": "decks/animales-de-espana-v2.json"
     },
     {
       "id": "futbol-y-futbolistas-historicos",
@@ -1579,8 +1579,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🤸"
       },
-      "version": 1,
-      "url": "decks/acciones-v1.json"
+      "version": 2,
+      "url": "decks/acciones-v2.json"
     },
     {
       "id": "navidad",
@@ -1589,7 +1589,7 @@
       "subtheme": "Navidad",
       "description": "Turrón, villancicos, campanadas y roscón: todo lo que llena las fiestas, del Belén a la cabalgata, listo para adivinar en la sobremesa navideña.",
       "language": "es",
-      "cardCount": 84,
+      "cardCount": 85,
       "difficulty": "easy",
       "premium": false,
       "priceCoins": 0,
@@ -1599,8 +1599,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🎄"
       },
-      "version": 1,
-      "url": "decks/navidad-v1.json"
+      "version": 2,
+      "url": "decks/navidad-v2.json"
     }
   ]
 }
