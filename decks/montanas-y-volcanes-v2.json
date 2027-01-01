@@ -1,0 +1,318 @@
+{
+  "id": "montanas-y-volcanes",
+  "name": "Montañas y volcanes",
+  "version": 2,
+  "theme": "Geografía",
+  "subtheme": "Montañas y volcanes",
+  "description": "Cumbres heladas, cráteres humeantes y ríos de lava: trepa, describe y haz mímica por las montañas y volcanes más famosos del planeta.",
+  "language": "es",
+  "cardCount": 75,
+  "aesthetics": {
+    "colorPrimary": "#3B4A5A",
+    "colorSecondary": "#E07A3F",
+    "colorText": "#FFF8F0",
+    "emoji": "🌋"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Everest"
+    },
+    {
+      "number": 2,
+      "content": "K2"
+    },
+    {
+      "number": 3,
+      "content": "Mont Blanc"
+    },
+    {
+      "number": 4,
+      "content": "Cervino"
+    },
+    {
+      "number": 5,
+      "content": "Kilimanjaro"
+    },
+    {
+      "number": 6,
+      "content": "Aconcagua"
+    },
+    {
+      "number": 7,
+      "content": "Monte Fuji"
+    },
+    {
+      "number": 8,
+      "content": "Teide"
+    },
+    {
+      "number": 9,
+      "content": "Mulhacén"
+    },
+    {
+      "number": 10,
+      "content": "Aneto"
+    },
+    {
+      "number": 11,
+      "content": "Montserrat"
+    },
+    {
+      "number": 12,
+      "content": "Picos de Europa"
+    },
+    {
+      "number": 13,
+      "content": "Himalaya"
+    },
+    {
+      "number": 14,
+      "content": "Alpes"
+    },
+    {
+      "number": 15,
+      "content": "Andes"
+    },
+    {
+      "number": 16,
+      "content": "Pirineos"
+    },
+    {
+      "number": 17,
+      "content": "Montes Rocosos"
+    },
+    {
+      "number": 18,
+      "content": "Urales"
+    },
+    {
+      "number": 19,
+      "content": "Sierra Nevada"
+    },
+    {
+      "number": 20,
+      "content": "Monte Olimpo"
+    },
+    {
+      "number": 21,
+      "content": "Vesubio"
+    },
+    {
+      "number": 22,
+      "content": "Etna"
+    },
+    {
+      "number": 23,
+      "content": "Popocatépetl"
+    },
+    {
+      "number": 24,
+      "content": "Volcán"
+    },
+    {
+      "number": 25,
+      "content": "Lava"
+    },
+    {
+      "number": 26,
+      "content": "Magma"
+    },
+    {
+      "number": 27,
+      "content": "Cráter"
+    },
+    {
+      "number": 28,
+      "content": "Erupción"
+    },
+    {
+      "number": 29,
+      "content": "Ceniza volcánica"
+    },
+    {
+      "number": 30,
+      "content": "Dolomitas"
+    },
+    {
+      "number": 31,
+      "content": "Monte Rushmore"
+    },
+    {
+      "number": 32,
+      "content": "Sierra de Guadarrama"
+    },
+    {
+      "number": 33,
+      "content": "Cordillera Cantábrica"
+    },
+    {
+      "number": 34,
+      "content": "Sierra Morena"
+    },
+    {
+      "number": 35,
+      "content": "Timanfaya"
+    },
+    {
+      "number": 36,
+      "content": "Volcán de La Palma"
+    },
+    {
+      "number": 37,
+      "content": "Atlas"
+    },
+    {
+      "number": 38,
+      "content": "Cárpatos"
+    },
+    {
+      "number": 39,
+      "content": "Yellowstone"
+    },
+    {
+      "number": 40,
+      "content": "Cumbre"
+    },
+    {
+      "number": 41,
+      "content": "Ladera"
+    },
+    {
+      "number": 42,
+      "content": "Valle"
+    },
+    {
+      "number": 43,
+      "content": "Cordillera"
+    },
+    {
+      "number": 44,
+      "content": "Colina"
+    },
+    {
+      "number": 45,
+      "content": "Meseta"
+    },
+    {
+      "number": 46,
+      "content": "Desfiladero"
+    },
+    {
+      "number": 47,
+      "content": "Barranco"
+    },
+    {
+      "number": 48,
+      "content": "Acantilado"
+    },
+    {
+      "number": 49,
+      "content": "Cueva"
+    },
+    {
+      "number": 50,
+      "content": "Glaciar"
+    },
+    {
+      "number": 51,
+      "content": "Nieves perpetuas"
+    },
+    {
+      "number": 52,
+      "content": "Alud"
+    },
+    {
+      "number": 53,
+      "content": "Terremoto"
+    },
+    {
+      "number": 54,
+      "content": "Placas tectónicas"
+    },
+    {
+      "number": 55,
+      "content": "Géiser"
+    },
+    {
+      "number": 56,
+      "content": "Aguas termales"
+    },
+    {
+      "number": 57,
+      "content": "Piedra pómez"
+    },
+    {
+      "number": 58,
+      "content": "Volcán dormido"
+    },
+    {
+      "number": 59,
+      "content": "Volcán submarino"
+    },
+    {
+      "number": 60,
+      "content": "Alpinista"
+    },
+    {
+      "number": 61,
+      "content": "Sherpa"
+    },
+    {
+      "number": 62,
+      "content": "Escalada"
+    },
+    {
+      "number": 63,
+      "content": "Senderismo"
+    },
+    {
+      "number": 64,
+      "content": "Crampones"
+    },
+    {
+      "number": 65,
+      "content": "Cuerda"
+    },
+    {
+      "number": 66,
+      "content": "Mosquetón"
+    },
+    {
+      "number": 67,
+      "content": "Arnés"
+    },
+    {
+      "number": 68,
+      "content": "Campamento base"
+    },
+    {
+      "number": 69,
+      "content": "Refugio de montaña"
+    },
+    {
+      "number": 70,
+      "content": "Teleférico"
+    },
+    {
+      "number": 71,
+      "content": "Bombona de oxígeno"
+    },
+    {
+      "number": 72,
+      "content": "Mal de altura"
+    },
+    {
+      "number": 73,
+      "content": "Cabra montés"
+    },
+    {
+      "number": 74,
+      "content": "Yeti"
+    },
+    {
+      "number": 75,
+      "content": "Pompeya"
+    }
+  ]
+}

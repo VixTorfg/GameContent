@@ -1,0 +1,378 @@
+{
+  "id": "ciclismo",
+  "name": "Ciclismo",
+  "version": 2,
+  "theme": "Deportes",
+  "subtheme": "Ciclismo",
+  "description": "Leyendas del pedal, maillots de colores, puertos míticos y mucha jerga de pelotón: pedalea, describe y mímica hasta cruzar la meta.",
+  "language": "es",
+  "cardCount": 90,
+  "aesthetics": {
+    "colorPrimary": "#F2C200",
+    "colorSecondary": "#1B5E20",
+    "colorText": "#1A1A1A",
+    "emoji": "🚴"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Tour de Francia"
+    },
+    {
+      "number": 2,
+      "content": "Giro de Italia"
+    },
+    {
+      "number": 3,
+      "content": "Vuelta a España"
+    },
+    {
+      "number": 4,
+      "content": "París-Roubaix"
+    },
+    {
+      "number": 5,
+      "content": "Miguel Induráin"
+    },
+    {
+      "number": 6,
+      "content": "Eddy Merckx"
+    },
+    {
+      "number": 7,
+      "content": "Marco Pantani"
+    },
+    {
+      "number": 8,
+      "content": "Perico Delgado"
+    },
+    {
+      "number": 9,
+      "content": "Federico Bahamontes"
+    },
+    {
+      "number": 10,
+      "content": "Alberto Contador"
+    },
+    {
+      "number": 11,
+      "content": "Alejandro Valverde"
+    },
+    {
+      "number": 12,
+      "content": "Chris Froome"
+    },
+    {
+      "number": 13,
+      "content": "Tadej Pogačar"
+    },
+    {
+      "number": 14,
+      "content": "Jonas Vingegaard"
+    },
+    {
+      "number": 15,
+      "content": "Nairo Quintana"
+    },
+    {
+      "number": 16,
+      "content": "Maillot amarillo"
+    },
+    {
+      "number": 17,
+      "content": "Maillot rosa"
+    },
+    {
+      "number": 18,
+      "content": "Maillot de lunares"
+    },
+    {
+      "number": 19,
+      "content": "Maillot verde"
+    },
+    {
+      "number": 20,
+      "content": "Culote"
+    },
+    {
+      "number": 21,
+      "content": "Casco"
+    },
+    {
+      "number": 22,
+      "content": "Bidón"
+    },
+    {
+      "number": 23,
+      "content": "Gel energético"
+    },
+    {
+      "number": 24,
+      "content": "Manillar"
+    },
+    {
+      "number": 25,
+      "content": "Sillín"
+    },
+    {
+      "number": 26,
+      "content": "Pedal"
+    },
+    {
+      "number": 27,
+      "content": "Cadena"
+    },
+    {
+      "number": 28,
+      "content": "Piñón"
+    },
+    {
+      "number": 29,
+      "content": "Timbre"
+    },
+    {
+      "number": 30,
+      "content": "Bomba de aire"
+    },
+    {
+      "number": 31,
+      "content": "Pinchazo"
+    },
+    {
+      "number": 32,
+      "content": "Cambio de marchas"
+    },
+    {
+      "number": 33,
+      "content": "Pelotón"
+    },
+    {
+      "number": 34,
+      "content": "Lance Armstrong"
+    },
+    {
+      "number": 35,
+      "content": "Mikel Landa"
+    },
+    {
+      "number": 36,
+      "content": "Tourmalet"
+    },
+    {
+      "number": 37,
+      "content": "Alpe d'Huez"
+    },
+    {
+      "number": 38,
+      "content": "Angliru"
+    },
+    {
+      "number": 39,
+      "content": "Lagos de Covadonga"
+    },
+    {
+      "number": 40,
+      "content": "Campos Elíseos"
+    },
+    {
+      "number": 41,
+      "content": "Velódromo"
+    },
+    {
+      "number": 42,
+      "content": "Escapada"
+    },
+    {
+      "number": 43,
+      "content": "Esprint"
+    },
+    {
+      "number": 44,
+      "content": "Esprínter"
+    },
+    {
+      "number": 45,
+      "content": "Escalador"
+    },
+    {
+      "number": 46,
+      "content": "Gregario"
+    },
+    {
+      "number": 47,
+      "content": "Líder del equipo"
+    },
+    {
+      "number": 48,
+      "content": "Contrarreloj"
+    },
+    {
+      "number": 49,
+      "content": "Puerto de montaña"
+    },
+    {
+      "number": 50,
+      "content": "Descenso"
+    },
+    {
+      "number": 51,
+      "content": "Cuesta"
+    },
+    {
+      "number": 52,
+      "content": "Adoquines"
+    },
+    {
+      "number": 53,
+      "content": "Relevos"
+    },
+    {
+      "number": 54,
+      "content": "Rebufo"
+    },
+    {
+      "number": 55,
+      "content": "Pájara"
+    },
+    {
+      "number": 56,
+      "content": "Caída"
+    },
+    {
+      "number": 57,
+      "content": "Farolillo rojo"
+    },
+    {
+      "number": 58,
+      "content": "Coche escoba"
+    },
+    {
+      "number": 59,
+      "content": "Pinganillo"
+    },
+    {
+      "number": 60,
+      "content": "Podio"
+    },
+    {
+      "number": 61,
+      "content": "Ramo de flores"
+    },
+    {
+      "number": 62,
+      "content": "Dopaje"
+    },
+    {
+      "number": 63,
+      "content": "Dorsal"
+    },
+    {
+      "number": 64,
+      "content": "Meta"
+    },
+    {
+      "number": 65,
+      "content": "Bicicleta de montaña"
+    },
+    {
+      "number": 66,
+      "content": "BMX"
+    },
+    {
+      "number": 67,
+      "content": "Ciclismo en pista"
+    },
+    {
+      "number": 68,
+      "content": "Bicicleta estática"
+    },
+    {
+      "number": 69,
+      "content": "Tándem"
+    },
+    {
+      "number": 70,
+      "content": "Monociclo"
+    },
+    {
+      "number": 71,
+      "content": "Triciclo"
+    },
+    {
+      "number": 72,
+      "content": "Ruedines"
+    },
+    {
+      "number": 73,
+      "content": "Bicicleta eléctrica"
+    },
+    {
+      "number": 74,
+      "content": "Patinete"
+    },
+    {
+      "number": 75,
+      "content": "Radios"
+    },
+    {
+      "number": 76,
+      "content": "Frenos"
+    },
+    {
+      "number": 77,
+      "content": "Luz trasera"
+    },
+    {
+      "number": 78,
+      "content": "Reflectante"
+    },
+    {
+      "number": 79,
+      "content": "Candado"
+    },
+    {
+      "number": 80,
+      "content": "Cámara de aire"
+    },
+    {
+      "number": 81,
+      "content": "Gafas de sol"
+    },
+    {
+      "number": 82,
+      "content": "Guantes"
+    },
+    {
+      "number": 83,
+      "content": "Calambre"
+    },
+    {
+      "number": 84,
+      "content": "Carril bici"
+    },
+    {
+      "number": 85,
+      "content": "Mecánico"
+    },
+    {
+      "number": 86,
+      "content": "Montar sin manos"
+    },
+    {
+      "number": 87,
+      "content": "Hacer el caballito"
+    },
+    {
+      "number": 88,
+      "content": "Cesta de la bici"
+    },
+    {
+      "number": 89,
+      "content": "Verano azul"
+    },
+    {
+      "number": 90,
+      "content": "Repartidor"
+    }
+  ]
+}

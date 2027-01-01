@@ -1,0 +1,430 @@
+{
+  "id": "fotografia-y-diseno",
+  "name": "Fotografía y diseño",
+  "version": 2,
+  "theme": "Arte y música",
+  "subtheme": "Fotografía y diseño",
+  "description": "Encuadra, enfoca y dispara: objetivos, cuartos oscuros, logotipos y posados para adivinar con mil palabras... o con ninguna.",
+  "language": "es",
+  "cardCount": 103,
+  "aesthetics": {
+    "colorPrimary": "#1F2933",
+    "colorSecondary": "#E4B363",
+    "colorText": "#F7F5F2",
+    "emoji": "📷"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Cámara réflex"
+    },
+    {
+      "number": 2,
+      "content": "Cámara instantánea"
+    },
+    {
+      "number": 3,
+      "content": "Objetivo"
+    },
+    {
+      "number": 4,
+      "content": "Trípode"
+    },
+    {
+      "number": 5,
+      "content": "Zoom"
+    },
+    {
+      "number": 6,
+      "content": "Carrete"
+    },
+    {
+      "number": 7,
+      "content": "Negativo"
+    },
+    {
+      "number": 8,
+      "content": "Cuarto oscuro"
+    },
+    {
+      "number": 9,
+      "content": "Revelado"
+    },
+    {
+      "number": 10,
+      "content": "Blanco y negro"
+    },
+    {
+      "number": 11,
+      "content": "Sepia"
+    },
+    {
+      "number": 12,
+      "content": "Retrato"
+    },
+    {
+      "number": 13,
+      "content": "Selfi"
+    },
+    {
+      "number": 14,
+      "content": "Photocall"
+    },
+    {
+      "number": 15,
+      "content": "Fotomatón"
+    },
+    {
+      "number": 16,
+      "content": "Álbum de fotos"
+    },
+    {
+      "number": 17,
+      "content": "Marco de fotos"
+    },
+    {
+      "number": 18,
+      "content": "Primer plano"
+    },
+    {
+      "number": 19,
+      "content": "Sesión de fotos"
+    },
+    {
+      "number": 20,
+      "content": "Paparazzi"
+    },
+    {
+      "number": 21,
+      "content": "Dron"
+    },
+    {
+      "number": 22,
+      "content": "Diseño gráfico"
+    },
+    {
+      "number": 23,
+      "content": "Logotipo"
+    },
+    {
+      "number": 24,
+      "content": "Cartel publicitario"
+    },
+    {
+      "number": 25,
+      "content": "Eslogan"
+    },
+    {
+      "number": 26,
+      "content": "Boceto"
+    },
+    {
+      "number": 27,
+      "content": "Cámara de fotos"
+    },
+    {
+      "number": 28,
+      "content": "Móvil"
+    },
+    {
+      "number": 29,
+      "content": "Flash"
+    },
+    {
+      "number": 30,
+      "content": "Foto"
+    },
+    {
+      "number": 31,
+      "content": "Fotógrafo"
+    },
+    {
+      "number": 32,
+      "content": "Modelo"
+    },
+    {
+      "number": 33,
+      "content": "Pose"
+    },
+    {
+      "number": 34,
+      "content": "Sonrisa"
+    },
+    {
+      "number": 35,
+      "content": "¡Patata!"
+    },
+    {
+      "number": 36,
+      "content": "Palo selfi"
+    },
+    {
+      "number": 37,
+      "content": "Foto de carnet"
+    },
+    {
+      "number": 38,
+      "content": "Foto de boda"
+    },
+    {
+      "number": 39,
+      "content": "Foto de familia"
+    },
+    {
+      "number": 40,
+      "content": "Foto de grupo"
+    },
+    {
+      "number": 41,
+      "content": "Foto borrosa"
+    },
+    {
+      "number": 42,
+      "content": "Ojos rojos"
+    },
+    {
+      "number": 43,
+      "content": "Dedo en el objetivo"
+    },
+    {
+      "number": 44,
+      "content": "Postal"
+    },
+    {
+      "number": 45,
+      "content": "Póster"
+    },
+    {
+      "number": 46,
+      "content": "Revista"
+    },
+    {
+      "number": 47,
+      "content": "Periódico"
+    },
+    {
+      "number": 48,
+      "content": "Portada"
+    },
+    {
+      "number": 49,
+      "content": "Filtro"
+    },
+    {
+      "number": 50,
+      "content": "Retoque"
+    },
+    {
+      "number": 51,
+      "content": "Recortar"
+    },
+    {
+      "number": 52,
+      "content": "Copiar y pegar"
+    },
+    {
+      "number": 53,
+      "content": "Photoshop"
+    },
+    {
+      "number": 54,
+      "content": "Píxel"
+    },
+    {
+      "number": 55,
+      "content": "Pantalla"
+    },
+    {
+      "number": 56,
+      "content": "Tarjeta de memoria"
+    },
+    {
+      "number": 57,
+      "content": "Batería"
+    },
+    {
+      "number": 58,
+      "content": "Impresora"
+    },
+    {
+      "number": 59,
+      "content": "Escáner"
+    },
+    {
+      "number": 60,
+      "content": "Proyector"
+    },
+    {
+      "number": 61,
+      "content": "Diapositiva"
+    },
+    {
+      "number": 62,
+      "content": "Prismáticos"
+    },
+    {
+      "number": 63,
+      "content": "Lupa"
+    },
+    {
+      "number": 64,
+      "content": "Foco"
+    },
+    {
+      "number": 65,
+      "content": "Aro de luz"
+    },
+    {
+      "number": 66,
+      "content": "Fondo verde"
+    },
+    {
+      "number": 67,
+      "content": "Estudio de fotos"
+    },
+    {
+      "number": 68,
+      "content": "Pasarela"
+    },
+    {
+      "number": 69,
+      "content": "Alfombra roja"
+    },
+    {
+      "number": 70,
+      "content": "Cámara de seguridad"
+    },
+    {
+      "number": 71,
+      "content": "Radiografía"
+    },
+    {
+      "number": 72,
+      "content": "Cámara acuática"
+    },
+    {
+      "number": 73,
+      "content": "Webcam"
+    },
+    {
+      "number": 74,
+      "content": "Diseñador"
+    },
+    {
+      "number": 75,
+      "content": "Dibujo"
+    },
+    {
+      "number": 76,
+      "content": "Lápiz"
+    },
+    {
+      "number": 77,
+      "content": "Goma de borrar"
+    },
+    {
+      "number": 78,
+      "content": "Regla"
+    },
+    {
+      "number": 79,
+      "content": "Compás"
+    },
+    {
+      "number": 80,
+      "content": "Rotuladores"
+    },
+    {
+      "number": 81,
+      "content": "Tijeras"
+    },
+    {
+      "number": 82,
+      "content": "Pegamento"
+    },
+    {
+      "number": 83,
+      "content": "Ordenador"
+    },
+    {
+      "number": 84,
+      "content": "Ratón"
+    },
+    {
+      "number": 85,
+      "content": "Tableta gráfica"
+    },
+    {
+      "number": 86,
+      "content": "Letras"
+    },
+    {
+      "number": 87,
+      "content": "Colores"
+    },
+    {
+      "number": 88,
+      "content": "Arcoíris"
+    },
+    {
+      "number": 89,
+      "content": "Etiqueta"
+    },
+    {
+      "number": 90,
+      "content": "Camiseta estampada"
+    },
+    {
+      "number": 91,
+      "content": "Pegatina"
+    },
+    {
+      "number": 92,
+      "content": "Icono"
+    },
+    {
+      "number": 93,
+      "content": "Emoticono"
+    },
+    {
+      "number": 94,
+      "content": "Meme"
+    },
+    {
+      "number": 95,
+      "content": "Collage"
+    },
+    {
+      "number": 96,
+      "content": "Cómic"
+    },
+    {
+      "number": 97,
+      "content": "Anuncio"
+    },
+    {
+      "number": 98,
+      "content": "Valla publicitaria"
+    },
+    {
+      "number": 99,
+      "content": "Invitación"
+    },
+    {
+      "number": 100,
+      "content": "Tarjeta de visita"
+    },
+    {
+      "number": 101,
+      "content": "Señal de tráfico"
+    },
+    {
+      "number": 102,
+      "content": "Diseño de moda"
+    },
+    {
+      "number": 103,
+      "content": "Decoración de interiores"
+    }
+  ]
+}

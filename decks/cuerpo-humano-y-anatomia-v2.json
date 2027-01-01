@@ -1,0 +1,426 @@
+{
+  "id": "cuerpo-humano-y-anatomia",
+  "name": "Cuerpo humano y anatomía",
+  "version": 2,
+  "theme": "Ciencia",
+  "subtheme": "Cuerpo humano y anatomía",
+  "description": "Órganos, huesos y células al descubierto: haz que tu equipo adivine de qué está hecho por dentro todo el mundo, sin bata ni bisturí.",
+  "language": "es",
+  "cardCount": 102,
+  "aesthetics": {
+    "colorPrimary": "#B23A48",
+    "colorSecondary": "#F3D9DC",
+    "colorText": "#FFF6F7",
+    "emoji": "🫀"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Corazón"
+    },
+    {
+      "number": 2,
+      "content": "Cerebro"
+    },
+    {
+      "number": 3,
+      "content": "Pulmones"
+    },
+    {
+      "number": 4,
+      "content": "Estómago"
+    },
+    {
+      "number": 5,
+      "content": "Hígado"
+    },
+    {
+      "number": 6,
+      "content": "Riñón"
+    },
+    {
+      "number": 7,
+      "content": "Intestino"
+    },
+    {
+      "number": 8,
+      "content": "Páncreas"
+    },
+    {
+      "number": 9,
+      "content": "Apéndice"
+    },
+    {
+      "number": 10,
+      "content": "Vejiga"
+    },
+    {
+      "number": 11,
+      "content": "Esqueleto"
+    },
+    {
+      "number": 12,
+      "content": "Cráneo"
+    },
+    {
+      "number": 13,
+      "content": "Columna vertebral"
+    },
+    {
+      "number": 14,
+      "content": "Costilla"
+    },
+    {
+      "number": 15,
+      "content": "Clavícula"
+    },
+    {
+      "number": 16,
+      "content": "Rótula"
+    },
+    {
+      "number": 17,
+      "content": "Omóplato"
+    },
+    {
+      "number": 18,
+      "content": "Pelvis"
+    },
+    {
+      "number": 19,
+      "content": "Fémur"
+    },
+    {
+      "number": 20,
+      "content": "Articulación"
+    },
+    {
+      "number": 21,
+      "content": "Músculo"
+    },
+    {
+      "number": 22,
+      "content": "Bíceps"
+    },
+    {
+      "number": 23,
+      "content": "Tendón de Aquiles"
+    },
+    {
+      "number": 24,
+      "content": "Sangre"
+    },
+    {
+      "number": 25,
+      "content": "Vena"
+    },
+    {
+      "number": 26,
+      "content": "Arteria"
+    },
+    {
+      "number": 27,
+      "content": "Latido"
+    },
+    {
+      "number": 28,
+      "content": "Glóbulo rojo"
+    },
+    {
+      "number": 29,
+      "content": "Médula espinal"
+    },
+    {
+      "number": 30,
+      "content": "Neurona"
+    },
+    {
+      "number": 31,
+      "content": "Nervio"
+    },
+    {
+      "number": 32,
+      "content": "Célula"
+    },
+    {
+      "number": 33,
+      "content": "ADN"
+    },
+    {
+      "number": 34,
+      "content": "Hormona"
+    },
+    {
+      "number": 35,
+      "content": "Piel"
+    },
+    {
+      "number": 36,
+      "content": "Uña"
+    },
+    {
+      "number": 37,
+      "content": "Pestaña"
+    },
+    {
+      "number": 38,
+      "content": "Ojo"
+    },
+    {
+      "number": 39,
+      "content": "Oreja"
+    },
+    {
+      "number": 40,
+      "content": "Nariz"
+    },
+    {
+      "number": 41,
+      "content": "Boca"
+    },
+    {
+      "number": 42,
+      "content": "Lengua"
+    },
+    {
+      "number": 43,
+      "content": "Diente"
+    },
+    {
+      "number": 44,
+      "content": "Encía"
+    },
+    {
+      "number": 45,
+      "content": "Labio"
+    },
+    {
+      "number": 46,
+      "content": "Campanilla"
+    },
+    {
+      "number": 47,
+      "content": "Garganta"
+    },
+    {
+      "number": 48,
+      "content": "Cuerdas vocales"
+    },
+    {
+      "number": 49,
+      "content": "Amígdalas"
+    },
+    {
+      "number": 50,
+      "content": "Ceja"
+    },
+    {
+      "number": 51,
+      "content": "Párpado"
+    },
+    {
+      "number": 52,
+      "content": "Pupila"
+    },
+    {
+      "number": 53,
+      "content": "Iris"
+    },
+    {
+      "number": 54,
+      "content": "Tímpano"
+    },
+    {
+      "number": 55,
+      "content": "Pelo"
+    },
+    {
+      "number": 56,
+      "content": "Barbilla"
+    },
+    {
+      "number": 57,
+      "content": "Mandíbula"
+    },
+    {
+      "number": 58,
+      "content": "Cuello"
+    },
+    {
+      "number": 59,
+      "content": "Nuez"
+    },
+    {
+      "number": 60,
+      "content": "Hombro"
+    },
+    {
+      "number": 61,
+      "content": "Axila"
+    },
+    {
+      "number": 62,
+      "content": "Codo"
+    },
+    {
+      "number": 63,
+      "content": "Muñeca"
+    },
+    {
+      "number": 64,
+      "content": "Mano"
+    },
+    {
+      "number": 65,
+      "content": "Pulgar"
+    },
+    {
+      "number": 66,
+      "content": "Nudillo"
+    },
+    {
+      "number": 67,
+      "content": "Huella dactilar"
+    },
+    {
+      "number": 68,
+      "content": "Ombligo"
+    },
+    {
+      "number": 69,
+      "content": "Cadera"
+    },
+    {
+      "number": 70,
+      "content": "Espalda"
+    },
+    {
+      "number": 71,
+      "content": "Glúteos"
+    },
+    {
+      "number": 72,
+      "content": "Muslo"
+    },
+    {
+      "number": 73,
+      "content": "Rodilla"
+    },
+    {
+      "number": 74,
+      "content": "Gemelo"
+    },
+    {
+      "number": 75,
+      "content": "Tobillo"
+    },
+    {
+      "number": 76,
+      "content": "Talón"
+    },
+    {
+      "number": 77,
+      "content": "Pie"
+    },
+    {
+      "number": 78,
+      "content": "Esófago"
+    },
+    {
+      "number": 79,
+      "content": "Tráquea"
+    },
+    {
+      "number": 80,
+      "content": "Útero"
+    },
+    {
+      "number": 81,
+      "content": "Ovario"
+    },
+    {
+      "number": 82,
+      "content": "Próstata"
+    },
+    {
+      "number": 83,
+      "content": "Cordón umbilical"
+    },
+    {
+      "number": 84,
+      "content": "Tibia"
+    },
+    {
+      "number": 85,
+      "content": "Cartílago"
+    },
+    {
+      "number": 86,
+      "content": "Tríceps"
+    },
+    {
+      "number": 87,
+      "content": "Abdominales"
+    },
+    {
+      "number": 88,
+      "content": "Saliva"
+    },
+    {
+      "number": 89,
+      "content": "Sudor"
+    },
+    {
+      "number": 90,
+      "content": "Lágrima"
+    },
+    {
+      "number": 91,
+      "content": "Adrenalina"
+    },
+    {
+      "number": 92,
+      "content": "Digestión"
+    },
+    {
+      "number": 93,
+      "content": "Respiración"
+    },
+    {
+      "number": 94,
+      "content": "Reflejo"
+    },
+    {
+      "number": 95,
+      "content": "Bostezo"
+    },
+    {
+      "number": 96,
+      "content": "Estornudo"
+    },
+    {
+      "number": 97,
+      "content": "Hipo"
+    },
+    {
+      "number": 98,
+      "content": "Escalofrío"
+    },
+    {
+      "number": 99,
+      "content": "Agujetas"
+    },
+    {
+      "number": 100,
+      "content": "Lunar"
+    },
+    {
+      "number": 101,
+      "content": "Peca"
+    },
+    {
+      "number": 102,
+      "content": "Cicatriz"
+    }
+  ]
+}

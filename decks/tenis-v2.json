@@ -1,0 +1,322 @@
+{
+  "id": "tenis",
+  "name": "Tenis",
+  "version": 2,
+  "theme": "Deportes",
+  "subtheme": "Tenis",
+  "description": "Saque, revés y mímica: leyendas de la raqueta, torneos míticos y golpes imposibles para llevar la pista central a tu salón.",
+  "language": "es",
+  "cardCount": 76,
+  "aesthetics": {
+    "colorPrimary": "#1B6B3A",
+    "colorSecondary": "#D8F25B",
+    "colorText": "#FFFFFF",
+    "emoji": "🎾"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Rafael Nadal"
+    },
+    {
+      "number": 2,
+      "content": "Roger Federer"
+    },
+    {
+      "number": 3,
+      "content": "Novak Djokovic"
+    },
+    {
+      "number": 4,
+      "content": "Carlos Alcaraz"
+    },
+    {
+      "number": 5,
+      "content": "Serena Williams"
+    },
+    {
+      "number": 6,
+      "content": "John McEnroe"
+    },
+    {
+      "number": 7,
+      "content": "Andre Agassi"
+    },
+    {
+      "number": 8,
+      "content": "Pete Sampras"
+    },
+    {
+      "number": 9,
+      "content": "Boris Becker"
+    },
+    {
+      "number": 10,
+      "content": "Arantxa Sánchez Vicario"
+    },
+    {
+      "number": 11,
+      "content": "Conchita Martínez"
+    },
+    {
+      "number": 12,
+      "content": "Garbiñe Muguruza"
+    },
+    {
+      "number": 13,
+      "content": "Maria Sharapova"
+    },
+    {
+      "number": 14,
+      "content": "Manolo Santana"
+    },
+    {
+      "number": 15,
+      "content": "Wimbledon"
+    },
+    {
+      "number": 16,
+      "content": "Roland Garros"
+    },
+    {
+      "number": 17,
+      "content": "Abierto de Australia"
+    },
+    {
+      "number": 18,
+      "content": "Abierto de Estados Unidos"
+    },
+    {
+      "number": 19,
+      "content": "Copa Davis"
+    },
+    {
+      "number": 20,
+      "content": "Grand Slam"
+    },
+    {
+      "number": 21,
+      "content": "Raqueta"
+    },
+    {
+      "number": 22,
+      "content": "Pelota de tenis"
+    },
+    {
+      "number": 23,
+      "content": "Red"
+    },
+    {
+      "number": 24,
+      "content": "Muñequera"
+    },
+    {
+      "number": 25,
+      "content": "Cinta para el pelo"
+    },
+    {
+      "number": 26,
+      "content": "Tierra batida"
+    },
+    {
+      "number": 27,
+      "content": "Pista de hierba"
+    },
+    {
+      "number": 28,
+      "content": "Pista dura"
+    },
+    {
+      "number": 29,
+      "content": "Línea de fondo"
+    },
+    {
+      "number": 30,
+      "content": "Juez de silla"
+    },
+    {
+      "number": 31,
+      "content": "Recogepelotas"
+    },
+    {
+      "number": 32,
+      "content": "Venus Williams"
+    },
+    {
+      "number": 33,
+      "content": "Anna Kournikova"
+    },
+    {
+      "number": 34,
+      "content": "Naomi Osaka"
+    },
+    {
+      "number": 35,
+      "content": "Paula Badosa"
+    },
+    {
+      "number": 36,
+      "content": "Andy Murray"
+    },
+    {
+      "number": 37,
+      "content": "Jannik Sinner"
+    },
+    {
+      "number": 38,
+      "content": "David Ferrer"
+    },
+    {
+      "number": 39,
+      "content": "Juan Carlos Ferrero"
+    },
+    {
+      "number": 40,
+      "content": "Carlos Moyá"
+    },
+    {
+      "number": 41,
+      "content": "Feliciano López"
+    },
+    {
+      "number": 42,
+      "content": "Toni Nadal"
+    },
+    {
+      "number": 43,
+      "content": "Saque"
+    },
+    {
+      "number": 44,
+      "content": "Derecha"
+    },
+    {
+      "number": 45,
+      "content": "Revés"
+    },
+    {
+      "number": 46,
+      "content": "Volea"
+    },
+    {
+      "number": 47,
+      "content": "Remate"
+    },
+    {
+      "number": 48,
+      "content": "Globo"
+    },
+    {
+      "number": 49,
+      "content": "Dejada"
+    },
+    {
+      "number": 50,
+      "content": "Golpe entre las piernas"
+    },
+    {
+      "number": 51,
+      "content": "Efecto"
+    },
+    {
+      "number": 52,
+      "content": "Ace"
+    },
+    {
+      "number": 53,
+      "content": "Doble falta"
+    },
+    {
+      "number": 54,
+      "content": "Match point"
+    },
+    {
+      "number": 55,
+      "content": "Juego"
+    },
+    {
+      "number": 56,
+      "content": "Set"
+    },
+    {
+      "number": 57,
+      "content": "Tie-break"
+    },
+    {
+      "number": 58,
+      "content": "Ventaja"
+    },
+    {
+      "number": 59,
+      "content": "Quince a cero"
+    },
+    {
+      "number": 60,
+      "content": "Ojo de halcón"
+    },
+    {
+      "number": 61,
+      "content": "Juez de línea"
+    },
+    {
+      "number": 62,
+      "content": "Dobles"
+    },
+    {
+      "number": 63,
+      "content": "Calentamiento"
+    },
+    {
+      "number": 64,
+      "content": "Toalla"
+    },
+    {
+      "number": 65,
+      "content": "Máquina lanzapelotas"
+    },
+    {
+      "number": 66,
+      "content": "Frontón"
+    },
+    {
+      "number": 67,
+      "content": "Pádel"
+    },
+    {
+      "number": 68,
+      "content": "Gradas"
+    },
+    {
+      "number": 69,
+      "content": "Silencio, por favor"
+    },
+    {
+      "number": 70,
+      "content": "Raqueta rota"
+    },
+    {
+      "number": 71,
+      "content": "Gruñido"
+    },
+    {
+      "number": 72,
+      "content": "Codo de tenista"
+    },
+    {
+      "number": 73,
+      "content": "Trofeo"
+    },
+    {
+      "number": 74,
+      "content": "Fresas con nata"
+    },
+    {
+      "number": 75,
+      "content": "Ropa blanca"
+    },
+    {
+      "number": 76,
+      "content": "Medalla olímpica"
+    }
+  ]
+}

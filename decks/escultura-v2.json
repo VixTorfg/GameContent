@@ -1,0 +1,342 @@
+{
+  "id": "escultura",
+  "name": "Escultura",
+  "version": 2,
+  "theme": "Arte y música",
+  "subtheme": "Escultura",
+  "description": "Del mármol al bronce: cincela con palabras, con una sola pista y con mímica todo lo que da forma al mundo de la escultura.",
+  "language": "es",
+  "cardCount": 81,
+  "aesthetics": {
+    "colorPrimary": "#5A5147",
+    "colorSecondary": "#C9A227",
+    "colorText": "#F7F2E7",
+    "emoji": "🗿"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Mármol"
+    },
+    {
+      "number": 2,
+      "content": "Bronce"
+    },
+    {
+      "number": 3,
+      "content": "Arcilla"
+    },
+    {
+      "number": 4,
+      "content": "Escayola"
+    },
+    {
+      "number": 5,
+      "content": "Granito"
+    },
+    {
+      "number": 6,
+      "content": "Madera"
+    },
+    {
+      "number": 7,
+      "content": "Hierro"
+    },
+    {
+      "number": 8,
+      "content": "Acero"
+    },
+    {
+      "number": 9,
+      "content": "Marfil"
+    },
+    {
+      "number": 10,
+      "content": "Molde"
+    },
+    {
+      "number": 11,
+      "content": "Soldadura"
+    },
+    {
+      "number": 12,
+      "content": "Mazo"
+    },
+    {
+      "number": 13,
+      "content": "Maqueta"
+    },
+    {
+      "number": 14,
+      "content": "Cantera"
+    },
+    {
+      "number": 15,
+      "content": "Busto"
+    },
+    {
+      "number": 16,
+      "content": "Torso"
+    },
+    {
+      "number": 17,
+      "content": "Tótem"
+    },
+    {
+      "number": 18,
+      "content": "Escultura de hielo"
+    },
+    {
+      "number": 19,
+      "content": "Escultura de arena"
+    },
+    {
+      "number": 20,
+      "content": "Rodin"
+    },
+    {
+      "number": 21,
+      "content": "Bernini"
+    },
+    {
+      "number": 22,
+      "content": "Estatua"
+    },
+    {
+      "number": 23,
+      "content": "Escultor"
+    },
+    {
+      "number": 24,
+      "content": "Figura"
+    },
+    {
+      "number": 25,
+      "content": "Piedra"
+    },
+    {
+      "number": 26,
+      "content": "Barro"
+    },
+    {
+      "number": 27,
+      "content": "Plastilina"
+    },
+    {
+      "number": 28,
+      "content": "Hielo"
+    },
+    {
+      "number": 29,
+      "content": "Arena"
+    },
+    {
+      "number": 30,
+      "content": "Martillo"
+    },
+    {
+      "number": 31,
+      "content": "Cincel"
+    },
+    {
+      "number": 32,
+      "content": "Lija"
+    },
+    {
+      "number": 33,
+      "content": "Pintura"
+    },
+    {
+      "number": 34,
+      "content": "Taller"
+    },
+    {
+      "number": 35,
+      "content": "Museo"
+    },
+    {
+      "number": 36,
+      "content": "Plaza"
+    },
+    {
+      "number": 37,
+      "content": "Fuente"
+    },
+    {
+      "number": 38,
+      "content": "Esculpir"
+    },
+    {
+      "number": 39,
+      "content": "Amasar"
+    },
+    {
+      "number": 40,
+      "content": "Tallar"
+    },
+    {
+      "number": 41,
+      "content": "Lijar"
+    },
+    {
+      "number": 42,
+      "content": "Posar como una estatua"
+    },
+    {
+      "number": 43,
+      "content": "Estatua humana"
+    },
+    {
+      "number": 44,
+      "content": "El juego de las estatuas"
+    },
+    {
+      "number": 45,
+      "content": "Muñeco de nieve"
+    },
+    {
+      "number": 46,
+      "content": "Castillo de arena"
+    },
+    {
+      "number": 47,
+      "content": "Calabaza de Halloween"
+    },
+    {
+      "number": 48,
+      "content": "Figura de Lego"
+    },
+    {
+      "number": 49,
+      "content": "Maniquí"
+    },
+    {
+      "number": 50,
+      "content": "Muñeca"
+    },
+    {
+      "number": 51,
+      "content": "Soldadito de plomo"
+    },
+    {
+      "number": 52,
+      "content": "Trofeo"
+    },
+    {
+      "number": 53,
+      "content": "Medalla"
+    },
+    {
+      "number": 54,
+      "content": "Ninot de las Fallas"
+    },
+    {
+      "number": 55,
+      "content": "Gárgola"
+    },
+    {
+      "number": 56,
+      "content": "Enano de jardín"
+    },
+    {
+      "number": 57,
+      "content": "Espantapájaros"
+    },
+    {
+      "number": 58,
+      "content": "Figura del belén"
+    },
+    {
+      "number": 59,
+      "content": "Estatua de la Libertad"
+    },
+    {
+      "number": 60,
+      "content": "El David"
+    },
+    {
+      "number": 61,
+      "content": "El pensador"
+    },
+    {
+      "number": 62,
+      "content": "Venus de Milo"
+    },
+    {
+      "number": 63,
+      "content": "Cristo Redentor"
+    },
+    {
+      "number": 64,
+      "content": "La Sirenita"
+    },
+    {
+      "number": 65,
+      "content": "Moáis"
+    },
+    {
+      "number": 66,
+      "content": "La Esfinge"
+    },
+    {
+      "number": 67,
+      "content": "Monte Rushmore"
+    },
+    {
+      "number": 68,
+      "content": "Guerreros de terracota"
+    },
+    {
+      "number": 69,
+      "content": "Manneken Pis"
+    },
+    {
+      "number": 70,
+      "content": "El oso y el madroño"
+    },
+    {
+      "number": 71,
+      "content": "Toro de Wall Street"
+    },
+    {
+      "number": 72,
+      "content": "Fuente de Cibeles"
+    },
+    {
+      "number": 73,
+      "content": "Fontana di Trevi"
+    },
+    {
+      "number": 74,
+      "content": "Discóbolo"
+    },
+    {
+      "number": 75,
+      "content": "La Piedad"
+    },
+    {
+      "number": 76,
+      "content": "Buda gigante"
+    },
+    {
+      "number": 77,
+      "content": "Miguel Ángel"
+    },
+    {
+      "number": 78,
+      "content": "Museo de cera"
+    },
+    {
+      "number": 79,
+      "content": "Medusa"
+    },
+    {
+      "number": 80,
+      "content": "El rey Midas"
+    },
+    {
+      "number": 81,
+      "content": "Pinocho"
+    }
+  ]
+}

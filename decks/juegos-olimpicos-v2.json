@@ -1,0 +1,482 @@
+{
+  "id": "juegos-olimpicos",
+  "name": "Juegos Olímpicos",
+  "version": 2,
+  "theme": "Deportes",
+  "subtheme": "Juegos Olímpicos",
+  "description": "Enciende la antorcha y sube al podio: pruebas, gestos y leyendas olímpicas para hacer adivinar a tu equipo antes de que suene la pistola de salida.",
+  "language": "es",
+  "cardCount": 116,
+  "aesthetics": {
+    "colorPrimary": "#0B5BA3",
+    "colorSecondary": "#F2C14E",
+    "colorText": "#FFFFFF",
+    "emoji": "🏅"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Antorcha olímpica"
+    },
+    {
+      "number": 2,
+      "content": "Llama olímpica"
+    },
+    {
+      "number": 3,
+      "content": "Anillos olímpicos"
+    },
+    {
+      "number": 4,
+      "content": "Medalla de oro"
+    },
+    {
+      "number": 5,
+      "content": "Medalla de bronce"
+    },
+    {
+      "number": 6,
+      "content": "Podio"
+    },
+    {
+      "number": 7,
+      "content": "Ceremonia de apertura"
+    },
+    {
+      "number": 8,
+      "content": "Desfile de naciones"
+    },
+    {
+      "number": 9,
+      "content": "Cobi"
+    },
+    {
+      "number": 10,
+      "content": "Villa olímpica"
+    },
+    {
+      "number": 11,
+      "content": "Relevo de la antorcha"
+    },
+    {
+      "number": 12,
+      "content": "Juegos Paralímpicos"
+    },
+    {
+      "number": 13,
+      "content": "Barcelona 92"
+    },
+    {
+      "number": 14,
+      "content": "Maratón"
+    },
+    {
+      "number": 15,
+      "content": "Salto de altura"
+    },
+    {
+      "number": 16,
+      "content": "Salto con pértiga"
+    },
+    {
+      "number": 17,
+      "content": "Salto de longitud"
+    },
+    {
+      "number": 18,
+      "content": "Lanzamiento de peso"
+    },
+    {
+      "number": 19,
+      "content": "Lanzamiento de jabalina"
+    },
+    {
+      "number": 20,
+      "content": "Carrera de vallas"
+    },
+    {
+      "number": 21,
+      "content": "Carrera de relevos"
+    },
+    {
+      "number": 22,
+      "content": "Marcha atlética"
+    },
+    {
+      "number": 23,
+      "content": "Natación sincronizada"
+    },
+    {
+      "number": 24,
+      "content": "Salto de trampolín"
+    },
+    {
+      "number": 25,
+      "content": "Waterpolo"
+    },
+    {
+      "number": 26,
+      "content": "Gimnasia rítmica"
+    },
+    {
+      "number": 27,
+      "content": "Barra de equilibrio"
+    },
+    {
+      "number": 28,
+      "content": "Potro"
+    },
+    {
+      "number": 29,
+      "content": "Levantamiento de pesas"
+    },
+    {
+      "number": 30,
+      "content": "Esgrima"
+    },
+    {
+      "number": 31,
+      "content": "Judo"
+    },
+    {
+      "number": 32,
+      "content": "Taekwondo"
+    },
+    {
+      "number": 33,
+      "content": "Tiro con arco"
+    },
+    {
+      "number": 34,
+      "content": "Remo"
+    },
+    {
+      "number": 35,
+      "content": "Piragüismo"
+    },
+    {
+      "number": 36,
+      "content": "100 metros lisos"
+    },
+    {
+      "number": 37,
+      "content": "Triple salto"
+    },
+    {
+      "number": 38,
+      "content": "Lanzamiento de disco"
+    },
+    {
+      "number": 39,
+      "content": "Lanzamiento de martillo"
+    },
+    {
+      "number": 40,
+      "content": "Natación"
+    },
+    {
+      "number": 41,
+      "content": "Estilo mariposa"
+    },
+    {
+      "number": 42,
+      "content": "Estilo espalda"
+    },
+    {
+      "number": 43,
+      "content": "Estilo braza"
+    },
+    {
+      "number": 44,
+      "content": "Triatlón"
+    },
+    {
+      "number": 45,
+      "content": "Ciclismo"
+    },
+    {
+      "number": 46,
+      "content": "BMX"
+    },
+    {
+      "number": 47,
+      "content": "Gimnasia artística"
+    },
+    {
+      "number": 48,
+      "content": "Anillas"
+    },
+    {
+      "number": 49,
+      "content": "Boxeo"
+    },
+    {
+      "number": 50,
+      "content": "Lucha libre"
+    },
+    {
+      "number": 51,
+      "content": "Kárate"
+    },
+    {
+      "number": 52,
+      "content": "Hípica"
+    },
+    {
+      "number": 53,
+      "content": "Vela"
+    },
+    {
+      "number": 54,
+      "content": "Windsurf"
+    },
+    {
+      "number": 55,
+      "content": "Surf"
+    },
+    {
+      "number": 56,
+      "content": "Skate"
+    },
+    {
+      "number": 57,
+      "content": "Escalada deportiva"
+    },
+    {
+      "number": 58,
+      "content": "Breakdance"
+    },
+    {
+      "number": 59,
+      "content": "Baloncesto"
+    },
+    {
+      "number": 60,
+      "content": "Fútbol"
+    },
+    {
+      "number": 61,
+      "content": "Balonmano"
+    },
+    {
+      "number": 62,
+      "content": "Voleibol"
+    },
+    {
+      "number": 63,
+      "content": "Vóley playa"
+    },
+    {
+      "number": 64,
+      "content": "Béisbol"
+    },
+    {
+      "number": 65,
+      "content": "Tenis"
+    },
+    {
+      "number": 66,
+      "content": "Tenis de mesa"
+    },
+    {
+      "number": 67,
+      "content": "Bádminton"
+    },
+    {
+      "number": 68,
+      "content": "Golf"
+    },
+    {
+      "number": 69,
+      "content": "Esquí alpino"
+    },
+    {
+      "number": 70,
+      "content": "Salto de esquí"
+    },
+    {
+      "number": 71,
+      "content": "Snowboard"
+    },
+    {
+      "number": 72,
+      "content": "Patinaje artístico"
+    },
+    {
+      "number": 73,
+      "content": "Hockey sobre hielo"
+    },
+    {
+      "number": 74,
+      "content": "Curling"
+    },
+    {
+      "number": 75,
+      "content": "Bobsleigh"
+    },
+    {
+      "number": 76,
+      "content": "Usain Bolt"
+    },
+    {
+      "number": 77,
+      "content": "Michael Phelps"
+    },
+    {
+      "number": 78,
+      "content": "Carl Lewis"
+    },
+    {
+      "number": 79,
+      "content": "Nadia Comăneci"
+    },
+    {
+      "number": 80,
+      "content": "Simone Biles"
+    },
+    {
+      "number": 81,
+      "content": "Carolina Marín"
+    },
+    {
+      "number": 82,
+      "content": "Mireia Belmonte"
+    },
+    {
+      "number": 83,
+      "content": "Rafael Nadal"
+    },
+    {
+      "number": 84,
+      "content": "Saúl Craviotto"
+    },
+    {
+      "number": 85,
+      "content": "Ona Carbonell"
+    },
+    {
+      "number": 86,
+      "content": "Fermín Cacho"
+    },
+    {
+      "number": 87,
+      "content": "Ana Peleteiro"
+    },
+    {
+      "number": 88,
+      "content": "Javier Fernández"
+    },
+    {
+      "number": 89,
+      "content": "Muhammad Ali"
+    },
+    {
+      "number": 90,
+      "content": "Pau Gasol"
+    },
+    {
+      "number": 91,
+      "content": "Medalla de plata"
+    },
+    {
+      "number": 92,
+      "content": "Corona de laurel"
+    },
+    {
+      "number": 93,
+      "content": "Ceremonia de clausura"
+    },
+    {
+      "number": 94,
+      "content": "Récord mundial"
+    },
+    {
+      "number": 95,
+      "content": "Juegos de Invierno"
+    },
+    {
+      "number": 96,
+      "content": "París 2024"
+    },
+    {
+      "number": 97,
+      "content": "Los Ángeles 2028"
+    },
+    {
+      "number": 98,
+      "content": "Estadio olímpico"
+    },
+    {
+      "number": 99,
+      "content": "Pistola de salida"
+    },
+    {
+      "number": 100,
+      "content": "Foto de llegada"
+    },
+    {
+      "number": 101,
+      "content": "Cronómetro"
+    },
+    {
+      "number": 102,
+      "content": "Testigo"
+    },
+    {
+      "number": 103,
+      "content": "Control antidopaje"
+    },
+    {
+      "number": 104,
+      "content": "Voluntario"
+    },
+    {
+      "number": 105,
+      "content": "Himno nacional"
+    },
+    {
+      "number": 106,
+      "content": "Bandera"
+    },
+    {
+      "number": 107,
+      "content": "Mordisco a la medalla"
+    },
+    {
+      "number": 108,
+      "content": "Final olímpica"
+    },
+    {
+      "number": 109,
+      "content": "Piscina olímpica"
+    },
+    {
+      "number": 110,
+      "content": "Pista de atletismo"
+    },
+    {
+      "number": 111,
+      "content": "Diana"
+    },
+    {
+      "number": 112,
+      "content": "Kimono"
+    },
+    {
+      "number": 113,
+      "content": "Cinturón negro"
+    },
+    {
+      "number": 114,
+      "content": "Gorro de natación"
+    },
+    {
+      "number": 115,
+      "content": "Gafas de natación"
+    },
+    {
+      "number": 116,
+      "content": "Cinta de gimnasia"
+    }
+  ]
+}

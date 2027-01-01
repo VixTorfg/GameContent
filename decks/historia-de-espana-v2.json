@@ -1,0 +1,306 @@
+{
+  "id": "historia-de-espana",
+  "name": "Historia de España",
+  "version": 2,
+  "theme": "Historia",
+  "subtheme": "Historia de España",
+  "description": "De las cuevas de Altamira al 78: siglos de reyes, batallas y cuadros famosos que tendrás que explicar, resumir en una palabra y acabar haciendo con mímica.",
+  "language": "es",
+  "cardCount": 72,
+  "aesthetics": {
+    "colorPrimary": "#8C1C13",
+    "colorSecondary": "#D4A017",
+    "colorText": "#FFF8E7",
+    "emoji": "🏰"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Cuevas de Altamira"
+    },
+    {
+      "number": 2,
+      "content": "Dama de Elche"
+    },
+    {
+      "number": 3,
+      "content": "Viriato"
+    },
+    {
+      "number": 4,
+      "content": "Hispania"
+    },
+    {
+      "number": 5,
+      "content": "Teatro romano de Mérida"
+    },
+    {
+      "number": 6,
+      "content": "Visigodos"
+    },
+    {
+      "number": 7,
+      "content": "Al-Ándalus"
+    },
+    {
+      "number": 8,
+      "content": "Don Pelayo"
+    },
+    {
+      "number": 9,
+      "content": "Covadonga"
+    },
+    {
+      "number": 10,
+      "content": "Reconquista"
+    },
+    {
+      "number": 11,
+      "content": "El Cid"
+    },
+    {
+      "number": 12,
+      "content": "Camino de Santiago"
+    },
+    {
+      "number": 13,
+      "content": "Alfonso X el Sabio"
+    },
+    {
+      "number": 14,
+      "content": "Reyes Católicos"
+    },
+    {
+      "number": 15,
+      "content": "Isabel la Católica"
+    },
+    {
+      "number": 16,
+      "content": "Toma de Granada"
+    },
+    {
+      "number": 17,
+      "content": "Descubrimiento de América"
+    },
+    {
+      "number": 18,
+      "content": "Carabela"
+    },
+    {
+      "number": 19,
+      "content": "Juan Sebastián Elcano"
+    },
+    {
+      "number": 20,
+      "content": "Hernán Cortés"
+    },
+    {
+      "number": 21,
+      "content": "Francisco Pizarro"
+    },
+    {
+      "number": 22,
+      "content": "Carlos V"
+    },
+    {
+      "number": 23,
+      "content": "Felipe II"
+    },
+    {
+      "number": 24,
+      "content": "El Escorial"
+    },
+    {
+      "number": 25,
+      "content": "Armada Invencible"
+    },
+    {
+      "number": 26,
+      "content": "Siglo de Oro"
+    },
+    {
+      "number": 27,
+      "content": "Diego Velázquez"
+    },
+    {
+      "number": 28,
+      "content": "Las meninas"
+    },
+    {
+      "number": 29,
+      "content": "Blas de Lezo"
+    },
+    {
+      "number": 30,
+      "content": "Francisco de Goya"
+    },
+    {
+      "number": 31,
+      "content": "Guerra de la Independencia"
+    },
+    {
+      "number": 32,
+      "content": "Atapuerca"
+    },
+    {
+      "number": 33,
+      "content": "Acueducto de Segovia"
+    },
+    {
+      "number": 34,
+      "content": "Séneca"
+    },
+    {
+      "number": 35,
+      "content": "Mezquita de Córdoba"
+    },
+    {
+      "number": 36,
+      "content": "La Alhambra"
+    },
+    {
+      "number": 37,
+      "content": "Santa Inquisición"
+    },
+    {
+      "number": 38,
+      "content": "Juana la Loca"
+    },
+    {
+      "number": 39,
+      "content": "Cristóbal Colón"
+    },
+    {
+      "number": 40,
+      "content": "Miguel de Cervantes"
+    },
+    {
+      "number": 41,
+      "content": "Don Quijote"
+    },
+    {
+      "number": 42,
+      "content": "Francisco de Quevedo"
+    },
+    {
+      "number": 43,
+      "content": "Santa Teresa"
+    },
+    {
+      "number": 44,
+      "content": "Pícaro"
+    },
+    {
+      "number": 45,
+      "content": "Puerta de Alcalá"
+    },
+    {
+      "number": 46,
+      "content": "Dos de Mayo"
+    },
+    {
+      "number": 47,
+      "content": "Los fusilamientos de Goya"
+    },
+    {
+      "number": 48,
+      "content": "Bandoleros"
+    },
+    {
+      "number": 49,
+      "content": "Santiago Ramón y Cajal"
+    },
+    {
+      "number": 50,
+      "content": "Antonio Gaudí"
+    },
+    {
+      "number": 51,
+      "content": "Segunda República"
+    },
+    {
+      "number": 52,
+      "content": "Guerra Civil"
+    },
+    {
+      "number": 53,
+      "content": "El Guernica"
+    },
+    {
+      "number": 54,
+      "content": "Pablo Picasso"
+    },
+    {
+      "number": 55,
+      "content": "Federico García Lorca"
+    },
+    {
+      "number": 56,
+      "content": "Clara Campoamor"
+    },
+    {
+      "number": 57,
+      "content": "Francisco Franco"
+    },
+    {
+      "number": 58,
+      "content": "El Seiscientos"
+    },
+    {
+      "number": 59,
+      "content": "Transición"
+    },
+    {
+      "number": 60,
+      "content": "Adolfo Suárez"
+    },
+    {
+      "number": 61,
+      "content": "La Constitución"
+    },
+    {
+      "number": 62,
+      "content": "Juan Carlos I"
+    },
+    {
+      "number": 63,
+      "content": "23-F"
+    },
+    {
+      "number": 64,
+      "content": "Unión Europea"
+    },
+    {
+      "number": 65,
+      "content": "Expo de Sevilla"
+    },
+    {
+      "number": 66,
+      "content": "Barcelona 92"
+    },
+    {
+      "number": 67,
+      "content": "La peseta"
+    },
+    {
+      "number": 68,
+      "content": "Llegada del euro"
+    },
+    {
+      "number": 69,
+      "content": "Movida madrileña"
+    },
+    {
+      "number": 70,
+      "content": "Mundial de Sudáfrica"
+    },
+    {
+      "number": 71,
+      "content": "Tizona"
+    },
+    {
+      "number": 72,
+      "content": "Molinos de viento"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "id": "futbol-clubes-y-competiciones",
+  "name": "Fútbol: clubes y competiciones",
+  "version": 2,
+  "theme": "Deportes",
+  "subtheme": "Fútbol: clubes y competiciones",
+  "description": "Escudos legendarios, ligas de oro y noches de Champions: saca pecho por tu equipo y haz que los tuyos lo adivinen antes del pitido final.",
+  "language": "es",
+  "cardCount": 81,
+  "aesthetics": {
+    "colorPrimary": "#1B7F4B",
+    "colorSecondary": "#F2E04C",
+    "colorText": "#FFFFFF",
+    "emoji": "⚽"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Real Madrid"
+    },
+    {
+      "number": 2,
+      "content": "FC Barcelona"
+    },
+    {
+      "number": 3,
+      "content": "Atlético de Madrid"
+    },
+    {
+      "number": 4,
+      "content": "Sevilla FC"
+    },
+    {
+      "number": 5,
+      "content": "Valencia CF"
+    },
+    {
+      "number": 6,
+      "content": "Athletic Club"
+    },
+    {
+      "number": 7,
+      "content": "Real Betis"
+    },
+    {
+      "number": 8,
+      "content": "Real Sociedad"
+    },
+    {
+      "number": 9,
+      "content": "Villarreal CF"
+    },
+    {
+      "number": 10,
+      "content": "Celta de Vigo"
+    },
+    {
+      "number": 11,
+      "content": "Manchester United"
+    },
+    {
+      "number": 12,
+      "content": "Manchester City"
+    },
+    {
+      "number": 13,
+      "content": "Liverpool FC"
+    },
+    {
+      "number": 14,
+      "content": "Arsenal"
+    },
+    {
+      "number": 15,
+      "content": "Chelsea"
+    },
+    {
+      "number": 16,
+      "content": "Tottenham"
+    },
+    {
+      "number": 17,
+      "content": "Juventus"
+    },
+    {
+      "number": 18,
+      "content": "AC Milan"
+    },
+    {
+      "number": 19,
+      "content": "Inter de Milán"
+    },
+    {
+      "number": 20,
+      "content": "Nápoles"
+    },
+    {
+      "number": 21,
+      "content": "AS Roma"
+    },
+    {
+      "number": 22,
+      "content": "Bayern de Múnich"
+    },
+    {
+      "number": 23,
+      "content": "Borussia Dortmund"
+    },
+    {
+      "number": 24,
+      "content": "Paris Saint-Germain"
+    },
+    {
+      "number": 25,
+      "content": "Olympique de Marsella"
+    },
+    {
+      "number": 26,
+      "content": "Ajax de Ámsterdam"
+    },
+    {
+      "number": 27,
+      "content": "Benfica"
+    },
+    {
+      "number": 28,
+      "content": "Oporto"
+    },
+    {
+      "number": 29,
+      "content": "Celtic de Glasgow"
+    },
+    {
+      "number": 30,
+      "content": "Boca Juniors"
+    },
+    {
+      "number": 31,
+      "content": "River Plate"
+    },
+    {
+      "number": 32,
+      "content": "Champions League"
+    },
+    {
+      "number": 33,
+      "content": "Europa League"
+    },
+    {
+      "number": 34,
+      "content": "LaLiga"
+    },
+    {
+      "number": 35,
+      "content": "Premier League"
+    },
+    {
+      "number": 36,
+      "content": "Serie A"
+    },
+    {
+      "number": 37,
+      "content": "Bundesliga"
+    },
+    {
+      "number": 38,
+      "content": "Ligue 1"
+    },
+    {
+      "number": 39,
+      "content": "Copa del Rey"
+    },
+    {
+      "number": 40,
+      "content": "RCD Espanyol"
+    },
+    {
+      "number": 41,
+      "content": "Getafe CF"
+    },
+    {
+      "number": 42,
+      "content": "Rayo Vallecano"
+    },
+    {
+      "number": 43,
+      "content": "CA Osasuna"
+    },
+    {
+      "number": 44,
+      "content": "RCD Mallorca"
+    },
+    {
+      "number": 45,
+      "content": "UD Las Palmas"
+    },
+    {
+      "number": 46,
+      "content": "Girona FC"
+    },
+    {
+      "number": 47,
+      "content": "Deportivo Alavés"
+    },
+    {
+      "number": 48,
+      "content": "Real Valladolid"
+    },
+    {
+      "number": 49,
+      "content": "Deportivo de La Coruña"
+    },
+    {
+      "number": 50,
+      "content": "Real Zaragoza"
+    },
+    {
+      "number": 51,
+      "content": "Málaga CF"
+    },
+    {
+      "number": 52,
+      "content": "Sporting de Gijón"
+    },
+    {
+      "number": 53,
+      "content": "Real Oviedo"
+    },
+    {
+      "number": 54,
+      "content": "Cádiz CF"
+    },
+    {
+      "number": 55,
+      "content": "Granada CF"
+    },
+    {
+      "number": 56,
+      "content": "Elche CF"
+    },
+    {
+      "number": 57,
+      "content": "Levante UD"
+    },
+    {
+      "number": 58,
+      "content": "UD Almería"
+    },
+    {
+      "number": 59,
+      "content": "CD Leganés"
+    },
+    {
+      "number": 60,
+      "content": "SD Eibar"
+    },
+    {
+      "number": 61,
+      "content": "CD Tenerife"
+    },
+    {
+      "number": 62,
+      "content": "Racing de Santander"
+    },
+    {
+      "number": 63,
+      "content": "Newcastle United"
+    },
+    {
+      "number": 64,
+      "content": "Leicester City"
+    },
+    {
+      "number": 65,
+      "content": "Lazio"
+    },
+    {
+      "number": 66,
+      "content": "Bayer Leverkusen"
+    },
+    {
+      "number": 67,
+      "content": "Sporting de Portugal"
+    },
+    {
+      "number": 68,
+      "content": "Galatasaray"
+    },
+    {
+      "number": 69,
+      "content": "Inter Miami"
+    },
+    {
+      "number": 70,
+      "content": "Al-Nassr"
+    },
+    {
+      "number": 71,
+      "content": "Mundial de Clubes"
+    },
+    {
+      "number": 72,
+      "content": "Supercopa de España"
+    },
+    {
+      "number": 73,
+      "content": "Eurocopa"
+    },
+    {
+      "number": 74,
+      "content": "Copa América"
+    },
+    {
+      "number": 75,
+      "content": "Copa Libertadores"
+    },
+    {
+      "number": 76,
+      "content": "Mundial de fútbol"
+    },
+    {
+      "number": 77,
+      "content": "Segunda División"
+    },
+    {
+      "number": 78,
+      "content": "Juegos Olímpicos"
+    },
+    {
+      "number": 79,
+      "content": "Kings League"
+    },
+    {
+      "number": 80,
+      "content": "El Clásico"
+    },
+    {
+      "number": 81,
+      "content": "Real Recreativo de Huelva"
+    }
+  ]
+}

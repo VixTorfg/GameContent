@@ -1,0 +1,286 @@
+{
+  "id": "generos-musicales",
+  "name": "Géneros musicales",
+  "version": 2,
+  "theme": "Arte y música",
+  "subtheme": "Géneros musicales",
+  "description": "Del gregoriano al trap: cada carta es un género que suena distinto. Descríbelo, resúmelo en una palabra y, si toca, báilalo delante de tu equipo.",
+  "language": "es",
+  "cardCount": 67,
+  "aesthetics": {
+    "colorPrimary": "#4A2C6B",
+    "colorSecondary": "#F2B33D",
+    "colorText": "#FFF8E7",
+    "emoji": "🎶"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Rock and roll"
+    },
+    {
+      "number": 2,
+      "content": "Heavy metal"
+    },
+    {
+      "number": 3,
+      "content": "Punk"
+    },
+    {
+      "number": 4,
+      "content": "Grunge"
+    },
+    {
+      "number": 5,
+      "content": "Indie"
+    },
+    {
+      "number": 6,
+      "content": "Pop"
+    },
+    {
+      "number": 7,
+      "content": "K-pop"
+    },
+    {
+      "number": 8,
+      "content": "Jazz"
+    },
+    {
+      "number": 9,
+      "content": "Swing"
+    },
+    {
+      "number": 10,
+      "content": "Blues"
+    },
+    {
+      "number": 11,
+      "content": "Soul"
+    },
+    {
+      "number": 12,
+      "content": "Góspel"
+    },
+    {
+      "number": 13,
+      "content": "Funk"
+    },
+    {
+      "number": 14,
+      "content": "Disco"
+    },
+    {
+      "number": 15,
+      "content": "Hip hop"
+    },
+    {
+      "number": 16,
+      "content": "Trap"
+    },
+    {
+      "number": 17,
+      "content": "Reguetón"
+    },
+    {
+      "number": 18,
+      "content": "Reggae"
+    },
+    {
+      "number": 19,
+      "content": "Salsa"
+    },
+    {
+      "number": 20,
+      "content": "Merengue"
+    },
+    {
+      "number": 21,
+      "content": "Bachata"
+    },
+    {
+      "number": 22,
+      "content": "Cumbia"
+    },
+    {
+      "number": 23,
+      "content": "Tango"
+    },
+    {
+      "number": 24,
+      "content": "Bolero"
+    },
+    {
+      "number": 25,
+      "content": "Mambo"
+    },
+    {
+      "number": 26,
+      "content": "Chachachá"
+    },
+    {
+      "number": 27,
+      "content": "Samba"
+    },
+    {
+      "number": 28,
+      "content": "Bossa nova"
+    },
+    {
+      "number": 29,
+      "content": "Sevillanas"
+    },
+    {
+      "number": 30,
+      "content": "Copla"
+    },
+    {
+      "number": 31,
+      "content": "Pasodoble"
+    },
+    {
+      "number": 32,
+      "content": "Jota"
+    },
+    {
+      "number": 33,
+      "content": "Zarzuela"
+    },
+    {
+      "number": 34,
+      "content": "Ópera"
+    },
+    {
+      "number": 35,
+      "content": "Música clásica"
+    },
+    {
+      "number": 36,
+      "content": "Canto gregoriano"
+    },
+    {
+      "number": 37,
+      "content": "Flamenco"
+    },
+    {
+      "number": 38,
+      "content": "Rumba"
+    },
+    {
+      "number": 39,
+      "content": "Country"
+    },
+    {
+      "number": 40,
+      "content": "Tecno"
+    },
+    {
+      "number": 41,
+      "content": "House"
+    },
+    {
+      "number": 42,
+      "content": "Música electrónica"
+    },
+    {
+      "number": 43,
+      "content": "Rap"
+    },
+    {
+      "number": 44,
+      "content": "R&B"
+    },
+    {
+      "number": 45,
+      "content": "Balada"
+    },
+    {
+      "number": 46,
+      "content": "Ranchera"
+    },
+    {
+      "number": 47,
+      "content": "Vals"
+    },
+    {
+      "number": 48,
+      "content": "Polca"
+    },
+    {
+      "number": 49,
+      "content": "Zumba"
+    },
+    {
+      "number": 50,
+      "content": "Perreo"
+    },
+    {
+      "number": 51,
+      "content": "Villancico"
+    },
+    {
+      "number": 52,
+      "content": "Nana"
+    },
+    {
+      "number": 53,
+      "content": "Himno"
+    },
+    {
+      "number": 54,
+      "content": "Marcha militar"
+    },
+    {
+      "number": 55,
+      "content": "Banda sonora"
+    },
+    {
+      "number": 56,
+      "content": "Musical"
+    },
+    {
+      "number": 57,
+      "content": "Música celta"
+    },
+    {
+      "number": 58,
+      "content": "Chotis"
+    },
+    {
+      "number": 59,
+      "content": "Sardana"
+    },
+    {
+      "number": 60,
+      "content": "Charlestón"
+    },
+    {
+      "number": 61,
+      "content": "Twist"
+    },
+    {
+      "number": 62,
+      "content": "Can-can"
+    },
+    {
+      "number": 63,
+      "content": "Lambada"
+    },
+    {
+      "number": 64,
+      "content": "Chirigota"
+    },
+    {
+      "number": 65,
+      "content": "Serenata"
+    },
+    {
+      "number": 66,
+      "content": "Canción infantil"
+    },
+    {
+      "number": 67,
+      "content": "Sintonía"
+    }
+  ]
+}

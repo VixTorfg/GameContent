@@ -1,0 +1,442 @@
+{
+  "id": "pop-de-los-2000",
+  "name": "Pop de los 2000",
+  "version": 1,
+  "theme": "Fiesta",
+  "subtheme": "Pop de los 2000",
+  "description": "Del Aserejé a Poker Face: los temazos que sonaban en el coche, en el MP3 y en todas las verbenas. Tararéalos y que tu equipo los cace al vuelo.",
+  "language": "es",
+  "cardCount": 106,
+  "aesthetics": {
+    "colorPrimary": "#C2185B",
+    "colorSecondary": "#4DD0E1",
+    "colorText": "#FFFFFF",
+    "emoji": "💿"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Aserejé"
+    },
+    {
+      "number": 2,
+      "content": "Toxic"
+    },
+    {
+      "number": 3,
+      "content": "Rosas"
+    },
+    {
+      "number": 4,
+      "content": "Oops!... I Did It Again"
+    },
+    {
+      "number": 5,
+      "content": "La playa"
+    },
+    {
+      "number": 6,
+      "content": "Puedes contar conmigo"
+    },
+    {
+      "number": 7,
+      "content": "Womanizer"
+    },
+    {
+      "number": 8,
+      "content": "Muñeca de trapo"
+    },
+    {
+      "number": 9,
+      "content": "Crazy in Love"
+    },
+    {
+      "number": 10,
+      "content": "Dulce locura"
+    },
+    {
+      "number": 11,
+      "content": "Sin ti no soy nada"
+    },
+    {
+      "number": 12,
+      "content": "Single Ladies"
+    },
+    {
+      "number": 13,
+      "content": "El universo sobre mí"
+    },
+    {
+      "number": 14,
+      "content": "Días de verano"
+    },
+    {
+      "number": 15,
+      "content": "Halo"
+    },
+    {
+      "number": 16,
+      "content": "Marta, Sebas, Guille y los demás"
+    },
+    {
+      "number": 17,
+      "content": "Umbrella"
+    },
+    {
+      "number": 18,
+      "content": "Vino tinto"
+    },
+    {
+      "number": 19,
+      "content": "Zapatillas"
+    },
+    {
+      "number": 20,
+      "content": "Don't Stop the Music"
+    },
+    {
+      "number": 21,
+      "content": "Besos"
+    },
+    {
+      "number": 22,
+      "content": "Puede ser"
+    },
+    {
+      "number": 23,
+      "content": "Poker Face"
+    },
+    {
+      "number": 24,
+      "content": "Volverá"
+    },
+    {
+      "number": 25,
+      "content": "Bad Romance"
+    },
+    {
+      "number": 26,
+      "content": "La madre de José"
+    },
+    {
+      "number": 27,
+      "content": "Peter Pan"
+    },
+    {
+      "number": 28,
+      "content": "Just Dance"
+    },
+    {
+      "number": 29,
+      "content": "Ave María"
+    },
+    {
+      "number": 30,
+      "content": "Bulería"
+    },
+    {
+      "number": 31,
+      "content": "Paparazzi"
+    },
+    {
+      "number": 32,
+      "content": "Lloraré las penas"
+    },
+    {
+      "number": 33,
+      "content": "I Gotta Feeling"
+    },
+    {
+      "number": 34,
+      "content": "Escondidos"
+    },
+    {
+      "number": 35,
+      "content": "Mi música es tu voz"
+    },
+    {
+      "number": 36,
+      "content": "Where Is the Love?"
+    },
+    {
+      "number": 37,
+      "content": "Europe's Living a Celebration"
+    },
+    {
+      "number": 38,
+      "content": "Caminando por la vida"
+    },
+    {
+      "number": 39,
+      "content": "Can't Get You Out of My Head"
+    },
+    {
+      "number": 40,
+      "content": "Un violinista en tu tejado"
+    },
+    {
+      "number": 41,
+      "content": "Viva la Vida"
+    },
+    {
+      "number": 42,
+      "content": "Princesas"
+    },
+    {
+      "number": 43,
+      "content": "Soldadito marinero"
+    },
+    {
+      "number": 44,
+      "content": "Yellow"
+    },
+    {
+      "number": 45,
+      "content": "Por la boca vive el pez"
+    },
+    {
+      "number": 46,
+      "content": "Antes de que cuente diez"
+    },
+    {
+      "number": 47,
+      "content": "Hey Ya!"
+    },
+    {
+      "number": 48,
+      "content": "La camisa negra"
+    },
+    {
+      "number": 49,
+      "content": "You're Beautiful"
+    },
+    {
+      "number": 50,
+      "content": "A Dios le pido"
+    },
+    {
+      "number": 51,
+      "content": "Me enamora"
+    },
+    {
+      "number": 52,
+      "content": "Bad Day"
+    },
+    {
+      "number": 53,
+      "content": "Suerte"
+    },
+    {
+      "number": 54,
+      "content": "La tortura"
+    },
+    {
+      "number": 55,
+      "content": "Rehab"
+    },
+    {
+      "number": 56,
+      "content": "Loba"
+    },
+    {
+      "number": 57,
+      "content": "Who Let the Dogs Out"
+    },
+    {
+      "number": 58,
+      "content": "Hips Don't Lie"
+    },
+    {
+      "number": 59,
+      "content": "Ni una sola palabra"
+    },
+    {
+      "number": 60,
+      "content": "Dragostea Din Tei"
+    },
+    {
+      "number": 61,
+      "content": "No es lo mismo"
+    },
+    {
+      "number": 62,
+      "content": "Hung Up"
+    },
+    {
+      "number": 63,
+      "content": "Bonito"
+    },
+    {
+      "number": 64,
+      "content": "El secreto de las tortugas"
+    },
+    {
+      "number": 65,
+      "content": "It's My Life"
+    },
+    {
+      "number": 66,
+      "content": "Son de amores"
+    },
+    {
+      "number": 67,
+      "content": "Tenía tanto que darte"
+    },
+    {
+      "number": 68,
+      "content": "Beautiful Day"
+    },
+    {
+      "number": 69,
+      "content": "El sol no regresa"
+    },
+    {
+      "number": 70,
+      "content": "I Kissed a Girl"
+    },
+    {
+      "number": 71,
+      "content": "Limón y sal"
+    },
+    {
+      "number": 72,
+      "content": "Rebelde"
+    },
+    {
+      "number": 73,
+      "content": "Hot n Cold"
+    },
+    {
+      "number": 74,
+      "content": "No me doy por vencido"
+    },
+    {
+      "number": 75,
+      "content": "Colgando en tus manos"
+    },
+    {
+      "number": 76,
+      "content": "Complicated"
+    },
+    {
+      "number": 77,
+      "content": "Color esperanza"
+    },
+    {
+      "number": 78,
+      "content": "Girlfriend"
+    },
+    {
+      "number": 79,
+      "content": "Dile que la quiero"
+    },
+    {
+      "number": 80,
+      "content": "Yo quiero bailar"
+    },
+    {
+      "number": 81,
+      "content": "Bring Me to Life"
+    },
+    {
+      "number": 82,
+      "content": "La bomba"
+    },
+    {
+      "number": 83,
+      "content": "Baila el Chiki Chiki"
+    },
+    {
+      "number": 84,
+      "content": "I'm Yours"
+    },
+    {
+      "number": 85,
+      "content": "Nada fue un error"
+    },
+    {
+      "number": 86,
+      "content": "Tik Tok"
+    },
+    {
+      "number": 87,
+      "content": "Me gustas tú"
+    },
+    {
+      "number": 88,
+      "content": "Malo"
+    },
+    {
+      "number": 89,
+      "content": "Hey, Soul Sister"
+    },
+    {
+      "number": 90,
+      "content": "Sobreviviré"
+    },
+    {
+      "number": 91,
+      "content": "Torero"
+    },
+    {
+      "number": 92,
+      "content": "Love Story"
+    },
+    {
+      "number": 93,
+      "content": "Héroe"
+    },
+    {
+      "number": 94,
+      "content": "Seven Nation Army"
+    },
+    {
+      "number": 95,
+      "content": "Devuélveme la vida"
+    },
+    {
+      "number": 96,
+      "content": "Sin miedo a nada"
+    },
+    {
+      "number": 97,
+      "content": "Rock DJ"
+    },
+    {
+      "number": 98,
+      "content": "Niña piensa en ti"
+    },
+    {
+      "number": 99,
+      "content": "La lista de la compra"
+    },
+    {
+      "number": 100,
+      "content": "All the Things She Said"
+    },
+    {
+      "number": 101,
+      "content": "Amo a Laura"
+    },
+    {
+      "number": 102,
+      "content": "Murder on the Dancefloor"
+    },
+    {
+      "number": 103,
+      "content": "Opá, yo viazé un corrá"
+    },
+    {
+      "number": 104,
+      "content": "Física o química"
+    },
+    {
+      "number": 105,
+      "content": "Get the Party Started"
+    },
+    {
+      "number": 106,
+      "content": "Quiero ser"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "id": "villanos-famosos",
+  "name": "Villanos famosos",
+  "version": 2,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Villanos famosos",
+  "description": "Máscaras, risas siniestras y planes maléficos: haz que tu equipo adivine a los malos más temibles de la pantalla antes de que se acabe el tiempo.",
+  "language": "es",
+  "cardCount": 71,
+  "aesthetics": {
+    "colorPrimary": "#2B1B3D",
+    "colorSecondary": "#9B2242",
+    "colorText": "#F5E9DC",
+    "emoji": "😈"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Darth Vader"
+    },
+    {
+      "number": 2,
+      "content": "Emperador Palpatine"
+    },
+    {
+      "number": 3,
+      "content": "Darth Maul"
+    },
+    {
+      "number": 4,
+      "content": "Jabba el Hutt"
+    },
+    {
+      "number": 5,
+      "content": "Lord Voldemort"
+    },
+    {
+      "number": 6,
+      "content": "Bellatrix Lestrange"
+    },
+    {
+      "number": 7,
+      "content": "Sauron"
+    },
+    {
+      "number": 8,
+      "content": "Hannibal Lecter"
+    },
+    {
+      "number": 9,
+      "content": "Norman Bates"
+    },
+    {
+      "number": 10,
+      "content": "Pennywise"
+    },
+    {
+      "number": 11,
+      "content": "Freddy Krueger"
+    },
+    {
+      "number": 12,
+      "content": "Jason Voorhees"
+    },
+    {
+      "number": 13,
+      "content": "Michael Myers"
+    },
+    {
+      "number": 14,
+      "content": "Agente Smith"
+    },
+    {
+      "number": 15,
+      "content": "Tony Montana"
+    },
+    {
+      "number": 16,
+      "content": "Profesor Moriarty"
+    },
+    {
+      "number": 17,
+      "content": "Walter White"
+    },
+    {
+      "number": 18,
+      "content": "Cersei Lannister"
+    },
+    {
+      "number": 19,
+      "content": "Rey de la Noche"
+    },
+    {
+      "number": 20,
+      "content": "Cruella de Vil"
+    },
+    {
+      "number": 21,
+      "content": "Maléfica"
+    },
+    {
+      "number": 22,
+      "content": "Úrsula"
+    },
+    {
+      "number": 23,
+      "content": "Jafar"
+    },
+    {
+      "number": 24,
+      "content": "Scar"
+    },
+    {
+      "number": 25,
+      "content": "Reina de Corazones"
+    },
+    {
+      "number": 26,
+      "content": "Shere Khan"
+    },
+    {
+      "number": 27,
+      "content": "Gastón"
+    },
+    {
+      "number": 28,
+      "content": "Bruja malvada del Oeste"
+    },
+    {
+      "number": 29,
+      "content": "Madrastra de Cenicienta"
+    },
+    {
+      "number": 30,
+      "content": "Bane"
+    },
+    {
+      "number": 31,
+      "content": "Dos Caras"
+    },
+    {
+      "number": 32,
+      "content": "Joker"
+    },
+    {
+      "number": 33,
+      "content": "Thanos"
+    },
+    {
+      "number": 34,
+      "content": "Loki"
+    },
+    {
+      "number": 35,
+      "content": "Lex Luthor"
+    },
+    {
+      "number": 36,
+      "content": "Duende Verde"
+    },
+    {
+      "number": 37,
+      "content": "Magneto"
+    },
+    {
+      "number": 38,
+      "content": "Venom"
+    },
+    {
+      "number": 39,
+      "content": "Ultrón"
+    },
+    {
+      "number": 40,
+      "content": "Doctor Octopus"
+    },
+    {
+      "number": 41,
+      "content": "Harley Quinn"
+    },
+    {
+      "number": 42,
+      "content": "Pingüino"
+    },
+    {
+      "number": 43,
+      "content": "Catwoman"
+    },
+    {
+      "number": 44,
+      "content": "Capitán Garfio"
+    },
+    {
+      "number": 45,
+      "content": "Hades"
+    },
+    {
+      "number": 46,
+      "content": "Frollo"
+    },
+    {
+      "number": 47,
+      "content": "Lord Farquaad"
+    },
+    {
+      "number": 48,
+      "content": "Hada Madrina de Shrek"
+    },
+    {
+      "number": 49,
+      "content": "Drácula"
+    },
+    {
+      "number": 50,
+      "content": "El lobo feroz"
+    },
+    {
+      "number": 51,
+      "content": "La bruja de Blancanieves"
+    },
+    {
+      "number": 52,
+      "content": "Gollum"
+    },
+    {
+      "number": 53,
+      "content": "Draco Malfoy"
+    },
+    {
+      "number": 54,
+      "content": "Chucky"
+    },
+    {
+      "number": 55,
+      "content": "Ghostface"
+    },
+    {
+      "number": 56,
+      "content": "Leatherface"
+    },
+    {
+      "number": 57,
+      "content": "Annabelle"
+    },
+    {
+      "number": 58,
+      "content": "Alien"
+    },
+    {
+      "number": 59,
+      "content": "Depredador"
+    },
+    {
+      "number": 60,
+      "content": "Terminator"
+    },
+    {
+      "number": 61,
+      "content": "Tiburón"
+    },
+    {
+      "number": 62,
+      "content": "Gargamel"
+    },
+    {
+      "number": 63,
+      "content": "Skeletor"
+    },
+    {
+      "number": 64,
+      "content": "Freezer"
+    },
+    {
+      "number": 65,
+      "content": "Team Rocket"
+    },
+    {
+      "number": 66,
+      "content": "Bowser"
+    },
+    {
+      "number": 67,
+      "content": "Señor Burns"
+    },
+    {
+      "number": 68,
+      "content": "Actor Secundario Bob"
+    },
+    {
+      "number": 69,
+      "content": "Joffrey Baratheon"
+    },
+    {
+      "number": 70,
+      "content": "Doctor Maligno"
+    },
+    {
+      "number": 71,
+      "content": "El Grinch"
+    }
+  ]
+}

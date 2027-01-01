@@ -1,0 +1,354 @@
+{
+  "id": "rugby-y-deportes-de-contacto",
+  "name": "Rugby y deportes de contacto",
+  "version": 2,
+  "theme": "Deportes",
+  "subtheme": "Rugby y deportes de contacto",
+  "description": "Melés, nocauts y terceros tiempos: un mazo para los que no temen el barro ni los golpes. Agárrate fuerte y haz adivinar sin soltar el balón.",
+  "language": "es",
+  "cardCount": 84,
+  "aesthetics": {
+    "colorPrimary": "#14532D",
+    "colorSecondary": "#B45309",
+    "colorText": "#F5F5F4",
+    "emoji": "🏉"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Rugby"
+    },
+    {
+      "number": 2,
+      "content": "Melé"
+    },
+    {
+      "number": 3,
+      "content": "Ensayo"
+    },
+    {
+      "number": 4,
+      "content": "Palos de rugby"
+    },
+    {
+      "number": 5,
+      "content": "Tercer tiempo"
+    },
+    {
+      "number": 6,
+      "content": "Haka"
+    },
+    {
+      "number": 7,
+      "content": "All Blacks"
+    },
+    {
+      "number": 8,
+      "content": "Seis Naciones"
+    },
+    {
+      "number": 9,
+      "content": "Mundial de rugby"
+    },
+    {
+      "number": 10,
+      "content": "Oreja de coliflor"
+    },
+    {
+      "number": 11,
+      "content": "Botas de tacos"
+    },
+    {
+      "number": 12,
+      "content": "Boxeo"
+    },
+    {
+      "number": 13,
+      "content": "Cuadrilátero"
+    },
+    {
+      "number": 14,
+      "content": "Guantes de boxeo"
+    },
+    {
+      "number": 15,
+      "content": "Saco de boxeo"
+    },
+    {
+      "number": 16,
+      "content": "Nocaut"
+    },
+    {
+      "number": 17,
+      "content": "Gancho"
+    },
+    {
+      "number": 18,
+      "content": "Campana del ring"
+    },
+    {
+      "number": 19,
+      "content": "Tirar la toalla"
+    },
+    {
+      "number": 20,
+      "content": "Cinturón de campeón"
+    },
+    {
+      "number": 21,
+      "content": "Muhammad Ali"
+    },
+    {
+      "number": 22,
+      "content": "Placaje"
+    },
+    {
+      "number": 23,
+      "content": "Balón ovalado"
+    },
+    {
+      "number": 24,
+      "content": "Protector bucal"
+    },
+    {
+      "number": 25,
+      "content": "Capitán"
+    },
+    {
+      "number": 26,
+      "content": "Árbitro"
+    },
+    {
+      "number": 27,
+      "content": "Tarjeta amarilla"
+    },
+    {
+      "number": 28,
+      "content": "Pasillo de honor"
+    },
+    {
+      "number": 29,
+      "content": "Kickboxing"
+    },
+    {
+      "number": 30,
+      "content": "Muay thai"
+    },
+    {
+      "number": 31,
+      "content": "Artes marciales mixtas"
+    },
+    {
+      "number": 32,
+      "content": "UFC"
+    },
+    {
+      "number": 33,
+      "content": "Lucha libre"
+    },
+    {
+      "number": 34,
+      "content": "Sumo"
+    },
+    {
+      "number": 35,
+      "content": "Judo"
+    },
+    {
+      "number": 36,
+      "content": "Kárate"
+    },
+    {
+      "number": 37,
+      "content": "Taekwondo"
+    },
+    {
+      "number": 38,
+      "content": "Jiu-jitsu"
+    },
+    {
+      "number": 39,
+      "content": "Kung fu"
+    },
+    {
+      "number": 40,
+      "content": "Capoeira"
+    },
+    {
+      "number": 41,
+      "content": "Esgrima"
+    },
+    {
+      "number": 42,
+      "content": "Lucha grecorromana"
+    },
+    {
+      "number": 43,
+      "content": "Uppercut"
+    },
+    {
+      "number": 44,
+      "content": "Patada giratoria"
+    },
+    {
+      "number": 45,
+      "content": "Rodillazo"
+    },
+    {
+      "number": 46,
+      "content": "Codazo"
+    },
+    {
+      "number": 47,
+      "content": "Llave"
+    },
+    {
+      "number": 48,
+      "content": "Derribo"
+    },
+    {
+      "number": 49,
+      "content": "Estrangulación"
+    },
+    {
+      "number": 50,
+      "content": "Golpe bajo"
+    },
+    {
+      "number": 51,
+      "content": "Esquivar"
+    },
+    {
+      "number": 52,
+      "content": "Guardia"
+    },
+    {
+      "number": 53,
+      "content": "Cuenta hasta diez"
+    },
+    {
+      "number": 54,
+      "content": "Pesaje"
+    },
+    {
+      "number": 55,
+      "content": "Peso pluma"
+    },
+    {
+      "number": 56,
+      "content": "Peso pesado"
+    },
+    {
+      "number": 57,
+      "content": "Chica del cartel"
+    },
+    {
+      "number": 58,
+      "content": "Jaula octogonal"
+    },
+    {
+      "number": 59,
+      "content": "Tatami"
+    },
+    {
+      "number": 60,
+      "content": "Kimono"
+    },
+    {
+      "number": 61,
+      "content": "Cinturón negro"
+    },
+    {
+      "number": 62,
+      "content": "Dojo"
+    },
+    {
+      "number": 63,
+      "content": "Vendas en las manos"
+    },
+    {
+      "number": 64,
+      "content": "Saltar a la comba"
+    },
+    {
+      "number": 65,
+      "content": "Casco protector"
+    },
+    {
+      "number": 66,
+      "content": "Ojo morado"
+    },
+    {
+      "number": 67,
+      "content": "Nariz rota"
+    },
+    {
+      "number": 68,
+      "content": "Máscara de luchador"
+    },
+    {
+      "number": 69,
+      "content": "Salto desde las cuerdas"
+    },
+    {
+      "number": 70,
+      "content": "Silletazo"
+    },
+    {
+      "number": 71,
+      "content": "Mike Tyson"
+    },
+    {
+      "number": 72,
+      "content": "Rocky Balboa"
+    },
+    {
+      "number": 73,
+      "content": "Floyd Mayweather"
+    },
+    {
+      "number": 74,
+      "content": "Canelo Álvarez"
+    },
+    {
+      "number": 75,
+      "content": "Conor McGregor"
+    },
+    {
+      "number": 76,
+      "content": "Ilia Topuria"
+    },
+    {
+      "number": 77,
+      "content": "Bruce Lee"
+    },
+    {
+      "number": 78,
+      "content": "Jackie Chan"
+    },
+    {
+      "number": 79,
+      "content": "Chuck Norris"
+    },
+    {
+      "number": 80,
+      "content": "John Cena"
+    },
+    {
+      "number": 81,
+      "content": "The Rock"
+    },
+    {
+      "number": 82,
+      "content": "Hulk Hogan"
+    },
+    {
+      "number": 83,
+      "content": "Rey Mysterio"
+    },
+    {
+      "number": 84,
+      "content": "El Santo"
+    }
+  ]
+}

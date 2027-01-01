@@ -1,0 +1,318 @@
+{
+  "id": "antiguo-egipto",
+  "name": "Antiguo Egipto",
+  "version": 2,
+  "theme": "Historia",
+  "subtheme": "Antiguo Egipto",
+  "description": "Faraones, dioses con cabeza de animal y tumbas selladas: descifra el enigma del Nilo antes de que se agote el tiempo.",
+  "language": "es",
+  "cardCount": 75,
+  "aesthetics": {
+    "colorPrimary": "#1C3F94",
+    "colorSecondary": "#D4AF37",
+    "colorText": "#FFF8E1",
+    "emoji": "𓂀"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Faraón"
+    },
+    {
+      "number": 2,
+      "content": "Tutankamón"
+    },
+    {
+      "number": 3,
+      "content": "Cleopatra"
+    },
+    {
+      "number": 4,
+      "content": "Ramsés II"
+    },
+    {
+      "number": 5,
+      "content": "Nefertiti"
+    },
+    {
+      "number": 6,
+      "content": "Keops"
+    },
+    {
+      "number": 7,
+      "content": "La Esfinge"
+    },
+    {
+      "number": 8,
+      "content": "Valle de los Reyes"
+    },
+    {
+      "number": 9,
+      "content": "Obelisco"
+    },
+    {
+      "number": 10,
+      "content": "Jeroglíficos"
+    },
+    {
+      "number": 11,
+      "content": "Piedra de Rosetta"
+    },
+    {
+      "number": 12,
+      "content": "Papiro"
+    },
+    {
+      "number": 13,
+      "content": "Escriba"
+    },
+    {
+      "number": 14,
+      "content": "Sarcófago"
+    },
+    {
+      "number": 15,
+      "content": "Tumba"
+    },
+    {
+      "number": 16,
+      "content": "Máscara de Tutankamón"
+    },
+    {
+      "number": 17,
+      "content": "Embalsamar"
+    },
+    {
+      "number": 18,
+      "content": "Escarabajo sagrado"
+    },
+    {
+      "number": 19,
+      "content": "Ojo de Horus"
+    },
+    {
+      "number": 20,
+      "content": "Ra"
+    },
+    {
+      "number": 21,
+      "content": "Osiris"
+    },
+    {
+      "number": 22,
+      "content": "Isis"
+    },
+    {
+      "number": 23,
+      "content": "Anubis"
+    },
+    {
+      "number": 24,
+      "content": "Horus"
+    },
+    {
+      "number": 25,
+      "content": "Maldición del faraón"
+    },
+    {
+      "number": 26,
+      "content": "Pirámide"
+    },
+    {
+      "number": 27,
+      "content": "Momia"
+    },
+    {
+      "number": 28,
+      "content": "Río Nilo"
+    },
+    {
+      "number": 29,
+      "content": "Desierto"
+    },
+    {
+      "number": 30,
+      "content": "Oasis"
+    },
+    {
+      "number": 31,
+      "content": "Alejandría"
+    },
+    {
+      "number": 32,
+      "content": "Luxor"
+    },
+    {
+      "number": 33,
+      "content": "Abu Simbel"
+    },
+    {
+      "number": 34,
+      "content": "Biblioteca de Alejandría"
+    },
+    {
+      "number": 35,
+      "content": "Faro de Alejandría"
+    },
+    {
+      "number": 36,
+      "content": "Julio César"
+    },
+    {
+      "number": 37,
+      "content": "Marco Antonio"
+    },
+    {
+      "number": 38,
+      "content": "Moisés"
+    },
+    {
+      "number": 39,
+      "content": "Más allá"
+    },
+    {
+      "number": 40,
+      "content": "Vendas"
+    },
+    {
+      "number": 41,
+      "content": "Amuleto"
+    },
+    {
+      "number": 42,
+      "content": "Trampa en la pirámide"
+    },
+    {
+      "number": 43,
+      "content": "Pasadizo secreto"
+    },
+    {
+      "number": 44,
+      "content": "Excavación"
+    },
+    {
+      "number": 45,
+      "content": "Arqueólogo"
+    },
+    {
+      "number": 46,
+      "content": "Cobra"
+    },
+    {
+      "number": 47,
+      "content": "Cocodrilo"
+    },
+    {
+      "number": 48,
+      "content": "Gato"
+    },
+    {
+      "number": 49,
+      "content": "Halcón"
+    },
+    {
+      "number": 50,
+      "content": "Camello"
+    },
+    {
+      "number": 51,
+      "content": "Hipopótamo"
+    },
+    {
+      "number": 52,
+      "content": "Chacal"
+    },
+    {
+      "number": 53,
+      "content": "Escorpión"
+    },
+    {
+      "number": 54,
+      "content": "Flor de loto"
+    },
+    {
+      "number": 55,
+      "content": "Barba postiza"
+    },
+    {
+      "number": 56,
+      "content": "Trono de oro"
+    },
+    {
+      "number": 57,
+      "content": "Pintura de ojos"
+    },
+    {
+      "number": 58,
+      "content": "Peluca"
+    },
+    {
+      "number": 59,
+      "content": "Sandalias"
+    },
+    {
+      "number": 60,
+      "content": "Esclavo"
+    },
+    {
+      "number": 61,
+      "content": "Constructor de pirámides"
+    },
+    {
+      "number": 62,
+      "content": "Bloque de piedra"
+    },
+    {
+      "number": 63,
+      "content": "Rampa"
+    },
+    {
+      "number": 64,
+      "content": "Campesino"
+    },
+    {
+      "number": 65,
+      "content": "Sacerdote"
+    },
+    {
+      "number": 66,
+      "content": "Soldado"
+    },
+    {
+      "number": 67,
+      "content": "Carro de guerra"
+    },
+    {
+      "number": 68,
+      "content": "Arco y flecha"
+    },
+    {
+      "number": 69,
+      "content": "Cerveza"
+    },
+    {
+      "number": 70,
+      "content": "Pan"
+    },
+    {
+      "number": 71,
+      "content": "Arpa"
+    },
+    {
+      "number": 72,
+      "content": "Bailarina"
+    },
+    {
+      "number": 73,
+      "content": "Abanico de plumas"
+    },
+    {
+      "number": 74,
+      "content": "Perfume"
+    },
+    {
+      "number": 75,
+      "content": "Las diez plagas"
+    }
+  ]
+}

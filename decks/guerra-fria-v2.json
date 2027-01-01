@@ -1,0 +1,322 @@
+{
+  "id": "guerra-fria",
+  "name": "Guerra Fría",
+  "version": 2,
+  "theme": "Historia",
+  "subtheme": "Guerra Fría",
+  "description": "Espías, misiles y un mundo partido en dos: haz adivinar cuarenta años de tensión entre bloques antes de que suene la sirena.",
+  "language": "es",
+  "cardCount": 76,
+  "aesthetics": {
+    "colorPrimary": "#1F2A44",
+    "colorSecondary": "#C62828",
+    "colorText": "#F5F1E6",
+    "emoji": "☢️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Guerra Fría"
+    },
+    {
+      "number": 2,
+      "content": "Telón de acero"
+    },
+    {
+      "number": 3,
+      "content": "Unión Soviética"
+    },
+    {
+      "number": 4,
+      "content": "Carrera espacial"
+    },
+    {
+      "number": 5,
+      "content": "OTAN"
+    },
+    {
+      "number": 6,
+      "content": "Pacto de Varsovia"
+    },
+    {
+      "number": 7,
+      "content": "Crisis de los misiles"
+    },
+    {
+      "number": 8,
+      "content": "Guerra de Vietnam"
+    },
+    {
+      "number": 9,
+      "content": "Napalm"
+    },
+    {
+      "number": 10,
+      "content": "John F. Kennedy"
+    },
+    {
+      "number": 11,
+      "content": "Richard Nixon"
+    },
+    {
+      "number": 12,
+      "content": "Ronald Reagan"
+    },
+    {
+      "number": 13,
+      "content": "Mijaíl Gorbachov"
+    },
+    {
+      "number": 14,
+      "content": "Mao Zedong"
+    },
+    {
+      "number": 15,
+      "content": "Perestroika"
+    },
+    {
+      "number": 16,
+      "content": "Bomba atómica"
+    },
+    {
+      "number": 17,
+      "content": "Hongo nuclear"
+    },
+    {
+      "number": 18,
+      "content": "Misil"
+    },
+    {
+      "number": 19,
+      "content": "Búnker"
+    },
+    {
+      "number": 20,
+      "content": "Botón rojo"
+    },
+    {
+      "number": 21,
+      "content": "Sirena antiaérea"
+    },
+    {
+      "number": 22,
+      "content": "Espía"
+    },
+    {
+      "number": 23,
+      "content": "Muro de Berlín"
+    },
+    {
+      "number": 24,
+      "content": "Estados Unidos"
+    },
+    {
+      "number": 25,
+      "content": "Moscú"
+    },
+    {
+      "number": 26,
+      "content": "Kremlin"
+    },
+    {
+      "number": 27,
+      "content": "Casa Blanca"
+    },
+    {
+      "number": 28,
+      "content": "Pentágono"
+    },
+    {
+      "number": 29,
+      "content": "Cuba"
+    },
+    {
+      "number": 30,
+      "content": "Plaza Roja"
+    },
+    {
+      "number": 31,
+      "content": "Corea del Norte"
+    },
+    {
+      "number": 32,
+      "content": "Iósif Stalin"
+    },
+    {
+      "number": 33,
+      "content": "Winston Churchill"
+    },
+    {
+      "number": 34,
+      "content": "Fidel Castro"
+    },
+    {
+      "number": 35,
+      "content": "Che Guevara"
+    },
+    {
+      "number": 36,
+      "content": "Margaret Thatcher"
+    },
+    {
+      "number": 37,
+      "content": "Juan Pablo II"
+    },
+    {
+      "number": 38,
+      "content": "Yuri Gagarin"
+    },
+    {
+      "number": 39,
+      "content": "Neil Armstrong"
+    },
+    {
+      "number": 40,
+      "content": "Laika"
+    },
+    {
+      "number": 41,
+      "content": "James Bond"
+    },
+    {
+      "number": 42,
+      "content": "CIA"
+    },
+    {
+      "number": 43,
+      "content": "KGB"
+    },
+    {
+      "number": 44,
+      "content": "Agente doble"
+    },
+    {
+      "number": 45,
+      "content": "Micrófono oculto"
+    },
+    {
+      "number": 46,
+      "content": "Teléfono rojo"
+    },
+    {
+      "number": 47,
+      "content": "Mensaje secreto"
+    },
+    {
+      "number": 48,
+      "content": "Maletín secreto"
+    },
+    {
+      "number": 49,
+      "content": "Gabardina"
+    },
+    {
+      "number": 50,
+      "content": "Avión espía"
+    },
+    {
+      "number": 51,
+      "content": "Detector de mentiras"
+    },
+    {
+      "number": 52,
+      "content": "Tinta invisible"
+    },
+    {
+      "number": 53,
+      "content": "Sputnik"
+    },
+    {
+      "number": 54,
+      "content": "Apolo 11"
+    },
+    {
+      "number": 55,
+      "content": "Cohete"
+    },
+    {
+      "number": 56,
+      "content": "Satélite"
+    },
+    {
+      "number": 57,
+      "content": "Submarino"
+    },
+    {
+      "number": 58,
+      "content": "Radar"
+    },
+    {
+      "number": 59,
+      "content": "Helicóptero"
+    },
+    {
+      "number": 60,
+      "content": "Tanque"
+    },
+    {
+      "number": 61,
+      "content": "Kalashnikov"
+    },
+    {
+      "number": 62,
+      "content": "Propaganda"
+    },
+    {
+      "number": 63,
+      "content": "Censura"
+    },
+    {
+      "number": 64,
+      "content": "Comunismo"
+    },
+    {
+      "number": 65,
+      "content": "Capitalismo"
+    },
+    {
+      "number": 66,
+      "content": "Hoz y martillo"
+    },
+    {
+      "number": 67,
+      "content": "Bandera roja"
+    },
+    {
+      "number": 68,
+      "content": "Desfile militar"
+    },
+    {
+      "number": 69,
+      "content": "Gulag"
+    },
+    {
+      "number": 70,
+      "content": "Apretón de manos"
+    },
+    {
+      "number": 71,
+      "content": "Chernóbil"
+    },
+    {
+      "number": 72,
+      "content": "Coca-Cola"
+    },
+    {
+      "number": 73,
+      "content": "Matrioska"
+    },
+    {
+      "number": 74,
+      "content": "Gorro ruso"
+    },
+    {
+      "number": 75,
+      "content": "Vodka"
+    },
+    {
+      "number": 76,
+      "content": "Tetris"
+    }
+  ]
+}

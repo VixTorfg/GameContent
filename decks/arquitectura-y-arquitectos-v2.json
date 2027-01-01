@@ -1,0 +1,330 @@
+{
+  "id": "arquitectura-y-arquitectos",
+  "name": "Arquitectura y arquitectos",
+  "version": 2,
+  "theme": "Arte y música",
+  "subtheme": "Arquitectura y arquitectos",
+  "description": "Columnas, cúpulas y genios del lápiz: construye con palabras, con una sola pista o a base de mímica los edificios que todos reconocen.",
+  "language": "es",
+  "cardCount": 78,
+  "aesthetics": {
+    "colorPrimary": "#2F4858",
+    "colorSecondary": "#D9B08C",
+    "colorText": "#FFFFFF",
+    "emoji": "🏛️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Antoni Gaudí"
+    },
+    {
+      "number": 2,
+      "content": "Norman Foster"
+    },
+    {
+      "number": 3,
+      "content": "Santiago Calatrava"
+    },
+    {
+      "number": 4,
+      "content": "Gustave Eiffel"
+    },
+    {
+      "number": 5,
+      "content": "Taj Mahal"
+    },
+    {
+      "number": 6,
+      "content": "Casa Batlló"
+    },
+    {
+      "number": 7,
+      "content": "Parque Güell"
+    },
+    {
+      "number": 8,
+      "content": "Ópera de Sídney"
+    },
+    {
+      "number": 9,
+      "content": "Burj Khalifa"
+    },
+    {
+      "number": 10,
+      "content": "Torres Petronas"
+    },
+    {
+      "number": 11,
+      "content": "Gran Muralla China"
+    },
+    {
+      "number": 12,
+      "content": "Ciudad Prohibida"
+    },
+    {
+      "number": 13,
+      "content": "Palacio de Versalles"
+    },
+    {
+      "number": 14,
+      "content": "Pirámide del Louvre"
+    },
+    {
+      "number": 15,
+      "content": "Rascacielos"
+    },
+    {
+      "number": 16,
+      "content": "Columna"
+    },
+    {
+      "number": 17,
+      "content": "Bóveda"
+    },
+    {
+      "number": 18,
+      "content": "Cúpula"
+    },
+    {
+      "number": 19,
+      "content": "Casa"
+    },
+    {
+      "number": 20,
+      "content": "Piso"
+    },
+    {
+      "number": 21,
+      "content": "Edificio"
+    },
+    {
+      "number": 22,
+      "content": "Chalet"
+    },
+    {
+      "number": 23,
+      "content": "Cabaña"
+    },
+    {
+      "number": 24,
+      "content": "Castillo"
+    },
+    {
+      "number": 25,
+      "content": "Palacio"
+    },
+    {
+      "number": 26,
+      "content": "Iglesia"
+    },
+    {
+      "number": 27,
+      "content": "Catedral"
+    },
+    {
+      "number": 28,
+      "content": "Mezquita"
+    },
+    {
+      "number": 29,
+      "content": "Templo"
+    },
+    {
+      "number": 30,
+      "content": "Pirámide"
+    },
+    {
+      "number": 31,
+      "content": "Torre"
+    },
+    {
+      "number": 32,
+      "content": "Faro"
+    },
+    {
+      "number": 33,
+      "content": "Puente"
+    },
+    {
+      "number": 34,
+      "content": "Acueducto"
+    },
+    {
+      "number": 35,
+      "content": "Estadio"
+    },
+    {
+      "number": 36,
+      "content": "Plaza de toros"
+    },
+    {
+      "number": 37,
+      "content": "Fábrica"
+    },
+    {
+      "number": 38,
+      "content": "Molino"
+    },
+    {
+      "number": 39,
+      "content": "Iglú"
+    },
+    {
+      "number": 40,
+      "content": "Casa en el árbol"
+    },
+    {
+      "number": 41,
+      "content": "Puerta"
+    },
+    {
+      "number": 42,
+      "content": "Ventana"
+    },
+    {
+      "number": 43,
+      "content": "Balcón"
+    },
+    {
+      "number": 44,
+      "content": "Terraza"
+    },
+    {
+      "number": 45,
+      "content": "Tejado"
+    },
+    {
+      "number": 46,
+      "content": "Chimenea"
+    },
+    {
+      "number": 47,
+      "content": "Escalera"
+    },
+    {
+      "number": 48,
+      "content": "Ascensor"
+    },
+    {
+      "number": 49,
+      "content": "Pared"
+    },
+    {
+      "number": 50,
+      "content": "Muralla"
+    },
+    {
+      "number": 51,
+      "content": "Sótano"
+    },
+    {
+      "number": 52,
+      "content": "Patio"
+    },
+    {
+      "number": 53,
+      "content": "Piscina"
+    },
+    {
+      "number": 54,
+      "content": "Fachada"
+    },
+    {
+      "number": 55,
+      "content": "Ladrillo"
+    },
+    {
+      "number": 56,
+      "content": "Cemento"
+    },
+    {
+      "number": 57,
+      "content": "Azulejo"
+    },
+    {
+      "number": 58,
+      "content": "Arquitecto"
+    },
+    {
+      "number": 59,
+      "content": "Albañil"
+    },
+    {
+      "number": 60,
+      "content": "Plano"
+    },
+    {
+      "number": 61,
+      "content": "Maqueta"
+    },
+    {
+      "number": 62,
+      "content": "Grúa"
+    },
+    {
+      "number": 63,
+      "content": "Andamio"
+    },
+    {
+      "number": 64,
+      "content": "Excavadora"
+    },
+    {
+      "number": 65,
+      "content": "Hormigonera"
+    },
+    {
+      "number": 66,
+      "content": "Casco de obra"
+    },
+    {
+      "number": 67,
+      "content": "Cinta métrica"
+    },
+    {
+      "number": 68,
+      "content": "Torre Eiffel"
+    },
+    {
+      "number": 69,
+      "content": "Sagrada Familia"
+    },
+    {
+      "number": 70,
+      "content": "Torre de Pisa"
+    },
+    {
+      "number": 71,
+      "content": "Coliseo"
+    },
+    {
+      "number": 72,
+      "content": "Alhambra"
+    },
+    {
+      "number": 73,
+      "content": "Big Ben"
+    },
+    {
+      "number": 74,
+      "content": "Empire State"
+    },
+    {
+      "number": 75,
+      "content": "Casa Blanca"
+    },
+    {
+      "number": 76,
+      "content": "Partenón"
+    },
+    {
+      "number": 77,
+      "content": "Museo Guggenheim"
+    },
+    {
+      "number": 78,
+      "content": "Notre Dame"
+    }
+  ]
+}

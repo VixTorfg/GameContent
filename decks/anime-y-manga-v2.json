@@ -1,0 +1,382 @@
+{
+  "id": "anime-y-manga",
+  "name": "Anime y manga",
+  "version": 2,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Anime y manga",
+  "description": "Del Kamehameha a los titanes: grita, dibuja en el aire y transfórmate para que tu equipo adivine los grandes clásicos del anime y el manga.",
+  "language": "es",
+  "cardCount": 91,
+  "aesthetics": {
+    "colorPrimary": "#1F1147",
+    "colorSecondary": "#FF4D88",
+    "colorText": "#FFF3E6",
+    "emoji": "🍥"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Dragon Ball"
+    },
+    {
+      "number": 2,
+      "content": "Naruto"
+    },
+    {
+      "number": 3,
+      "content": "One Piece"
+    },
+    {
+      "number": 4,
+      "content": "Death Note"
+    },
+    {
+      "number": 5,
+      "content": "Ataque a los titanes"
+    },
+    {
+      "number": 6,
+      "content": "Sailor Moon"
+    },
+    {
+      "number": 7,
+      "content": "Pokémon"
+    },
+    {
+      "number": 8,
+      "content": "Doraemon"
+    },
+    {
+      "number": 9,
+      "content": "Shin Chan"
+    },
+    {
+      "number": 10,
+      "content": "Oliver y Benji"
+    },
+    {
+      "number": 11,
+      "content": "Los Caballeros del Zodiaco"
+    },
+    {
+      "number": 12,
+      "content": "Mazinger Z"
+    },
+    {
+      "number": 13,
+      "content": "Candy Candy"
+    },
+    {
+      "number": 14,
+      "content": "Dr. Slump"
+    },
+    {
+      "number": 15,
+      "content": "Inuyasha"
+    },
+    {
+      "number": 16,
+      "content": "Fullmetal Alchemist"
+    },
+    {
+      "number": 17,
+      "content": "One Punch Man"
+    },
+    {
+      "number": 18,
+      "content": "My Hero Academia"
+    },
+    {
+      "number": 19,
+      "content": "Demon Slayer"
+    },
+    {
+      "number": 20,
+      "content": "Evangelion"
+    },
+    {
+      "number": 21,
+      "content": "Slam Dunk"
+    },
+    {
+      "number": 22,
+      "content": "Yu-Gi-Oh!"
+    },
+    {
+      "number": 23,
+      "content": "Digimon"
+    },
+    {
+      "number": 24,
+      "content": "Detective Conan"
+    },
+    {
+      "number": 25,
+      "content": "Ranma y medio"
+    },
+    {
+      "number": 26,
+      "content": "Akira"
+    },
+    {
+      "number": 27,
+      "content": "Tu nombre"
+    },
+    {
+      "number": 28,
+      "content": "El castillo ambulante"
+    },
+    {
+      "number": 29,
+      "content": "La tumba de las luciérnagas"
+    },
+    {
+      "number": 30,
+      "content": "Jujutsu Kaisen"
+    },
+    {
+      "number": 31,
+      "content": "Spy x Family"
+    },
+    {
+      "number": 32,
+      "content": "Bleach"
+    },
+    {
+      "number": 33,
+      "content": "Chainsaw Man"
+    },
+    {
+      "number": 34,
+      "content": "Tokyo Ghoul"
+    },
+    {
+      "number": 35,
+      "content": "Son Goku"
+    },
+    {
+      "number": 36,
+      "content": "Heidi"
+    },
+    {
+      "number": 37,
+      "content": "Marco"
+    },
+    {
+      "number": 38,
+      "content": "La abeja Maya"
+    },
+    {
+      "number": 39,
+      "content": "Sakura, cazadora de cartas"
+    },
+    {
+      "number": 40,
+      "content": "Haikyu"
+    },
+    {
+      "number": 41,
+      "content": "Beyblade"
+    },
+    {
+      "number": 42,
+      "content": "Hamtaro"
+    },
+    {
+      "number": 43,
+      "content": "El viaje de Chihiro"
+    },
+    {
+      "number": 44,
+      "content": "Mi vecino Totoro"
+    },
+    {
+      "number": 45,
+      "content": "La princesa Mononoke"
+    },
+    {
+      "number": 46,
+      "content": "Vegeta"
+    },
+    {
+      "number": 47,
+      "content": "Piccolo"
+    },
+    {
+      "number": 48,
+      "content": "Krilin"
+    },
+    {
+      "number": 49,
+      "content": "Bulma"
+    },
+    {
+      "number": 50,
+      "content": "Freezer"
+    },
+    {
+      "number": 51,
+      "content": "Maestro Roshi"
+    },
+    {
+      "number": 52,
+      "content": "Sasuke"
+    },
+    {
+      "number": 53,
+      "content": "Kakashi"
+    },
+    {
+      "number": 54,
+      "content": "Luffy"
+    },
+    {
+      "number": 55,
+      "content": "Zoro"
+    },
+    {
+      "number": 56,
+      "content": "Nami"
+    },
+    {
+      "number": 57,
+      "content": "Chopper"
+    },
+    {
+      "number": 58,
+      "content": "Mikasa"
+    },
+    {
+      "number": 59,
+      "content": "Saitama"
+    },
+    {
+      "number": 60,
+      "content": "Tanjiro"
+    },
+    {
+      "number": 61,
+      "content": "Nezuko"
+    },
+    {
+      "number": 62,
+      "content": "Pikachu"
+    },
+    {
+      "number": 63,
+      "content": "Ash Ketchum"
+    },
+    {
+      "number": 64,
+      "content": "Oliver Atom"
+    },
+    {
+      "number": 65,
+      "content": "Nobita"
+    },
+    {
+      "number": 66,
+      "content": "Seiya"
+    },
+    {
+      "number": 67,
+      "content": "Kamehameha"
+    },
+    {
+      "number": 68,
+      "content": "Súper Saiyan"
+    },
+    {
+      "number": 69,
+      "content": "Bolas de dragón"
+    },
+    {
+      "number": 70,
+      "content": "Nube voladora"
+    },
+    {
+      "number": 71,
+      "content": "Rasengan"
+    },
+    {
+      "number": 72,
+      "content": "Banda ninja"
+    },
+    {
+      "number": 73,
+      "content": "Fruta del diablo"
+    },
+    {
+      "number": 74,
+      "content": "Sombrero de paja"
+    },
+    {
+      "number": 75,
+      "content": "Cuaderno de la muerte"
+    },
+    {
+      "number": 76,
+      "content": "Bolsillo mágico"
+    },
+    {
+      "number": 77,
+      "content": "Puerta mágica"
+    },
+    {
+      "number": 78,
+      "content": "Poké Ball"
+    },
+    {
+      "number": 79,
+      "content": "Katana"
+    },
+    {
+      "number": 80,
+      "content": "Transformación mágica"
+    },
+    {
+      "number": 81,
+      "content": "Robot gigante"
+    },
+    {
+      "number": 82,
+      "content": "Ojos enormes"
+    },
+    {
+      "number": 83,
+      "content": "Gota de sudor"
+    },
+    {
+      "number": 84,
+      "content": "Hemorragia nasal"
+    },
+    {
+      "number": 85,
+      "content": "Torneo de artes marciales"
+    },
+    {
+      "number": 86,
+      "content": "Opening"
+    },
+    {
+      "number": 87,
+      "content": "Cosplay"
+    },
+    {
+      "number": 88,
+      "content": "Otaku"
+    },
+    {
+      "number": 89,
+      "content": "Viñeta"
+    },
+    {
+      "number": 90,
+      "content": "Leer al revés"
+    },
+    {
+      "number": 91,
+      "content": "Ramen"
+    }
+  ]
+}

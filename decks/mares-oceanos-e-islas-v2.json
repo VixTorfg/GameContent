@@ -1,0 +1,362 @@
+{
+  "id": "mares-oceanos-e-islas",
+  "name": "Mares, océanos e islas",
+  "version": 2,
+  "theme": "Geografía",
+  "subtheme": "Mares, océanos e islas",
+  "description": "Del Mediterráneo a las islas del Pacífico: navega entre mares, estrechos e islas que todo el mundo cree conocer… hasta que toca explicarlos con mímica.",
+  "language": "es",
+  "cardCount": 86,
+  "aesthetics": {
+    "colorPrimary": "#0B5E8C",
+    "colorSecondary": "#F2C879",
+    "colorText": "#FFFFFF",
+    "emoji": "🌊"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Océano Atlántico"
+    },
+    {
+      "number": 2,
+      "content": "Océano Pacífico"
+    },
+    {
+      "number": 3,
+      "content": "Océano Índico"
+    },
+    {
+      "number": 4,
+      "content": "Océano Ártico"
+    },
+    {
+      "number": 5,
+      "content": "Mar Mediterráneo"
+    },
+    {
+      "number": 6,
+      "content": "Mar Rojo"
+    },
+    {
+      "number": 7,
+      "content": "Mar Negro"
+    },
+    {
+      "number": 8,
+      "content": "Mar del Norte"
+    },
+    {
+      "number": 9,
+      "content": "Mar Cantábrico"
+    },
+    {
+      "number": 10,
+      "content": "Mar Adriático"
+    },
+    {
+      "number": 11,
+      "content": "Mar Caribe"
+    },
+    {
+      "number": 12,
+      "content": "Golfo de México"
+    },
+    {
+      "number": 13,
+      "content": "Estrecho de Gibraltar"
+    },
+    {
+      "number": 14,
+      "content": "Canal de la Mancha"
+    },
+    {
+      "number": 15,
+      "content": "Canal de Suez"
+    },
+    {
+      "number": 16,
+      "content": "Canal de Panamá"
+    },
+    {
+      "number": 17,
+      "content": "Fosa de las Marianas"
+    },
+    {
+      "number": 18,
+      "content": "Archipiélago"
+    },
+    {
+      "number": 19,
+      "content": "Islas Canarias"
+    },
+    {
+      "number": 20,
+      "content": "Islas Baleares"
+    },
+    {
+      "number": 21,
+      "content": "Mallorca"
+    },
+    {
+      "number": 22,
+      "content": "Ibiza"
+    },
+    {
+      "number": 23,
+      "content": "Tenerife"
+    },
+    {
+      "number": 24,
+      "content": "Lanzarote"
+    },
+    {
+      "number": 25,
+      "content": "Sicilia"
+    },
+    {
+      "number": 26,
+      "content": "Cerdeña"
+    },
+    {
+      "number": 27,
+      "content": "Córcega"
+    },
+    {
+      "number": 28,
+      "content": "Creta"
+    },
+    {
+      "number": 29,
+      "content": "Chipre"
+    },
+    {
+      "number": 30,
+      "content": "Malta"
+    },
+    {
+      "number": 31,
+      "content": "Groenlandia"
+    },
+    {
+      "number": 32,
+      "content": "Hawái"
+    },
+    {
+      "number": 33,
+      "content": "Bali"
+    },
+    {
+      "number": 34,
+      "content": "Mar Menor"
+    },
+    {
+      "number": 35,
+      "content": "Ría de Vigo"
+    },
+    {
+      "number": 36,
+      "content": "Cabo de Finisterre"
+    },
+    {
+      "number": 37,
+      "content": "Costa Brava"
+    },
+    {
+      "number": 38,
+      "content": "Costa del Sol"
+    },
+    {
+      "number": 39,
+      "content": "Triángulo de las Bermudas"
+    },
+    {
+      "number": 40,
+      "content": "Menorca"
+    },
+    {
+      "number": 41,
+      "content": "Formentera"
+    },
+    {
+      "number": 42,
+      "content": "Gran Canaria"
+    },
+    {
+      "number": 43,
+      "content": "Fuerteventura"
+    },
+    {
+      "number": 44,
+      "content": "La Palma"
+    },
+    {
+      "number": 45,
+      "content": "La Gomera"
+    },
+    {
+      "number": 46,
+      "content": "El Hierro"
+    },
+    {
+      "number": 47,
+      "content": "Islas Cíes"
+    },
+    {
+      "number": 48,
+      "content": "Islandia"
+    },
+    {
+      "number": 49,
+      "content": "Irlanda"
+    },
+    {
+      "number": 50,
+      "content": "Gran Bretaña"
+    },
+    {
+      "number": 51,
+      "content": "Madagascar"
+    },
+    {
+      "number": 52,
+      "content": "Cuba"
+    },
+    {
+      "number": 53,
+      "content": "Jamaica"
+    },
+    {
+      "number": 54,
+      "content": "Puerto Rico"
+    },
+    {
+      "number": 55,
+      "content": "Bahamas"
+    },
+    {
+      "number": 56,
+      "content": "Islas Galápagos"
+    },
+    {
+      "number": 57,
+      "content": "Isla de Pascua"
+    },
+    {
+      "number": 58,
+      "content": "Manhattan"
+    },
+    {
+      "number": 59,
+      "content": "Azores"
+    },
+    {
+      "number": 60,
+      "content": "Madeira"
+    },
+    {
+      "number": 61,
+      "content": "Cabo Verde"
+    },
+    {
+      "number": 62,
+      "content": "Santorini"
+    },
+    {
+      "number": 63,
+      "content": "Capri"
+    },
+    {
+      "number": 64,
+      "content": "Maldivas"
+    },
+    {
+      "number": 65,
+      "content": "Sri Lanka"
+    },
+    {
+      "number": 66,
+      "content": "Filipinas"
+    },
+    {
+      "number": 67,
+      "content": "Japón"
+    },
+    {
+      "number": 68,
+      "content": "Taiwán"
+    },
+    {
+      "number": 69,
+      "content": "Nueva Zelanda"
+    },
+    {
+      "number": 70,
+      "content": "Bora Bora"
+    },
+    {
+      "number": 71,
+      "content": "Península"
+    },
+    {
+      "number": 72,
+      "content": "Golfo"
+    },
+    {
+      "number": 73,
+      "content": "Bahía"
+    },
+    {
+      "number": 74,
+      "content": "Cabo"
+    },
+    {
+      "number": 75,
+      "content": "Estrecho"
+    },
+    {
+      "number": 76,
+      "content": "Fiordo"
+    },
+    {
+      "number": 77,
+      "content": "Cala"
+    },
+    {
+      "number": 78,
+      "content": "Acantilado"
+    },
+    {
+      "number": 79,
+      "content": "Playa"
+    },
+    {
+      "number": 80,
+      "content": "Arrecife de coral"
+    },
+    {
+      "number": 81,
+      "content": "Marea"
+    },
+    {
+      "number": 82,
+      "content": "Oleaje"
+    },
+    {
+      "number": 83,
+      "content": "Tsunami"
+    },
+    {
+      "number": 84,
+      "content": "Iceberg"
+    },
+    {
+      "number": 85,
+      "content": "Faro"
+    },
+    {
+      "number": 86,
+      "content": "Puerto"
+    }
+  ]
+}

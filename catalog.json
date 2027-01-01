@@ -1,6 +1,6 @@
 {
   "catalogVersion": 2,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "decks": [
     {
       "id": "animales-marinos",
@@ -29,18 +29,18 @@
       "subtheme": "Animales de la sabana",
       "description": "Melena al viento y polvo dorado: cruza la gran llanura africana imitando garras, cuernos, trompas y colmillos antes de que suene el cronómetro.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 104,
       "difficulty": "easy",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#B8651B",
         "colorSecondary": "#F2D9A0",
         "colorText": "#FFF8EC",
         "emoji": "🦁"
       },
-      "version": 1,
-      "url": "decks/animales-de-la-sabana-v1.json"
+      "version": 2,
+      "url": "decks/animales-de-la-sabana-v2.json"
     },
     {
       "id": "animales-de-espana",
@@ -59,8 +59,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🦅"
       },
-      "version": 2,
-      "url": "decks/animales-de-espana-v2.json"
+      "version": 3,
+      "url": "decks/animales-de-espana-v3.json"
     },
     {
       "id": "futbol-y-futbolistas-historicos",
@@ -71,16 +71,16 @@
       "language": "es",
       "cardCount": 120,
       "difficulty": "medium",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#0B6E3A",
         "colorSecondary": "#F4F7F2",
         "colorText": "#FFFFFF",
         "emoji": "⚽"
       },
-      "version": 1,
-      "url": "decks/futbol-y-futbolistas-historicos-v1.json"
+      "version": 2,
+      "url": "decks/futbol-y-futbolistas-historicos-v2.json"
     },
     {
       "id": "plantas-y-botanica",
@@ -89,7 +89,7 @@
       "subtheme": "Plantas y botánica",
       "description": "Del diente de león a la secuoya: un mazo verde lleno de raíces, pétalos y fotosíntesis para que tu equipo adivine cómo funciona el mundo vegetal.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 103,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -99,8 +99,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🌿"
       },
-      "version": 1,
-      "url": "decks/plantas-y-botanica-v1.json"
+      "version": 2,
+      "url": "decks/plantas-y-botanica-v2.json"
     },
     {
       "id": "cuerpo-humano-y-anatomia",
@@ -109,7 +109,7 @@
       "subtheme": "Cuerpo humano y anatomía",
       "description": "Órganos, huesos y células al descubierto: haz que tu equipo adivine de qué está hecho por dentro todo el mundo, sin bata ni bisturí.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 102,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -119,8 +119,8 @@
         "colorText": "#FFF6F7",
         "emoji": "🫀"
       },
-      "version": 1,
-      "url": "decks/cuerpo-humano-y-anatomia-v1.json"
+      "version": 2,
+      "url": "decks/cuerpo-humano-y-anatomia-v2.json"
     },
     {
       "id": "espacio-y-astronomia",
@@ -129,7 +129,7 @@
       "subtheme": "Espacio y astronomía",
       "description": "Del despegue al agujero negro: describe, resume en una palabra y mímica el universo entero sin salir del salón.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 82,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -139,8 +139,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🪐"
       },
-      "version": 1,
-      "url": "decks/espacio-y-astronomia-v1.json"
+      "version": 2,
+      "url": "decks/espacio-y-astronomia-v2.json"
     },
     {
       "id": "planetas-y-sistema-solar",
@@ -149,7 +149,7 @@
       "subtheme": "Planetas y sistema solar",
       "description": "Del Sol a la nube de Oort: planetas, lunas, cometas y eclipses que tendrás que explicar, resumir en una palabra y hasta hacer con mímica.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 79,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -159,8 +159,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🪐"
       },
-      "version": 1,
-      "url": "decks/planetas-y-sistema-solar-v1.json"
+      "version": 2,
+      "url": "decks/planetas-y-sistema-solar-v2.json"
     },
     {
       "id": "cientificos-famosos",
@@ -169,7 +169,7 @@
       "subtheme": "Científicos famosos",
       "description": "De Einstein a Marie Curie: mentes que cambiaron el mundo y que ahora tendrás que explicar con una sola palabra... o con mímica.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 85,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -179,8 +179,8 @@
         "colorText": "#F2F7F5",
         "emoji": "🔬"
       },
-      "version": 1,
-      "url": "decks/cientificos-famosos-v1.json"
+      "version": 2,
+      "url": "decks/cientificos-famosos-v2.json"
     },
     {
       "id": "quimica-y-tabla-periodica",
@@ -189,7 +189,7 @@
       "subtheme": "Química y tabla periódica",
       "description": "Del átomo al matraz: elementos, reacciones y cacharros de laboratorio para describir, resumir en una palabra y acabar haciendo mímica de una explosión.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 91,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -199,8 +199,8 @@
         "colorText": "#FFFFFF",
         "emoji": "⚗️"
       },
-      "version": 1,
-      "url": "decks/quimica-y-tabla-periodica-v1.json"
+      "version": 2,
+      "url": "decks/quimica-y-tabla-periodica-v2.json"
     },
     {
       "id": "fisica-y-fuerzas",
@@ -209,7 +209,7 @@
       "subtheme": "Física y fuerzas",
       "description": "Palancas, imanes, rayos y caídas libres: describe, resume en una palabra y luego represéntalo sin hablar. Que la fuerza te acompañe.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 101,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -219,8 +219,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🧲"
       },
-      "version": 1,
-      "url": "decks/fisica-y-fuerzas-v1.json"
+      "version": 2,
+      "url": "decks/fisica-y-fuerzas-v2.json"
     },
     {
       "id": "paises-del-mundo",
@@ -247,9 +247,9 @@
       "name": "Capitales",
       "theme": "Geografía",
       "subtheme": "Capitales",
-      "description": "Del Madrid de siempre a Ulán Bator: ciudades que mandan en el mapa y que tendrás que describir, decir con una palabra y hasta hacer con mímica.",
+      "description": "Del Madrid de siempre a la lejana Tokio: ciudades que mandan en el mapa y que tendrás que describir, decir con una palabra y hasta hacer con mímica.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 84,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -259,8 +259,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🏙️"
       },
-      "version": 1,
-      "url": "decks/capitales-v1.json"
+      "version": 2,
+      "url": "decks/capitales-v2.json"
     },
     {
       "id": "monumentos-y-lugares-emblematicos",
@@ -269,7 +269,7 @@
       "subtheme": "Monumentos y lugares emblemáticos",
       "description": "Da la vuelta al mundo sin salir del salón: torres inclinadas, pirámides y cataratas que tendrás que describir, resumir en una palabra y hasta dibujar en el aire.",
       "language": "es",
-      "cardCount": 180,
+      "cardCount": 119,
       "difficulty": "medium",
       "premium": false,
       "priceCoins": 0,
@@ -279,28 +279,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🗽"
       },
-      "version": 1,
-      "url": "decks/monumentos-y-lugares-emblematicos-v1.json"
-    },
-    {
-      "id": "rios-y-lagos",
-      "name": "Ríos y lagos",
-      "theme": "Geografía",
-      "subtheme": "Ríos y lagos",
-      "description": "De los grandes ríos del mundo a los lagos más legendarios: describe, resume en una palabra y mima todo lo que corre, se estanca y desemboca.",
-      "language": "es",
-      "cardCount": 104,
-      "difficulty": "medium",
-      "premium": true,
-      "priceCoins": 250,
-      "aesthetics": {
-        "colorPrimary": "#14607F",
-        "colorSecondary": "#8FD3DE",
-        "colorText": "#FFFFFF",
-        "emoji": "🏞️"
-      },
-      "version": 1,
-      "url": "decks/rios-y-lagos-v1.json"
+      "version": 2,
+      "url": "decks/monumentos-y-lugares-emblematicos-v2.json"
     },
     {
       "id": "montanas-y-volcanes",
@@ -309,7 +289,7 @@
       "subtheme": "Montañas y volcanes",
       "description": "Cumbres heladas, cráteres humeantes y ríos de lava: trepa, describe y haz mímica por las montañas y volcanes más famosos del planeta.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 75,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -319,17 +299,17 @@
         "colorText": "#FFF8F0",
         "emoji": "🌋"
       },
-      "version": 1,
-      "url": "decks/montanas-y-volcanes-v1.json"
+      "version": 2,
+      "url": "decks/montanas-y-volcanes-v2.json"
     },
     {
       "id": "mares-oceanos-e-islas",
       "name": "Mares, océanos e islas",
       "theme": "Geografía",
       "subtheme": "Mares, océanos e islas",
-      "description": "Del Mediterráneo a los atolones del Pacífico: navega entre mares, estrechos e islas que todo el mundo cree conocer… hasta que toca explicarlos con mímica.",
+      "description": "Del Mediterráneo a las islas del Pacífico: navega entre mares, estrechos e islas que todo el mundo cree conocer… hasta que toca explicarlos con mímica.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 86,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -339,8 +319,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🌊"
       },
-      "version": 1,
-      "url": "decks/mares-oceanos-e-islas-v1.json"
+      "version": 2,
+      "url": "decks/mares-oceanos-e-islas-v2.json"
     },
     {
       "id": "desiertos-selvas-y-otros-paisajes",
@@ -349,7 +329,7 @@
       "subtheme": "Desiertos, selvas y otros paisajes",
       "description": "Del mar de dunas del Sáhara a la selva más húmeda: cruza los paisajes más salvajes del planeta describiendo, con una palabra o a base de mímica.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 96,
       "difficulty": "easy",
       "premium": true,
       "priceCoins": 250,
@@ -359,28 +339,8 @@
         "colorText": "#FFF8EC",
         "emoji": "🏞️"
       },
-      "version": 1,
-      "url": "decks/desiertos-selvas-y-otros-paisajes-v1.json"
-    },
-    {
-      "id": "parques-naturales",
-      "name": "Parques naturales",
-      "theme": "Geografía",
-      "subtheme": "Parques naturales",
-      "description": "De Doñana al Serengeti: senderos, miradores y prismáticos para adivinar los rincones salvajes más famosos del planeta.",
-      "language": "es",
-      "cardCount": 120,
-      "difficulty": "hard",
-      "premium": true,
-      "priceCoins": 250,
-      "aesthetics": {
-        "colorPrimary": "#1B5E20",
-        "colorSecondary": "#A5D6A7",
-        "colorText": "#FFFFFF",
-        "emoji": "🏞️"
-      },
-      "version": 1,
-      "url": "decks/parques-naturales-v1.json"
+      "version": 2,
+      "url": "decks/desiertos-selvas-y-otros-paisajes-v2.json"
     },
     {
       "id": "gastronomia-tipica-por-paises",
@@ -389,18 +349,18 @@
       "subtheme": "Gastronomía típica por países",
       "description": "Un viaje por el mundo a bocados: platos que cruzan fronteras y se adivinan solo con el gesto de llevárselos a la boca.",
       "language": "es",
-      "cardCount": 180,
+      "cardCount": 123,
       "difficulty": "medium",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#D1442F",
         "colorSecondary": "#F2C14E",
         "colorText": "#FFF7E8",
         "emoji": "🍽️"
       },
-      "version": 1,
-      "url": "decks/gastronomia-tipica-por-paises-v1.json"
+      "version": 2,
+      "url": "decks/gastronomia-tipica-por-paises-v2.json"
     },
     {
       "id": "clima-y-fenomenos-meteorologicos",
@@ -409,7 +369,7 @@
       "subtheme": "Clima y fenómenos meteorológicos",
       "description": "Del arco iris al huracán: describe, resume en una palabra y haz mímica de todo lo que pasa cuando miras al cielo.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 100,
       "difficulty": "easy",
       "premium": true,
       "priceCoins": 250,
@@ -419,8 +379,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🌦️"
       },
-      "version": 1,
-      "url": "decks/clima-y-fenomenos-meteorologicos-v1.json"
+      "version": 2,
+      "url": "decks/clima-y-fenomenos-meteorologicos-v2.json"
     },
     {
       "id": "peliculas-clasicas",
@@ -429,7 +389,7 @@
       "subtheme": "Películas clásicas",
       "description": "Luces, cámara… ¡y mímica! Los grandes títulos que todo el mundo ha visto, listos para describir, resumir en una palabra y actuar sin hablar.",
       "language": "es",
-      "cardCount": 220,
+      "cardCount": 147,
       "difficulty": "medium",
       "premium": false,
       "priceCoins": 0,
@@ -439,8 +399,8 @@
         "colorText": "#F7F3E8",
         "emoji": "🎬"
       },
-      "version": 1,
-      "url": "decks/peliculas-clasicas-v1.json"
+      "version": 2,
+      "url": "decks/peliculas-clasicas-v2.json"
     },
     {
       "id": "superheroes-y-comics",
@@ -489,7 +449,7 @@
       "subtheme": "Cine de animación",
       "description": "Princesas, monstruos, dragones y mascotas parlanchinas: dibuja, susurra y haz el payaso para que tu equipo adivine los clásicos de la animación.",
       "language": "es",
-      "cardCount": 150,
+      "cardCount": 104,
       "difficulty": "easy",
       "premium": false,
       "priceCoins": 0,
@@ -499,8 +459,8 @@
         "colorText": "#FFF4E0",
         "emoji": "🎞️"
       },
-      "version": 1,
-      "url": "decks/cine-de-animacion-v1.json"
+      "version": 2,
+      "url": "decks/cine-de-animacion-v2.json"
     },
     {
       "id": "series-de-television",
@@ -511,8 +471,8 @@
       "language": "es",
       "cardCount": 180,
       "difficulty": "medium",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#2E1A47",
         "colorSecondary": "#F2C14E",
@@ -529,7 +489,7 @@
       "subtheme": "Actores y actrices famosos",
       "description": "Rostros que han llenado la pantalla grande: imita su gesto más famoso, susurra una sola pista y deja que tu equipo grite el nombre.",
       "language": "es",
-      "cardCount": 114,
+      "cardCount": 100,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -539,28 +499,8 @@
         "colorText": "#FFF4D6",
         "emoji": "🎬"
       },
-      "version": 1,
-      "url": "decks/actores-y-actrices-famosos-v1.json"
-    },
-    {
-      "id": "directores-de-cine",
-      "name": "Directores de cine",
-      "theme": "Cine y entretenimiento",
-      "subtheme": "Directores de cine",
-      "description": "Detrás de cada obra maestra hay alguien gritando \"¡Corten!\". Adivina a los grandes nombres que mandan tras la cámara.",
-      "language": "es",
-      "cardCount": 110,
-      "difficulty": "hard",
-      "premium": true,
-      "priceCoins": 250,
-      "aesthetics": {
-        "colorPrimary": "#1A1A2E",
-        "colorSecondary": "#E94560",
-        "colorText": "#F5F1E8",
-        "emoji": "🎬"
-      },
-      "version": 1,
-      "url": "decks/directores-de-cine-v1.json"
+      "version": 2,
+      "url": "decks/actores-y-actrices-famosos-v2.json"
     },
     {
       "id": "personajes-iconicos-de-ficcion",
@@ -589,7 +529,7 @@
       "subtheme": "Villanos famosos",
       "description": "Máscaras, risas siniestras y planes maléficos: haz que tu equipo adivine a los malos más temibles de la pantalla antes de que se acabe el tiempo.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 71,
       "difficulty": "easy",
       "premium": true,
       "priceCoins": 250,
@@ -599,8 +539,8 @@
         "colorText": "#F5E9DC",
         "emoji": "😈"
       },
-      "version": 1,
-      "url": "decks/villanos-famosos-v1.json"
+      "version": 2,
+      "url": "decks/villanos-famosos-v2.json"
     },
     {
       "id": "cine-de-terror",
@@ -609,7 +549,7 @@
       "subtheme": "Cine de terror",
       "description": "Apaga la luz y baja la voz: títulos míticos, criaturas y objetos malditos para hacer temblar a tu equipo antes de que acabe el tiempo.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 99,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -619,8 +559,8 @@
         "colorText": "#F3E4E7",
         "emoji": "🔪"
       },
-      "version": 1,
-      "url": "decks/cine-de-terror-v1.json"
+      "version": 2,
+      "url": "decks/cine-de-terror-v2.json"
     },
     {
       "id": "videojuegos-y-sus-personajes",
@@ -629,7 +569,7 @@
       "subtheme": "Videojuegos y sus personajes",
       "description": "De los fontaneros bigotudos a los battle royale: héroes de píxel, jefes finales y clásicos de recreativa para describir, decir en una palabra y hacer con mímica.",
       "language": "es",
-      "cardCount": 180,
+      "cardCount": 134,
       "difficulty": "easy",
       "premium": true,
       "priceCoins": 250,
@@ -639,8 +579,8 @@
         "colorText": "#F5F3FF",
         "emoji": "🎮"
       },
-      "version": 1,
-      "url": "decks/videojuegos-y-sus-personajes-v1.json"
+      "version": 2,
+      "url": "decks/videojuegos-y-sus-personajes-v2.json"
     },
     {
       "id": "anime-y-manga",
@@ -649,7 +589,7 @@
       "subtheme": "Anime y manga",
       "description": "Del Kamehameha a los titanes: grita, dibuja en el aire y transfórmate para que tu equipo adivine los grandes clásicos del anime y el manga.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 91,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -659,8 +599,8 @@
         "colorText": "#FFF3E6",
         "emoji": "🍥"
       },
-      "version": 1,
-      "url": "decks/anime-y-manga-v1.json"
+      "version": 2,
+      "url": "decks/anime-y-manga-v2.json"
     },
     {
       "id": "programas-de-tv-y-concursos",
@@ -709,7 +649,7 @@
       "subtheme": "Fútbol: clubes y competiciones",
       "description": "Escudos legendarios, ligas de oro y noches de Champions: saca pecho por tu equipo y haz que los tuyos lo adivinen antes del pitido final.",
       "language": "es",
-      "cardCount": 121,
+      "cardCount": 81,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -719,8 +659,8 @@
         "colorText": "#FFFFFF",
         "emoji": "⚽"
       },
-      "version": 1,
-      "url": "decks/futbol-clubes-y-competiciones-v1.json"
+      "version": 2,
+      "url": "decks/futbol-clubes-y-competiciones-v2.json"
     },
     {
       "id": "baloncesto-y-nba",
@@ -729,7 +669,7 @@
       "subtheme": "Baloncesto y NBA",
       "description": "Bota, finta y machaca el aro: leyendas de la NBA, equipos míticos y jugadas de escándalo para hacer vibrar a tu equipo desde la línea de tres.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 85,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -739,8 +679,8 @@
         "colorText": "#FFF8F0",
         "emoji": "🏀"
       },
-      "version": 1,
-      "url": "decks/baloncesto-y-nba-v1.json"
+      "version": 2,
+      "url": "decks/baloncesto-y-nba-v2.json"
     },
     {
       "id": "tenis",
@@ -749,7 +689,7 @@
       "subtheme": "Tenis",
       "description": "Saque, revés y mímica: leyendas de la raqueta, torneos míticos y golpes imposibles para llevar la pista central a tu salón.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 76,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -759,8 +699,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🎾"
       },
-      "version": 1,
-      "url": "decks/tenis-v1.json"
+      "version": 2,
+      "url": "decks/tenis-v2.json"
     },
     {
       "id": "formula-1-y-motor",
@@ -769,7 +709,7 @@
       "subtheme": "Formula 1 y motor",
       "description": "Motores al límite, adelantamientos imposibles y leyendas del asfalto: ponte el casco y haz que tu equipo cruce la meta antes que nadie.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 95,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -779,8 +719,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🏎️"
       },
-      "version": 1,
-      "url": "decks/formula-1-y-motor-v1.json"
+      "version": 2,
+      "url": "decks/formula-1-y-motor-v2.json"
     },
     {
       "id": "ciclismo",
@@ -789,7 +729,7 @@
       "subtheme": "Ciclismo",
       "description": "Leyendas del pedal, maillots de colores, puertos míticos y mucha jerga de pelotón: pedalea, describe y mímica hasta cruzar la meta.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 90,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -799,8 +739,8 @@
         "colorText": "#1A1A1A",
         "emoji": "🚴"
       },
-      "version": 1,
-      "url": "decks/ciclismo-v1.json"
+      "version": 2,
+      "url": "decks/ciclismo-v2.json"
     },
     {
       "id": "juegos-olimpicos",
@@ -809,7 +749,7 @@
       "subtheme": "Juegos Olímpicos",
       "description": "Enciende la antorcha y sube al podio: pruebas, gestos y leyendas olímpicas para hacer adivinar a tu equipo antes de que suene la pistola de salida.",
       "language": "es",
-      "cardCount": 180,
+      "cardCount": 116,
       "difficulty": "easy",
       "premium": false,
       "priceCoins": 0,
@@ -819,8 +759,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🏅"
       },
-      "version": 1,
-      "url": "decks/juegos-olimpicos-v1.json"
+      "version": 2,
+      "url": "decks/juegos-olimpicos-v2.json"
     },
     {
       "id": "deportes-de-invierno",
@@ -829,7 +769,7 @@
       "subtheme": "Deportes de invierno",
       "description": "Pistas heladas, saltos imposibles y mucho frío: descifra el mundo de los deportes de invierno antes de que se te congelen las palabras.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 72,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -839,28 +779,8 @@
         "colorText": "#FFFFFF",
         "emoji": "⛷️"
       },
-      "version": 1,
-      "url": "decks/deportes-de-invierno-v1.json"
-    },
-    {
-      "id": "futbol-americano-y-beisbol",
-      "name": "Fútbol americano y béisbol",
-      "theme": "Deportes",
-      "subtheme": "Fútbol americano y béisbol",
-      "description": "Cascos, bates y touchdowns: los dos grandes deportes de Estados Unidos aterrizan en tu salón. ¿Sabrás explicar un ponche sin decir \"béisbol\"?",
-      "language": "es",
-      "cardCount": 120,
-      "difficulty": "hard",
-      "premium": true,
-      "priceCoins": 250,
-      "aesthetics": {
-        "colorPrimary": "#14532D",
-        "colorSecondary": "#B45309",
-        "colorText": "#F8FAFC",
-        "emoji": "🏈"
-      },
-      "version": 1,
-      "url": "decks/futbol-americano-y-beisbol-v1.json"
+      "version": 2,
+      "url": "decks/deportes-de-invierno-v2.json"
     },
     {
       "id": "rugby-y-deportes-de-contacto",
@@ -869,7 +789,7 @@
       "subtheme": "Rugby y deportes de contacto",
       "description": "Melés, nocauts y terceros tiempos: un mazo para los que no temen el barro ni los golpes. Agárrate fuerte y haz adivinar sin soltar el balón.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 84,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -879,8 +799,8 @@
         "colorText": "#F5F5F4",
         "emoji": "🏉"
       },
-      "version": 1,
-      "url": "decks/rugby-y-deportes-de-contacto-v1.json"
+      "version": 2,
+      "url": "decks/rugby-y-deportes-de-contacto-v2.json"
     },
     {
       "id": "deportes-extremos-y-de-aventura",
@@ -889,7 +809,7 @@
       "subtheme": "Deportes extremos y de aventura",
       "description": "Adrenalina pura en forma de carta: saltos al vacío, olas gigantes y descensos imposibles. ¿Sabrás hacer adivinar a tu equipo la locura que te ha tocado?",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 84,
       "difficulty": "easy",
       "premium": true,
       "priceCoins": 250,
@@ -899,8 +819,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🪂"
       },
-      "version": 1,
-      "url": "decks/deportes-extremos-y-de-aventura-v1.json"
+      "version": 2,
+      "url": "decks/deportes-extremos-y-de-aventura-v2.json"
     },
     {
       "id": "equipamiento-y-material-deportivo",
@@ -929,7 +849,7 @@
       "subtheme": "eSports y videojuegos competitivos",
       "description": "Mando en mano, auriculares puestos y el estadio rugiendo: describe, resume y mímica el mundo de los eSports sin quedarte en lag.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 95,
       "difficulty": "easy",
       "premium": true,
       "priceCoins": 250,
@@ -939,8 +859,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🎮"
       },
-      "version": 1,
-      "url": "decks/esports-y-videojuegos-competitivos-v1.json"
+      "version": 2,
+      "url": "decks/esports-y-videojuegos-competitivos-v2.json"
     },
     {
       "id": "reglas-jugadas-y-terminos-deportivos",
@@ -969,7 +889,7 @@
       "subtheme": "Antiguo Egipto",
       "description": "Faraones, dioses con cabeza de animal y tumbas selladas: descifra el enigma del Nilo antes de que se agote el tiempo.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 75,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -979,17 +899,17 @@
         "colorText": "#FFF8E1",
         "emoji": "𓂀"
       },
-      "version": 1,
-      "url": "decks/antiguo-egipto-v1.json"
+      "version": 2,
+      "url": "decks/antiguo-egipto-v2.json"
     },
     {
       "id": "grecia-clasica",
       "name": "Grecia clásica",
       "theme": "Historia",
       "subtheme": "Grecia clásica",
-      "description": "Dioses, héroes y hoplitas: baja al Egeo y haz que tu equipo adivine la cuna de la filosofía, el teatro y la democracia.",
+      "description": "Dioses, héroes y monstruos: baja al Egeo y haz que tu equipo adivine la cuna de la filosofía, el teatro y la democracia.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 93,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -999,8 +919,8 @@
         "colorText": "#FFFFFF",
         "emoji": "🏛️"
       },
-      "version": 1,
-      "url": "decks/grecia-clasica-v1.json"
+      "version": 2,
+      "url": "decks/grecia-clasica-v2.json"
     },
     {
       "id": "imperio-romano",
@@ -1009,7 +929,7 @@
       "subtheme": "Imperio romano",
       "description": "Cuadrigas a toda velocidad, gladiadores con red y tridente y un público rugiendo en las gradas: baja a la arena y haz que tu equipo lo adivine.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 81,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -1019,8 +939,8 @@
         "colorText": "#FFF4E0",
         "emoji": "🏟️"
       },
-      "version": 1,
-      "url": "decks/imperio-romano-v1.json"
+      "version": 2,
+      "url": "decks/imperio-romano-v2.json"
     },
     {
       "id": "edad-media",
@@ -1029,7 +949,7 @@
       "subtheme": "Edad Media",
       "description": "Castillos, caballeros y cruzadas: mil años de espadas, monjes y pestes para describir, susurrar en una palabra y acabar haciendo mímica con armadura.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 105,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -1039,8 +959,8 @@
         "colorText": "#F7E8C8",
         "emoji": "🏰"
       },
-      "version": 1,
-      "url": "decks/edad-media-v1.json"
+      "version": 2,
+      "url": "decks/edad-media-v2.json"
     },
     {
       "id": "vikingos",
@@ -1049,7 +969,7 @@
       "subtheme": "Vikingos",
       "description": "Drakkares, hidromiel y gritos de guerra: haz que tu equipo adivine el mundo nórdico antes de que suene el cuerno.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 87,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -1059,37 +979,17 @@
         "colorText": "#F7EBD2",
         "emoji": "🪓"
       },
-      "version": 1,
-      "url": "decks/vikingos-v1.json"
-    },
-    {
-      "id": "civilizaciones-precolombinas",
-      "name": "Civilizaciones precolombinas",
-      "theme": "Historia",
-      "subtheme": "Civilizaciones precolombinas",
-      "description": "Pirámides, dioses plumados y ciudades perdidas: mazo para viajar a los imperios que florecieron en América antes de 1492.",
-      "language": "es",
-      "cardCount": 120,
-      "difficulty": "hard",
-      "premium": true,
-      "priceCoins": 250,
-      "aesthetics": {
-        "colorPrimary": "#0F766E",
-        "colorSecondary": "#D97706",
-        "colorText": "#FFF7ED",
-        "emoji": "🗿"
-      },
-      "version": 1,
-      "url": "decks/civilizaciones-precolombinas-v1.json"
+      "version": 2,
+      "url": "decks/vikingos-v2.json"
     },
     {
       "id": "descubrimientos-y-exploradores",
       "name": "Descubrimientos y exploradores",
       "theme": "Historia",
       "subtheme": "Descubrimientos y exploradores",
-      "description": "Iza velas, ajusta el sextante y lánzate a lo desconocido: navegantes, hielos polares, rutas legendarias y tesoros por descubrir.",
+      "description": "Iza velas, saca el catalejo y lánzate a lo desconocido: navegantes, hielos polares, rutas legendarias y tesoros por descubrir.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 88,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -1099,17 +999,17 @@
         "colorText": "#F5E8C7",
         "emoji": "🧭"
       },
-      "version": 1,
-      "url": "decks/descubrimientos-y-exploradores-v1.json"
+      "version": 2,
+      "url": "decks/descubrimientos-y-exploradores-v2.json"
     },
     {
       "id": "primera-y-segunda-guerra-mundial",
       "name": "Primera y Segunda Guerra Mundial",
       "theme": "Historia",
       "subtheme": "Primera y Segunda Guerra Mundial",
-      "description": "De las trincheras del Somme al desembarco de Normandía: mazo de batallas, inventos, líderes y símbolos de las dos grandes guerras del siglo XX.",
+      "description": "De las trincheras al desembarco de Normandía: mazo de batallas, inventos, líderes y símbolos de las dos grandes guerras del siglo XX.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 66,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -1119,28 +1019,8 @@
         "colorText": "#F2EFE6",
         "emoji": "🪖"
       },
-      "version": 1,
-      "url": "decks/primera-y-segunda-guerra-mundial-v1.json"
-    },
-    {
-      "id": "revoluciones",
-      "name": "Revoluciones",
-      "theme": "Historia",
-      "subtheme": "Revoluciones",
-      "description": "Barricadas, pancartas y cabezas coronadas rodando: sube al escenario de las revoluciones que cambiaron el mundo y haz que tu equipo lo adivine.",
-      "language": "es",
-      "cardCount": 100,
-      "difficulty": "hard",
-      "premium": true,
-      "priceCoins": 250,
-      "aesthetics": {
-        "colorPrimary": "#B3202C",
-        "colorSecondary": "#F2D3A0",
-        "colorText": "#FFF7EC",
-        "emoji": "✊"
-      },
-      "version": 1,
-      "url": "decks/revoluciones-v1.json"
+      "version": 2,
+      "url": "decks/primera-y-segunda-guerra-mundial-v2.json"
     },
     {
       "id": "guerra-fria",
@@ -1149,7 +1029,7 @@
       "subtheme": "Guerra Fría",
       "description": "Espías, misiles y un mundo partido en dos: haz adivinar cuarenta años de tensión entre bloques antes de que suene la sirena.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 76,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -1159,8 +1039,8 @@
         "colorText": "#F5F1E6",
         "emoji": "☢️"
       },
-      "version": 1,
-      "url": "decks/guerra-fria-v1.json"
+      "version": 2,
+      "url": "decks/guerra-fria-v2.json"
     },
     {
       "id": "historia-de-espana",
@@ -1169,7 +1049,7 @@
       "subtheme": "Historia de España",
       "description": "De las cuevas de Altamira al 78: siglos de reyes, batallas y cuadros famosos que tendrás que explicar, resumir en una palabra y acabar haciendo con mímica.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 72,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -1179,28 +1059,8 @@
         "colorText": "#FFF8E7",
         "emoji": "🏰"
       },
-      "version": 1,
-      "url": "decks/historia-de-espana-v1.json"
-    },
-    {
-      "id": "imperios-asiaticos",
-      "name": "Imperios asiáticos",
-      "theme": "Historia",
-      "subtheme": "Imperios asiáticos",
-      "description": "De la estepa mongola a los palacios de Pekín, Estambul y Persépolis: kanes, samuráis, sultanes y emperadores esperan a que alguien los adivine.",
-      "language": "es",
-      "cardCount": 100,
-      "difficulty": "hard",
-      "premium": true,
-      "priceCoins": 250,
-      "aesthetics": {
-        "colorPrimary": "#7B1E22",
-        "colorSecondary": "#D4A24C",
-        "colorText": "#FDF4E3",
-        "emoji": "🏯"
-      },
-      "version": 1,
-      "url": "decks/imperios-asiaticos-v1.json"
+      "version": 2,
+      "url": "decks/historia-de-espana-v2.json"
     },
     {
       "id": "piratas-y-corsarios",
@@ -1209,7 +1069,7 @@
       "subtheme": "Piratas y corsarios",
       "description": "Iza la bandera negra y afila el ingenio: tesoros, abordajes y leyendas del mar en un mazo para tripulaciones sin miedo.",
       "language": "es",
-      "cardCount": 180,
+      "cardCount": 129,
       "difficulty": "easy",
       "premium": false,
       "priceCoins": 0,
@@ -1219,37 +1079,37 @@
         "colorText": "#F7ECD2",
         "emoji": "🏴‍☠️"
       },
-      "version": 1,
-      "url": "decks/piratas-y-corsarios-v1.json"
+      "version": 2,
+      "url": "decks/piratas-y-corsarios-v2.json"
     },
     {
       "id": "prehistoria",
       "name": "Prehistoria",
       "theme": "Historia",
       "subtheme": "Prehistoria",
-      "description": "Del primer fuego a los dólmenes: pinta bisontes, caza mamuts e invéntate la rueda antes de que se acabe el tiempo.",
+      "description": "Del primer fuego a las cuevas pintadas: pinta bisontes, caza mamuts e invéntate la rueda antes de que se acabe el tiempo.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 95,
       "difficulty": "easy",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#6B4A2F",
         "colorSecondary": "#D9A468",
         "colorText": "#FFF4E3",
         "emoji": "🦴"
       },
-      "version": 1,
-      "url": "decks/prehistoria-v1.json"
+      "version": 2,
+      "url": "decks/prehistoria-v2.json"
     },
     {
       "id": "armas-armaduras-y-objetos-historicos",
       "name": "Armas, armaduras y objetos históricos",
       "theme": "Historia",
       "subtheme": "Armas, armaduras y objetos históricos",
-      "description": "Del gladio romano a la máquina Enigma: empuña, describe y mima los objetos que forjaron la historia. Que no se te caiga la alabarda.",
+      "description": "De la espada a la bomba atómica: empuña, describe y mima los objetos que forjaron la historia. Que no se te caiga el escudo.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 98,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -1259,17 +1119,17 @@
         "colorText": "#F5ECD9",
         "emoji": "⚔️"
       },
-      "version": 1,
-      "url": "decks/armas-armaduras-y-objetos-historicos-v1.json"
+      "version": 2,
+      "url": "decks/armas-armaduras-y-objetos-historicos-v2.json"
     },
     {
       "id": "historia-del-cristianismo",
       "name": "Historia del cristianismo",
       "theme": "Historia",
       "subtheme": "Historia del cristianismo",
-      "description": "De las catacumbas al cónclave: dos mil años de santos, concilios, cismas y procesiones para describir, decir en una palabra y hacer con mímica.",
+      "description": "De las catacumbas al cónclave: dos mil años de santos, papas, milagros y procesiones para describir, decir en una palabra y hacer con mímica.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 81,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -1279,17 +1139,17 @@
         "colorText": "#FFF8E7",
         "emoji": "✝️"
       },
-      "version": 1,
-      "url": "decks/historia-del-cristianismo-v1.json"
+      "version": 2,
+      "url": "decks/historia-del-cristianismo-v2.json"
     },
     {
       "id": "pintores-famosos",
       "name": "Pintores famosos",
       "theme": "Arte y música",
       "subtheme": "Pintores famosos",
-      "description": "De Rembrandt a Basquiat: genios del pincel que tendrás que describir, resumir en una palabra y hasta imitar con mímica. ¡Que empiece el retrato!",
+      "description": "De Rembrandt a Banksy: genios del pincel que tendrás que describir, resumir en una palabra y hasta imitar con mímica. ¡Que empiece el retrato!",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 70,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -1299,8 +1159,8 @@
         "colorText": "#FFF8E7",
         "emoji": "🎨"
       },
-      "version": 1,
-      "url": "decks/pintores-famosos-v1.json"
+      "version": 2,
+      "url": "decks/pintores-famosos-v2.json"
     },
     {
       "id": "obras-de-arte-celebres",
@@ -1309,7 +1169,7 @@
       "subtheme": "Obras de arte célebres",
       "description": "Lienzos, mármoles y grafitis que todo el mundo ha visto alguna vez: descríbelos, resúmelos en una palabra y atrévete a posar como ellos.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 77,
       "difficulty": "hard",
       "premium": true,
       "priceCoins": 250,
@@ -1319,28 +1179,8 @@
         "colorText": "#FFF8E7",
         "emoji": "🖼️"
       },
-      "version": 1,
-      "url": "decks/obras-de-arte-celebres-v1.json"
-    },
-    {
-      "id": "movimientos-artisticos",
-      "name": "Movimientos artísticos",
-      "theme": "Arte y música",
-      "subtheme": "Movimientos artísticos",
-      "description": "Del románico al arte digital: describe, resume en una palabra y mímica los grandes movimientos que cambiaron la historia del arte.",
-      "language": "es",
-      "cardCount": 40,
-      "difficulty": "hard",
-      "premium": true,
-      "priceCoins": 80,
-      "aesthetics": {
-        "colorPrimary": "#6D3B8E",
-        "colorSecondary": "#F2C14E",
-        "colorText": "#FFFFFF",
-        "emoji": "🎨"
-      },
-      "version": 1,
-      "url": "decks/movimientos-artisticos-v1.json"
+      "version": 2,
+      "url": "decks/obras-de-arte-celebres-v2.json"
     },
     {
       "id": "escultura",
@@ -1349,7 +1189,7 @@
       "subtheme": "Escultura",
       "description": "Del mármol al bronce: cincela con palabras, con una sola pista y con mímica todo lo que da forma al mundo de la escultura.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 81,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -1359,8 +1199,8 @@
         "colorText": "#F7F2E7",
         "emoji": "🗿"
       },
-      "version": 1,
-      "url": "decks/escultura-v1.json"
+      "version": 2,
+      "url": "decks/escultura-v2.json"
     },
     {
       "id": "arquitectura-y-arquitectos",
@@ -1369,7 +1209,7 @@
       "subtheme": "Arquitectura y arquitectos",
       "description": "Columnas, cúpulas y genios del lápiz: construye con palabras, con una sola pista o a base de mímica los edificios que todos reconocen.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 78,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -1379,17 +1219,17 @@
         "colorText": "#FFFFFF",
         "emoji": "🏛️"
       },
-      "version": 1,
-      "url": "decks/arquitectura-y-arquitectos-v1.json"
+      "version": 2,
+      "url": "decks/arquitectura-y-arquitectos-v2.json"
     },
     {
       "id": "fotografia-y-diseno",
       "name": "Fotografía y diseño",
       "theme": "Arte y música",
       "subtheme": "Fotografía y diseño",
-      "description": "Encuadra, enfoca y dispara: objetivos, cuartos oscuros, logotipos y tipografías para adivinar con mil palabras... o con ninguna.",
+      "description": "Encuadra, enfoca y dispara: objetivos, cuartos oscuros, logotipos y posados para adivinar con mil palabras... o con ninguna.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 103,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -1399,8 +1239,8 @@
         "colorText": "#F7F5F2",
         "emoji": "📷"
       },
-      "version": 1,
-      "url": "decks/fotografia-y-diseno-v1.json"
+      "version": 2,
+      "url": "decks/fotografia-y-diseno-v2.json"
     },
     {
       "id": "literatura-y-escritores",
@@ -1409,7 +1249,7 @@
       "subtheme": "Literatura y escritores",
       "description": "Plumas, musas y novelas inolvidables: haz que tu equipo adivine a los grandes nombres y objetos del mundo de los libros.",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 106,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -1419,28 +1259,8 @@
         "colorText": "#FFF6E8",
         "emoji": "📚"
       },
-      "version": 1,
-      "url": "decks/literatura-y-escritores-v1.json"
-    },
-    {
-      "id": "museos-del-mundo",
-      "name": "Museos del mundo",
-      "theme": "Arte y música",
-      "subtheme": "Museos del mundo",
-      "description": "Del Prado al Ghibli: recorre las salas más famosas del planeta sin hacer cola. Aquí sí se puede señalar con el dedo.",
-      "language": "es",
-      "cardCount": 100,
-      "difficulty": "medium",
-      "premium": true,
-      "priceCoins": 250,
-      "aesthetics": {
-        "colorPrimary": "#5C2233",
-        "colorSecondary": "#D9A74A",
-        "colorText": "#FDF6EC",
-        "emoji": "🏛️"
-      },
-      "version": 1,
-      "url": "decks/museos-del-mundo-v1.json"
+      "version": 2,
+      "url": "decks/literatura-y-escritores-v2.json"
     },
     {
       "id": "instrumentos-musicales",
@@ -1449,7 +1269,7 @@
       "subtheme": "Instrumentos musicales",
       "description": "Cuerdas, viento y percusión en estado puro: describe, resume en una palabra y luego hazlo sonar solo con las manos.",
       "language": "es",
-      "cardCount": 150,
+      "cardCount": 110,
       "difficulty": "easy",
       "premium": true,
       "priceCoins": 250,
@@ -1459,8 +1279,8 @@
         "colorText": "#FFF6E5",
         "emoji": "🎻"
       },
-      "version": 1,
-      "url": "decks/instrumentos-musicales-v1.json"
+      "version": 2,
+      "url": "decks/instrumentos-musicales-v2.json"
     },
     {
       "id": "moda-y-disenadores",
@@ -1469,7 +1289,7 @@
       "subtheme": "Moda y diseñadores",
       "description": "De la aguja a la pasarela: diseñadores legendarios, prendas icónicas y todo el glamour del mundo de la moda esperando que lo adivines.",
       "language": "es",
-      "cardCount": 100,
+      "cardCount": 95,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -1479,8 +1299,8 @@
         "colorText": "#F7ECE1",
         "emoji": "👗"
       },
-      "version": 1,
-      "url": "decks/moda-y-disenadores-v1.json"
+      "version": 2,
+      "url": "decks/moda-y-disenadores-v2.json"
     },
     {
       "id": "pop-internacional",
@@ -1509,7 +1329,7 @@
       "subtheme": "Géneros musicales",
       "description": "Del gregoriano al trap: cada carta es un género que suena distinto. Descríbelo, resúmelo en una palabra y, si toca, báilalo delante de tu equipo.",
       "language": "es",
-      "cardCount": 80,
+      "cardCount": 67,
       "difficulty": "easy",
       "premium": true,
       "priceCoins": 250,
@@ -1519,8 +1339,8 @@
         "colorText": "#FFF8E7",
         "emoji": "🎶"
       },
-      "version": 1,
-      "url": "decks/generos-musicales-v1.json"
+      "version": 2,
+      "url": "decks/generos-musicales-v2.json"
     },
     {
       "id": "musica-en-espanol-y-latina",
@@ -1531,8 +1351,8 @@
       "language": "es",
       "cardCount": 140,
       "difficulty": "easy",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#B3123A",
         "colorSecondary": "#F2A93B",
@@ -1549,7 +1369,7 @@
       "subtheme": "Rock y heavy metal",
       "description": "Sube el volumen: grupos legendarios, guitarristas míticos, gestos de concierto y toda la parafernalia del rock y el metal. ¿Listo para hacer los cuernos?",
       "language": "es",
-      "cardCount": 120,
+      "cardCount": 104,
       "difficulty": "medium",
       "premium": true,
       "priceCoins": 250,
@@ -1559,8 +1379,8 @@
         "colorText": "#F5F5F5",
         "emoji": "🤘"
       },
-      "version": 1,
-      "url": "decks/rock-y-heavy-metal-v1.json"
+      "version": 2,
+      "url": "decks/rock-y-heavy-metal-v2.json"
     },
     {
       "id": "acciones",
@@ -1591,8 +1411,8 @@
       "language": "es",
       "cardCount": 85,
       "difficulty": "easy",
-      "premium": false,
-      "priceCoins": 0,
+      "premium": true,
+      "priceCoins": 250,
       "aesthetics": {
         "colorPrimary": "#B71C1C",
         "colorSecondary": "#2E7D32",
@@ -1601,6 +1421,46 @@
       },
       "version": 2,
       "url": "decks/navidad-v2.json"
+    },
+    {
+      "id": "pop-de-los-2000",
+      "name": "Pop de los 2000",
+      "theme": "Fiesta",
+      "subtheme": "Pop de los 2000",
+      "description": "Del Aserejé a Poker Face: los temazos que sonaban en el coche, en el MP3 y en todas las verbenas. Tararéalos y que tu equipo los cace al vuelo.",
+      "language": "es",
+      "cardCount": 106,
+      "difficulty": "easy",
+      "premium": true,
+      "priceCoins": 250,
+      "aesthetics": {
+        "colorPrimary": "#C2185B",
+        "colorSecondary": "#4DD0E1",
+        "colorText": "#FFFFFF",
+        "emoji": "💿"
+      },
+      "version": 1,
+      "url": "decks/pop-de-los-2000-v1.json"
+    },
+    {
+      "id": "reggaeton",
+      "name": "Reguetón",
+      "theme": "Fiesta",
+      "subtheme": "Reguetón",
+      "description": "De Gasolina a Gata Only: perreo de la vieja escuela y éxitos de ahora para tararear hasta que tu equipo acierte el temazo.",
+      "language": "es",
+      "cardCount": 122,
+      "difficulty": "easy",
+      "premium": false,
+      "priceCoins": 0,
+      "aesthetics": {
+        "colorPrimary": "#4A148C",
+        "colorSecondary": "#FFC107",
+        "colorText": "#FFFFFF",
+        "emoji": "🔥"
+      },
+      "version": 1,
+      "url": "decks/reggaeton-v1.json"
     }
   ]
 }

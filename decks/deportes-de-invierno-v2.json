@@ -1,0 +1,306 @@
+{
+  "id": "deportes-de-invierno",
+  "name": "Deportes de invierno",
+  "version": 2,
+  "theme": "Deportes",
+  "subtheme": "Deportes de invierno",
+  "description": "Pistas heladas, saltos imposibles y mucho frío: descifra el mundo de los deportes de invierno antes de que se te congelen las palabras.",
+  "language": "es",
+  "cardCount": 72,
+  "aesthetics": {
+    "colorPrimary": "#1E5F9C",
+    "colorSecondary": "#A8DAFF",
+    "colorText": "#FFFFFF",
+    "emoji": "⛷️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Esquí alpino"
+    },
+    {
+      "number": 2,
+      "content": "Esquí de fondo"
+    },
+    {
+      "number": 3,
+      "content": "Salto de esquí"
+    },
+    {
+      "number": 4,
+      "content": "Snowboard"
+    },
+    {
+      "number": 5,
+      "content": "Patinaje artístico"
+    },
+    {
+      "number": 6,
+      "content": "Patinaje de velocidad"
+    },
+    {
+      "number": 7,
+      "content": "Hockey sobre hielo"
+    },
+    {
+      "number": 8,
+      "content": "Curling"
+    },
+    {
+      "number": 9,
+      "content": "Bobsleigh"
+    },
+    {
+      "number": 10,
+      "content": "Biatlón"
+    },
+    {
+      "number": 11,
+      "content": "Olimpiadas de Invierno"
+    },
+    {
+      "number": 12,
+      "content": "Baqueira Beret"
+    },
+    {
+      "number": 13,
+      "content": "Estación de esquí"
+    },
+    {
+      "number": 14,
+      "content": "Blanca Fernández"
+    },
+    {
+      "number": 15,
+      "content": "Javier Fernández"
+    },
+    {
+      "number": 16,
+      "content": "Esquís"
+    },
+    {
+      "number": 17,
+      "content": "Botas de esquí"
+    },
+    {
+      "number": 18,
+      "content": "Bastones de esquí"
+    },
+    {
+      "number": 19,
+      "content": "Casco de esquí"
+    },
+    {
+      "number": 20,
+      "content": "Gafas de esquí"
+    },
+    {
+      "number": 21,
+      "content": "Patines de hielo"
+    },
+    {
+      "number": 22,
+      "content": "Disco de hockey"
+    },
+    {
+      "number": 23,
+      "content": "Stick de hockey"
+    },
+    {
+      "number": 24,
+      "content": "Piedra de curling"
+    },
+    {
+      "number": 25,
+      "content": "Escoba de curling"
+    },
+    {
+      "number": 26,
+      "content": "Trineo"
+    },
+    {
+      "number": 27,
+      "content": "Telesilla"
+    },
+    {
+      "number": 28,
+      "content": "Telecabina"
+    },
+    {
+      "number": 29,
+      "content": "Eslalon"
+    },
+    {
+      "number": 30,
+      "content": "Descenso"
+    },
+    {
+      "number": 31,
+      "content": "Esquí fuera de pista"
+    },
+    {
+      "number": 32,
+      "content": "Escalada en hielo"
+    },
+    {
+      "number": 33,
+      "content": "Raquetas de nieve"
+    },
+    {
+      "number": 34,
+      "content": "Pesca en hielo"
+    },
+    {
+      "number": 35,
+      "content": "Motonieve"
+    },
+    {
+      "number": 36,
+      "content": "Paquito Fernández"
+    },
+    {
+      "number": 37,
+      "content": "Sierra Nevada"
+    },
+    {
+      "number": 38,
+      "content": "Formigal"
+    },
+    {
+      "number": 39,
+      "content": "Andorra"
+    },
+    {
+      "number": 40,
+      "content": "Alpes"
+    },
+    {
+      "number": 41,
+      "content": "Pirineos"
+    },
+    {
+      "number": 42,
+      "content": "Laponia"
+    },
+    {
+      "number": 43,
+      "content": "Pista verde"
+    },
+    {
+      "number": 44,
+      "content": "Pista roja"
+    },
+    {
+      "number": 45,
+      "content": "Pista negra"
+    },
+    {
+      "number": 46,
+      "content": "Forfait"
+    },
+    {
+      "number": 47,
+      "content": "Cañón de nieve"
+    },
+    {
+      "number": 48,
+      "content": "Pisapistas"
+    },
+    {
+      "number": 49,
+      "content": "Placa de hielo"
+    },
+    {
+      "number": 50,
+      "content": "Alud"
+    },
+    {
+      "number": 51,
+      "content": "Cuña"
+    },
+    {
+      "number": 52,
+      "content": "Monitor de esquí"
+    },
+    {
+      "number": 53,
+      "content": "Culetazo"
+    },
+    {
+      "number": 54,
+      "content": "Pierna escayolada"
+    },
+    {
+      "number": 55,
+      "content": "Chocolate caliente"
+    },
+    {
+      "number": 56,
+      "content": "Refugio"
+    },
+    {
+      "number": 57,
+      "content": "Chimenea"
+    },
+    {
+      "number": 58,
+      "content": "Guantes de nieve"
+    },
+    {
+      "number": 59,
+      "content": "Pasamontañas"
+    },
+    {
+      "number": 60,
+      "content": "Crema protectora"
+    },
+    {
+      "number": 61,
+      "content": "Marca de las gafas"
+    },
+    {
+      "number": 62,
+      "content": "Cadenas para el coche"
+    },
+    {
+      "number": 63,
+      "content": "Pista de hielo"
+    },
+    {
+      "number": 64,
+      "content": "Pirueta"
+    },
+    {
+      "number": 65,
+      "content": "Portería de hockey"
+    },
+    {
+      "number": 66,
+      "content": "Resbalarse"
+    },
+    {
+      "number": 67,
+      "content": "Medalla de oro"
+    },
+    {
+      "number": 68,
+      "content": "Perro husky"
+    },
+    {
+      "number": 69,
+      "content": "Muñeco de nieve"
+    },
+    {
+      "number": 70,
+      "content": "Guerra de bolas"
+    },
+    {
+      "number": 71,
+      "content": "Iglú"
+    },
+    {
+      "number": 72,
+      "content": "Carámbano"
+    }
+  ]
+}

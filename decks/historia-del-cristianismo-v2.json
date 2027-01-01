@@ -1,0 +1,342 @@
+{
+  "id": "historia-del-cristianismo",
+  "name": "Historia del cristianismo",
+  "version": 2,
+  "theme": "Historia",
+  "subtheme": "Historia del cristianismo",
+  "description": "De las catacumbas al cónclave: dos mil años de santos, papas, milagros y procesiones para describir, decir en una palabra y hacer con mímica.",
+  "language": "es",
+  "cardCount": 81,
+  "aesthetics": {
+    "colorPrimary": "#4A2C6B",
+    "colorSecondary": "#C9A227",
+    "colorText": "#FFF8E7",
+    "emoji": "✝️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Jesús de Nazaret"
+    },
+    {
+      "number": 2,
+      "content": "Virgen María"
+    },
+    {
+      "number": 3,
+      "content": "San Pedro"
+    },
+    {
+      "number": 4,
+      "content": "San Pablo"
+    },
+    {
+      "number": 5,
+      "content": "Judas Iscariote"
+    },
+    {
+      "number": 6,
+      "content": "María Magdalena"
+    },
+    {
+      "number": 7,
+      "content": "Juan el Bautista"
+    },
+    {
+      "number": 8,
+      "content": "Reyes Magos"
+    },
+    {
+      "number": 9,
+      "content": "Crucifixión"
+    },
+    {
+      "number": 10,
+      "content": "Resurrección"
+    },
+    {
+      "number": 11,
+      "content": "Evangelio"
+    },
+    {
+      "number": 12,
+      "content": "Biblia"
+    },
+    {
+      "number": 13,
+      "content": "Catacumbas"
+    },
+    {
+      "number": 14,
+      "content": "Mártir"
+    },
+    {
+      "number": 15,
+      "content": "Papa"
+    },
+    {
+      "number": 16,
+      "content": "Vaticano"
+    },
+    {
+      "number": 17,
+      "content": "Cónclave"
+    },
+    {
+      "number": 18,
+      "content": "Humo blanco"
+    },
+    {
+      "number": 19,
+      "content": "Canto gregoriano"
+    },
+    {
+      "number": 20,
+      "content": "San Francisco de Asís"
+    },
+    {
+      "number": 21,
+      "content": "Enrique VIII"
+    },
+    {
+      "number": 22,
+      "content": "Adán y Eva"
+    },
+    {
+      "number": 23,
+      "content": "Arca de Noé"
+    },
+    {
+      "number": 24,
+      "content": "Moisés"
+    },
+    {
+      "number": 25,
+      "content": "Diez Mandamientos"
+    },
+    {
+      "number": 26,
+      "content": "David y Goliat"
+    },
+    {
+      "number": 27,
+      "content": "Torre de Babel"
+    },
+    {
+      "number": 28,
+      "content": "Navidad"
+    },
+    {
+      "number": 29,
+      "content": "Portal de Belén"
+    },
+    {
+      "number": 30,
+      "content": "Estrella de Belén"
+    },
+    {
+      "number": 31,
+      "content": "San José"
+    },
+    {
+      "number": 32,
+      "content": "Pastores"
+    },
+    {
+      "number": 33,
+      "content": "Última Cena"
+    },
+    {
+      "number": 34,
+      "content": "Bautismo"
+    },
+    {
+      "number": 35,
+      "content": "Caminar sobre las aguas"
+    },
+    {
+      "number": 36,
+      "content": "Corona de espinas"
+    },
+    {
+      "number": 37,
+      "content": "Cruz"
+    },
+    {
+      "number": 38,
+      "content": "Semana Santa"
+    },
+    {
+      "number": 39,
+      "content": "Domingo de Ramos"
+    },
+    {
+      "number": 40,
+      "content": "Doce apóstoles"
+    },
+    {
+      "number": 41,
+      "content": "Santiago Apóstol"
+    },
+    {
+      "number": 42,
+      "content": "San Jorge y el dragón"
+    },
+    {
+      "number": 43,
+      "content": "San Nicolás"
+    },
+    {
+      "number": 44,
+      "content": "Juana de Arco"
+    },
+    {
+      "number": 45,
+      "content": "Madre Teresa de Calcuta"
+    },
+    {
+      "number": 46,
+      "content": "Juan Pablo II"
+    },
+    {
+      "number": 47,
+      "content": "Martín Lutero"
+    },
+    {
+      "number": 48,
+      "content": "Los Templarios"
+    },
+    {
+      "number": 49,
+      "content": "Las Cruzadas"
+    },
+    {
+      "number": 50,
+      "content": "Camino de Santiago"
+    },
+    {
+      "number": 51,
+      "content": "Iglesia"
+    },
+    {
+      "number": 52,
+      "content": "Catedral"
+    },
+    {
+      "number": 53,
+      "content": "Monasterio"
+    },
+    {
+      "number": 54,
+      "content": "Campanas"
+    },
+    {
+      "number": 55,
+      "content": "Altar"
+    },
+    {
+      "number": 56,
+      "content": "Confesionario"
+    },
+    {
+      "number": 57,
+      "content": "Vidriera"
+    },
+    {
+      "number": 58,
+      "content": "Cura"
+    },
+    {
+      "number": 59,
+      "content": "Monja"
+    },
+    {
+      "number": 60,
+      "content": "Monje"
+    },
+    {
+      "number": 61,
+      "content": "Obispo"
+    },
+    {
+      "number": 62,
+      "content": "Monaguillo"
+    },
+    {
+      "number": 63,
+      "content": "Peregrino"
+    },
+    {
+      "number": 64,
+      "content": "Coro"
+    },
+    {
+      "number": 65,
+      "content": "Misa"
+    },
+    {
+      "number": 66,
+      "content": "Comunión"
+    },
+    {
+      "number": 67,
+      "content": "Boda"
+    },
+    {
+      "number": 68,
+      "content": "Procesión"
+    },
+    {
+      "number": 69,
+      "content": "Nazareno"
+    },
+    {
+      "number": 70,
+      "content": "Villancico"
+    },
+    {
+      "number": 71,
+      "content": "Rezar el rosario"
+    },
+    {
+      "number": 72,
+      "content": "Santiguarse"
+    },
+    {
+      "number": 73,
+      "content": "Ponerse de rodillas"
+    },
+    {
+      "number": 74,
+      "content": "Vela"
+    },
+    {
+      "number": 75,
+      "content": "Incienso"
+    },
+    {
+      "number": 76,
+      "content": "Agua bendita"
+    },
+    {
+      "number": 77,
+      "content": "Ángel"
+    },
+    {
+      "number": 78,
+      "content": "Demonio"
+    },
+    {
+      "number": 79,
+      "content": "Cielo"
+    },
+    {
+      "number": 80,
+      "content": "Infierno"
+    },
+    {
+      "number": 81,
+      "content": "Paloma blanca"
+    }
+  ]
+}

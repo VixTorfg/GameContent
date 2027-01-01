@@ -1,0 +1,358 @@
+{
+  "id": "baloncesto-y-nba",
+  "name": "Baloncesto y NBA",
+  "version": 2,
+  "theme": "Deportes",
+  "subtheme": "Baloncesto y NBA",
+  "description": "Bota, finta y machaca el aro: leyendas de la NBA, equipos míticos y jugadas de escándalo para hacer vibrar a tu equipo desde la línea de tres.",
+  "language": "es",
+  "cardCount": 85,
+  "aesthetics": {
+    "colorPrimary": "#D1612A",
+    "colorSecondary": "#1B2430",
+    "colorText": "#FFF8F0",
+    "emoji": "🏀"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Michael Jordan"
+    },
+    {
+      "number": 2,
+      "content": "LeBron James"
+    },
+    {
+      "number": 3,
+      "content": "Kobe Bryant"
+    },
+    {
+      "number": 4,
+      "content": "Magic Johnson"
+    },
+    {
+      "number": 5,
+      "content": "Larry Bird"
+    },
+    {
+      "number": 6,
+      "content": "Shaquille O'Neal"
+    },
+    {
+      "number": 7,
+      "content": "Kareem Abdul-Jabbar"
+    },
+    {
+      "number": 8,
+      "content": "Scottie Pippen"
+    },
+    {
+      "number": 9,
+      "content": "Dennis Rodman"
+    },
+    {
+      "number": 10,
+      "content": "Charles Barkley"
+    },
+    {
+      "number": 11,
+      "content": "Allen Iverson"
+    },
+    {
+      "number": 12,
+      "content": "Stephen Curry"
+    },
+    {
+      "number": 13,
+      "content": "Giannis Antetokounmpo"
+    },
+    {
+      "number": 14,
+      "content": "Yao Ming"
+    },
+    {
+      "number": 15,
+      "content": "Pau Gasol"
+    },
+    {
+      "number": 16,
+      "content": "Ricky Rubio"
+    },
+    {
+      "number": 17,
+      "content": "Chicago Bulls"
+    },
+    {
+      "number": 18,
+      "content": "Los Angeles Lakers"
+    },
+    {
+      "number": 19,
+      "content": "Boston Celtics"
+    },
+    {
+      "number": 20,
+      "content": "Golden State Warriors"
+    },
+    {
+      "number": 21,
+      "content": "Harlem Globetrotters"
+    },
+    {
+      "number": 22,
+      "content": "Mate"
+    },
+    {
+      "number": 23,
+      "content": "Triple"
+    },
+    {
+      "number": 24,
+      "content": "Tiro libre"
+    },
+    {
+      "number": 25,
+      "content": "Bandeja"
+    },
+    {
+      "number": 26,
+      "content": "Alley-oop"
+    },
+    {
+      "number": 27,
+      "content": "Rebote"
+    },
+    {
+      "number": 28,
+      "content": "Asistencia"
+    },
+    {
+      "number": 29,
+      "content": "Tapón"
+    },
+    {
+      "number": 30,
+      "content": "Robo de balón"
+    },
+    {
+      "number": 31,
+      "content": "Bote de balón"
+    },
+    {
+      "number": 32,
+      "content": "Pasos"
+    },
+    {
+      "number": 33,
+      "content": "Contraataque"
+    },
+    {
+      "number": 34,
+      "content": "Triple-doble"
+    },
+    {
+      "number": 35,
+      "content": "Dwyane Wade"
+    },
+    {
+      "number": 36,
+      "content": "Kevin Durant"
+    },
+    {
+      "number": 37,
+      "content": "James Harden"
+    },
+    {
+      "number": 38,
+      "content": "Luka Dončić"
+    },
+    {
+      "number": 39,
+      "content": "Victor Wembanyama"
+    },
+    {
+      "number": 40,
+      "content": "Marc Gasol"
+    },
+    {
+      "number": 41,
+      "content": "Rudy Fernández"
+    },
+    {
+      "number": 42,
+      "content": "Juan Carlos Navarro"
+    },
+    {
+      "number": 43,
+      "content": "Sergio Llull"
+    },
+    {
+      "number": 44,
+      "content": "Sergio Scariolo"
+    },
+    {
+      "number": 45,
+      "content": "Miami Heat"
+    },
+    {
+      "number": 46,
+      "content": "San Antonio Spurs"
+    },
+    {
+      "number": 47,
+      "content": "New York Knicks"
+    },
+    {
+      "number": 48,
+      "content": "Dallas Mavericks"
+    },
+    {
+      "number": 49,
+      "content": "Toronto Raptors"
+    },
+    {
+      "number": 50,
+      "content": "Real Madrid de baloncesto"
+    },
+    {
+      "number": 51,
+      "content": "Dream Team"
+    },
+    {
+      "number": 52,
+      "content": "Canasta"
+    },
+    {
+      "number": 53,
+      "content": "Aro"
+    },
+    {
+      "number": 54,
+      "content": "Tablero"
+    },
+    {
+      "number": 55,
+      "content": "Red"
+    },
+    {
+      "number": 56,
+      "content": "Cancha"
+    },
+    {
+      "number": 57,
+      "content": "Línea de tres"
+    },
+    {
+      "number": 58,
+      "content": "Banquillo"
+    },
+    {
+      "number": 59,
+      "content": "Silbato"
+    },
+    {
+      "number": 60,
+      "content": "Árbitro"
+    },
+    {
+      "number": 61,
+      "content": "Marcador"
+    },
+    {
+      "number": 62,
+      "content": "Tiempo muerto"
+    },
+    {
+      "number": 63,
+      "content": "Prórroga"
+    },
+    {
+      "number": 64,
+      "content": "Falta personal"
+    },
+    {
+      "number": 65,
+      "content": "Dobles"
+    },
+    {
+      "number": 66,
+      "content": "Pívot"
+    },
+    {
+      "number": 67,
+      "content": "Base"
+    },
+    {
+      "number": 68,
+      "content": "Finta"
+    },
+    {
+      "number": 69,
+      "content": "Pase sin mirar"
+    },
+    {
+      "number": 70,
+      "content": "Gancho"
+    },
+    {
+      "number": 71,
+      "content": "Concurso de mates"
+    },
+    {
+      "number": 72,
+      "content": "All-Star"
+    },
+    {
+      "number": 73,
+      "content": "Playoffs"
+    },
+    {
+      "number": 74,
+      "content": "Anillo de campeón"
+    },
+    {
+      "number": 75,
+      "content": "MVP"
+    },
+    {
+      "number": 76,
+      "content": "Rookie"
+    },
+    {
+      "number": 77,
+      "content": "Zapatillas Air Jordan"
+    },
+    {
+      "number": 78,
+      "content": "Muñequera"
+    },
+    {
+      "number": 79,
+      "content": "Mascota"
+    },
+    {
+      "number": 80,
+      "content": "Animadoras"
+    },
+    {
+      "number": 81,
+      "content": "NBA"
+    },
+    {
+      "number": 82,
+      "content": "Euroliga"
+    },
+    {
+      "number": 83,
+      "content": "ACB"
+    },
+    {
+      "number": 84,
+      "content": "Baloncesto 3x3"
+    },
+    {
+      "number": 85,
+      "content": "Space Jam"
+    }
+  ]
+}

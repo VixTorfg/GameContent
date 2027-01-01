@@ -1,0 +1,358 @@
+{
+  "id": "cientificos-famosos",
+  "name": "Científicos famosos",
+  "version": 2,
+  "theme": "Ciencia",
+  "subtheme": "Científicos famosos",
+  "description": "De Einstein a Marie Curie: mentes que cambiaron el mundo y que ahora tendrás que explicar con una sola palabra... o con mímica.",
+  "language": "es",
+  "cardCount": 85,
+  "aesthetics": {
+    "colorPrimary": "#0F4C5C",
+    "colorSecondary": "#FFB703",
+    "colorText": "#F2F7F5",
+    "emoji": "🔬"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Albert Einstein"
+    },
+    {
+      "number": 2,
+      "content": "Marie Curie"
+    },
+    {
+      "number": 3,
+      "content": "Charles Darwin"
+    },
+    {
+      "number": 4,
+      "content": "Stephen Hawking"
+    },
+    {
+      "number": 5,
+      "content": "Nikola Tesla"
+    },
+    {
+      "number": 6,
+      "content": "Thomas Edison"
+    },
+    {
+      "number": 7,
+      "content": "Alexander Fleming"
+    },
+    {
+      "number": 8,
+      "content": "Louis Pasteur"
+    },
+    {
+      "number": 9,
+      "content": "Arquímedes"
+    },
+    {
+      "number": 10,
+      "content": "Pitágoras"
+    },
+    {
+      "number": 11,
+      "content": "Aristóteles"
+    },
+    {
+      "number": 12,
+      "content": "Hipócrates"
+    },
+    {
+      "number": 13,
+      "content": "Leonardo da Vinci"
+    },
+    {
+      "number": 14,
+      "content": "Gregor Mendel"
+    },
+    {
+      "number": 15,
+      "content": "Dmitri Mendeléyev"
+    },
+    {
+      "number": 16,
+      "content": "James Watt"
+    },
+    {
+      "number": 17,
+      "content": "Alfred Nobel"
+    },
+    {
+      "number": 18,
+      "content": "Alexander Graham Bell"
+    },
+    {
+      "number": 19,
+      "content": "Guglielmo Marconi"
+    },
+    {
+      "number": 20,
+      "content": "El gato de Schrödinger"
+    },
+    {
+      "number": 21,
+      "content": "Robert Oppenheimer"
+    },
+    {
+      "number": 22,
+      "content": "Ada Lovelace"
+    },
+    {
+      "number": 23,
+      "content": "Alan Turing"
+    },
+    {
+      "number": 24,
+      "content": "Rosalind Franklin"
+    },
+    {
+      "number": 25,
+      "content": "Jane Goodall"
+    },
+    {
+      "number": 26,
+      "content": "Carl Sagan"
+    },
+    {
+      "number": 27,
+      "content": "Santiago Ramón y Cajal"
+    },
+    {
+      "number": 28,
+      "content": "Severo Ochoa"
+    },
+    {
+      "number": 29,
+      "content": "Margarita Salas"
+    },
+    {
+      "number": 30,
+      "content": "Sigmund Freud"
+    },
+    {
+      "number": 31,
+      "content": "El perro de Pávlov"
+    },
+    {
+      "number": 32,
+      "content": "Isaac Newton"
+    },
+    {
+      "number": 33,
+      "content": "Galileo Galilei"
+    },
+    {
+      "number": 34,
+      "content": "Nicolás Copérnico"
+    },
+    {
+      "number": 35,
+      "content": "Johannes Kepler"
+    },
+    {
+      "number": 36,
+      "content": "Hipatia"
+    },
+    {
+      "number": 37,
+      "content": "René Descartes"
+    },
+    {
+      "number": 38,
+      "content": "Blaise Pascal"
+    },
+    {
+      "number": 39,
+      "content": "Isaac Peral"
+    },
+    {
+      "number": 40,
+      "content": "Miguel Servet"
+    },
+    {
+      "number": 41,
+      "content": "Benjamin Franklin"
+    },
+    {
+      "number": 42,
+      "content": "Alessandro Volta"
+    },
+    {
+      "number": 43,
+      "content": "Lord Kelvin"
+    },
+    {
+      "number": 44,
+      "content": "Celsius"
+    },
+    {
+      "number": 45,
+      "content": "Florence Nightingale"
+    },
+    {
+      "number": 46,
+      "content": "Edwin Hubble"
+    },
+    {
+      "number": 47,
+      "content": "Dian Fossey"
+    },
+    {
+      "number": 48,
+      "content": "Jacques Cousteau"
+    },
+    {
+      "number": 49,
+      "content": "Neil deGrasse"
+    },
+    {
+      "number": 50,
+      "content": "Científico loco"
+    },
+    {
+      "number": 51,
+      "content": "Laboratorio"
+    },
+    {
+      "number": 52,
+      "content": "Microscopio"
+    },
+    {
+      "number": 53,
+      "content": "Telescopio"
+    },
+    {
+      "number": 54,
+      "content": "Bata de laboratorio"
+    },
+    {
+      "number": 55,
+      "content": "Tubo de ensayo"
+    },
+    {
+      "number": 56,
+      "content": "Bombilla"
+    },
+    {
+      "number": 57,
+      "content": "Teléfono"
+    },
+    {
+      "number": 58,
+      "content": "Vacuna"
+    },
+    {
+      "number": 59,
+      "content": "Penicilina"
+    },
+    {
+      "number": 60,
+      "content": "Radiactividad"
+    },
+    {
+      "number": 61,
+      "content": "Gravedad"
+    },
+    {
+      "number": 62,
+      "content": "Manzana de Newton"
+    },
+    {
+      "number": 63,
+      "content": "Evolución"
+    },
+    {
+      "number": 64,
+      "content": "Big Bang"
+    },
+    {
+      "number": 65,
+      "content": "Agujero negro"
+    },
+    {
+      "number": 66,
+      "content": "Átomo"
+    },
+    {
+      "number": 67,
+      "content": "ADN"
+    },
+    {
+      "number": 68,
+      "content": "Pararrayos"
+    },
+    {
+      "number": 69,
+      "content": "Dinamita"
+    },
+    {
+      "number": 70,
+      "content": "Premio Nobel"
+    },
+    {
+      "number": 71,
+      "content": "Máquina de vapor"
+    },
+    {
+      "number": 72,
+      "content": "¡Eureka!"
+    },
+    {
+      "number": 73,
+      "content": "Teorema de Pitágoras"
+    },
+    {
+      "number": 74,
+      "content": "Pizarra"
+    },
+    {
+      "number": 75,
+      "content": "Experimento"
+    },
+    {
+      "number": 76,
+      "content": "Explosión"
+    },
+    {
+      "number": 77,
+      "content": "Inventor"
+    },
+    {
+      "number": 78,
+      "content": "Astrónomo"
+    },
+    {
+      "number": 79,
+      "content": "Genio"
+    },
+    {
+      "number": 80,
+      "content": "Ratón de laboratorio"
+    },
+    {
+      "number": 81,
+      "content": "Robot"
+    },
+    {
+      "number": 82,
+      "content": "Cohete"
+    },
+    {
+      "number": 83,
+      "content": "Doctor Frankenstein"
+    },
+    {
+      "number": 84,
+      "content": "Sheldon Cooper"
+    },
+    {
+      "number": 85,
+      "content": "Profesor Bacterio"
+    }
+  ]
+}

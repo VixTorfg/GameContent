@@ -1,0 +1,326 @@
+{
+  "id": "obras-de-arte-celebres",
+  "name": "Obras de arte célebres",
+  "version": 2,
+  "theme": "Arte y música",
+  "subtheme": "Obras de arte célebres",
+  "description": "Lienzos, mármoles y grafitis que todo el mundo ha visto alguna vez: descríbelos, resúmelos en una palabra y atrévete a posar como ellos.",
+  "language": "es",
+  "cardCount": 77,
+  "aesthetics": {
+    "colorPrimary": "#1F3A5F",
+    "colorSecondary": "#C9A227",
+    "colorText": "#FFF8E7",
+    "emoji": "🖼️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Guernica"
+    },
+    {
+      "number": 2,
+      "content": "El grito"
+    },
+    {
+      "number": 3,
+      "content": "La noche estrellada"
+    },
+    {
+      "number": 4,
+      "content": "Los girasoles"
+    },
+    {
+      "number": 5,
+      "content": "La habitación de Van Gogh"
+    },
+    {
+      "number": 6,
+      "content": "Los relojes de Dalí"
+    },
+    {
+      "number": 7,
+      "content": "El beso"
+    },
+    {
+      "number": 8,
+      "content": "El pensador"
+    },
+    {
+      "number": 9,
+      "content": "La joven de la perla"
+    },
+    {
+      "number": 10,
+      "content": "La lechera"
+    },
+    {
+      "number": 11,
+      "content": "La ronda de noche"
+    },
+    {
+      "number": 12,
+      "content": "El matrimonio Arnolfini"
+    },
+    {
+      "number": 13,
+      "content": "El jardín de las delicias"
+    },
+    {
+      "number": 14,
+      "content": "La torre de Babel"
+    },
+    {
+      "number": 15,
+      "content": "Los fusilamientos de Goya"
+    },
+    {
+      "number": 16,
+      "content": "La maja desnuda"
+    },
+    {
+      "number": 17,
+      "content": "La maja vestida"
+    },
+    {
+      "number": 18,
+      "content": "Saturno devorando a su hijo"
+    },
+    {
+      "number": 19,
+      "content": "El caballero de la mano en el pecho"
+    },
+    {
+      "number": 20,
+      "content": "La Venus del espejo"
+    },
+    {
+      "number": 21,
+      "content": "La primavera"
+    },
+    {
+      "number": 22,
+      "content": "El Moisés"
+    },
+    {
+      "number": 23,
+      "content": "Venus de Milo"
+    },
+    {
+      "number": 24,
+      "content": "Discóbolo"
+    },
+    {
+      "number": 25,
+      "content": "Guerreros de terracota"
+    },
+    {
+      "number": 26,
+      "content": "La libertad guiando al pueblo"
+    },
+    {
+      "number": 27,
+      "content": "Las tres gracias"
+    },
+    {
+      "number": 28,
+      "content": "La Mona Lisa"
+    },
+    {
+      "number": 29,
+      "content": "Las meninas"
+    },
+    {
+      "number": 30,
+      "content": "La última cena"
+    },
+    {
+      "number": 31,
+      "content": "La creación de Adán"
+    },
+    {
+      "number": 32,
+      "content": "El David"
+    },
+    {
+      "number": 33,
+      "content": "El nacimiento de Venus"
+    },
+    {
+      "number": 34,
+      "content": "La Piedad"
+    },
+    {
+      "number": 35,
+      "content": "La Capilla Sixtina"
+    },
+    {
+      "number": 36,
+      "content": "El hombre de Vitruvio"
+    },
+    {
+      "number": 37,
+      "content": "La dama del armiño"
+    },
+    {
+      "number": 38,
+      "content": "Sopa Campbell"
+    },
+    {
+      "number": 39,
+      "content": "Marilyn de Warhol"
+    },
+    {
+      "number": 40,
+      "content": "Esto no es una pipa"
+    },
+    {
+      "number": 41,
+      "content": "Las señoritas de Avignon"
+    },
+    {
+      "number": 42,
+      "content": "La paloma de la paz"
+    },
+    {
+      "number": 43,
+      "content": "Las dos Fridas"
+    },
+    {
+      "number": 44,
+      "content": "El Coliseo"
+    },
+    {
+      "number": 45,
+      "content": "La niña con el globo"
+    },
+    {
+      "number": 46,
+      "content": "El lanzador de flores"
+    },
+    {
+      "number": 47,
+      "content": "Los nenúfares"
+    },
+    {
+      "number": 48,
+      "content": "Las bailarinas de Degas"
+    },
+    {
+      "number": 49,
+      "content": "La oreja de Van Gogh"
+    },
+    {
+      "number": 50,
+      "content": "La gran ola"
+    },
+    {
+      "number": 51,
+      "content": "La Alhambra"
+    },
+    {
+      "number": 52,
+      "content": "El árbol de la vida"
+    },
+    {
+      "number": 53,
+      "content": "Estatua de la Libertad"
+    },
+    {
+      "number": 54,
+      "content": "Cristo Redentor"
+    },
+    {
+      "number": 55,
+      "content": "La Sirenita"
+    },
+    {
+      "number": 56,
+      "content": "Manneken Pis"
+    },
+    {
+      "number": 57,
+      "content": "Monte Rushmore"
+    },
+    {
+      "number": 58,
+      "content": "La Esfinge"
+    },
+    {
+      "number": 59,
+      "content": "Moáis"
+    },
+    {
+      "number": 60,
+      "content": "Busto de Nefertiti"
+    },
+    {
+      "number": 61,
+      "content": "Máscara de Tutankamón"
+    },
+    {
+      "number": 62,
+      "content": "Bisontes de Altamira"
+    },
+    {
+      "number": 63,
+      "content": "La Dama de Elche"
+    },
+    {
+      "number": 64,
+      "content": "Loba Capitolina"
+    },
+    {
+      "number": 65,
+      "content": "El perro del Guggenheim"
+    },
+    {
+      "number": 66,
+      "content": "El oso y el madroño"
+    },
+    {
+      "number": 67,
+      "content": "Fuente de Cibeles"
+    },
+    {
+      "number": 68,
+      "content": "El toro de Wall Street"
+    },
+    {
+      "number": 69,
+      "content": "La Puerta de Alcalá"
+    },
+    {
+      "number": 70,
+      "content": "El Ecce Homo"
+    },
+    {
+      "number": 71,
+      "content": "El urinario"
+    },
+    {
+      "number": 72,
+      "content": "El plátano en la pared"
+    },
+    {
+      "number": 73,
+      "content": "La Boca de la Verdad"
+    },
+    {
+      "number": 74,
+      "content": "La Torre Eiffel"
+    },
+    {
+      "number": 75,
+      "content": "La Sagrada Familia"
+    },
+    {
+      "number": 76,
+      "content": "El Taj Mahal"
+    },
+    {
+      "number": 77,
+      "content": "Las pirámides de Egipto"
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "id": "vikingos",
+  "name": "Vikingos",
+  "version": 2,
+  "theme": "Historia",
+  "subtheme": "Vikingos",
+  "description": "Drakkares, hidromiel y gritos de guerra: haz que tu equipo adivine el mundo nórdico antes de que suene el cuerno.",
+  "language": "es",
+  "cardCount": 87,
+  "aesthetics": {
+    "colorPrimary": "#1B3A5C",
+    "colorSecondary": "#C8A24A",
+    "colorText": "#F7EBD2",
+    "emoji": "🪓"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Drakkar"
+    },
+    {
+      "number": 2,
+      "content": "Remero"
+    },
+    {
+      "number": 3,
+      "content": "Fiordo"
+    },
+    {
+      "number": 4,
+      "content": "Escandinavia"
+    },
+    {
+      "number": 5,
+      "content": "Hacha vikinga"
+    },
+    {
+      "number": 6,
+      "content": "Escudo redondo"
+    },
+    {
+      "number": 7,
+      "content": "Casco con cuernos"
+    },
+    {
+      "number": 8,
+      "content": "Cuerno de guerra"
+    },
+    {
+      "number": 9,
+      "content": "Guerrera"
+    },
+    {
+      "number": 10,
+      "content": "Saqueo"
+    },
+    {
+      "number": 11,
+      "content": "Abordaje"
+    },
+    {
+      "number": 12,
+      "content": "Rey vikingo"
+    },
+    {
+      "number": 13,
+      "content": "Aldea vikinga"
+    },
+    {
+      "number": 14,
+      "content": "Hoguera"
+    },
+    {
+      "number": 15,
+      "content": "Banquete"
+    },
+    {
+      "number": 16,
+      "content": "Hidromiel"
+    },
+    {
+      "number": 17,
+      "content": "Cerveza"
+    },
+    {
+      "number": 18,
+      "content": "Barba trenzada"
+    },
+    {
+      "number": 19,
+      "content": "Piel de oso"
+    },
+    {
+      "number": 20,
+      "content": "Odín"
+    },
+    {
+      "number": 21,
+      "content": "Martillo de Thor"
+    },
+    {
+      "number": 22,
+      "content": "Valquiria"
+    },
+    {
+      "number": 23,
+      "content": "Valhalla"
+    },
+    {
+      "number": 24,
+      "content": "Ragnarök"
+    },
+    {
+      "number": 25,
+      "content": "Serpiente marina"
+    },
+    {
+      "number": 26,
+      "content": "Kraken"
+    },
+    {
+      "number": 27,
+      "content": "Trol"
+    },
+    {
+      "number": 28,
+      "content": "Runas"
+    },
+    {
+      "number": 29,
+      "content": "Thor"
+    },
+    {
+      "number": 30,
+      "content": "Loki"
+    },
+    {
+      "number": 31,
+      "content": "Asgard"
+    },
+    {
+      "number": 32,
+      "content": "Cuervo"
+    },
+    {
+      "number": 33,
+      "content": "Gigante de hielo"
+    },
+    {
+      "number": 34,
+      "content": "Enano"
+    },
+    {
+      "number": 35,
+      "content": "Elfo"
+    },
+    {
+      "number": 36,
+      "content": "Dragón"
+    },
+    {
+      "number": 37,
+      "content": "Ragnar Lodbrok"
+    },
+    {
+      "number": 38,
+      "content": "Lagertha"
+    },
+    {
+      "number": 39,
+      "content": "Erik el Rojo"
+    },
+    {
+      "number": 40,
+      "content": "Floki"
+    },
+    {
+      "number": 41,
+      "content": "Vicky el Vikingo"
+    },
+    {
+      "number": 42,
+      "content": "Noruega"
+    },
+    {
+      "number": 43,
+      "content": "Suecia"
+    },
+    {
+      "number": 44,
+      "content": "Dinamarca"
+    },
+    {
+      "number": 45,
+      "content": "Islandia"
+    },
+    {
+      "number": 46,
+      "content": "Groenlandia"
+    },
+    {
+      "number": 47,
+      "content": "Inglaterra"
+    },
+    {
+      "number": 48,
+      "content": "Mar del Norte"
+    },
+    {
+      "number": 49,
+      "content": "Aurora boreal"
+    },
+    {
+      "number": 50,
+      "content": "Iceberg"
+    },
+    {
+      "number": 51,
+      "content": "Montaña nevada"
+    },
+    {
+      "number": 52,
+      "content": "Bosque"
+    },
+    {
+      "number": 53,
+      "content": "Espada"
+    },
+    {
+      "number": 54,
+      "content": "Lanza"
+    },
+    {
+      "number": 55,
+      "content": "Arco y flechas"
+    },
+    {
+      "number": 56,
+      "content": "Cota de malla"
+    },
+    {
+      "number": 57,
+      "content": "Yelmo"
+    },
+    {
+      "number": 58,
+      "content": "Capa de pieles"
+    },
+    {
+      "number": 59,
+      "content": "Amuleto"
+    },
+    {
+      "number": 60,
+      "content": "Collar de colmillos"
+    },
+    {
+      "number": 61,
+      "content": "Tatuaje"
+    },
+    {
+      "number": 62,
+      "content": "Trenzas"
+    },
+    {
+      "number": 63,
+      "content": "Botas de cuero"
+    },
+    {
+      "number": 64,
+      "content": "Guerrero"
+    },
+    {
+      "number": 65,
+      "content": "Herrero"
+    },
+    {
+      "number": 66,
+      "content": "Granjero"
+    },
+    {
+      "number": 67,
+      "content": "Mercader"
+    },
+    {
+      "number": 68,
+      "content": "Esclavo"
+    },
+    {
+      "number": 69,
+      "content": "Explorador"
+    },
+    {
+      "number": 70,
+      "content": "Pescador"
+    },
+    {
+      "number": 71,
+      "content": "Timón"
+    },
+    {
+      "number": 72,
+      "content": "Ancla"
+    },
+    {
+      "number": 73,
+      "content": "Remo"
+    },
+    {
+      "number": 74,
+      "content": "Tesoro enterrado"
+    },
+    {
+      "number": 75,
+      "content": "Funeral en barco"
+    },
+    {
+      "number": 76,
+      "content": "Duelo"
+    },
+    {
+      "number": 77,
+      "content": "Pulso"
+    },
+    {
+      "number": 78,
+      "content": "Lanzamiento de hacha"
+    },
+    {
+      "number": 79,
+      "content": "Trineo"
+    },
+    {
+      "number": 80,
+      "content": "Esquís"
+    },
+    {
+      "number": 81,
+      "content": "Oveja"
+    },
+    {
+      "number": 82,
+      "content": "Cabra"
+    },
+    {
+      "number": 83,
+      "content": "Lobo"
+    },
+    {
+      "number": 84,
+      "content": "Oso polar"
+    },
+    {
+      "number": 85,
+      "content": "Ballena"
+    },
+    {
+      "number": 86,
+      "content": "Jabalí"
+    },
+    {
+      "number": 87,
+      "content": "Salmón"
+    }
+  ]
+}

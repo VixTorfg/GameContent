@@ -1,0 +1,506 @@
+{
+  "id": "reggaeton",
+  "name": "Reguetón",
+  "version": 1,
+  "theme": "Fiesta",
+  "subtheme": "Reguetón",
+  "description": "De Gasolina a Gata Only: perreo de la vieja escuela y éxitos de ahora para tararear hasta que tu equipo acierte el temazo.",
+  "language": "es",
+  "cardCount": 122,
+  "aesthetics": {
+    "colorPrimary": "#4A148C",
+    "colorSecondary": "#FFC107",
+    "colorText": "#FFFFFF",
+    "emoji": "🔥"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Gasolina"
+    },
+    {
+      "number": 2,
+      "content": "Lo que pasó, pasó"
+    },
+    {
+      "number": 3,
+      "content": "Rompe"
+    },
+    {
+      "number": 4,
+      "content": "Ella me levantó"
+    },
+    {
+      "number": 5,
+      "content": "Dale don dale"
+    },
+    {
+      "number": 6,
+      "content": "Dile"
+    },
+    {
+      "number": 7,
+      "content": "Pobre diabla"
+    },
+    {
+      "number": 8,
+      "content": "Salió el sol"
+    },
+    {
+      "number": 9,
+      "content": "Danza Kuduro"
+    },
+    {
+      "number": 10,
+      "content": "Virtual Diva"
+    },
+    {
+      "number": 11,
+      "content": "Rakata"
+    },
+    {
+      "number": 12,
+      "content": "Llamé pa' verte"
+    },
+    {
+      "number": 13,
+      "content": "Noche de sexo"
+    },
+    {
+      "number": 14,
+      "content": "Pam pam"
+    },
+    {
+      "number": 15,
+      "content": "Sexy movimiento"
+    },
+    {
+      "number": 16,
+      "content": "Abusadora"
+    },
+    {
+      "number": 17,
+      "content": "Mayor que yo"
+    },
+    {
+      "number": 18,
+      "content": "Oye mi canto"
+    },
+    {
+      "number": 19,
+      "content": "Reggaetón latino"
+    },
+    {
+      "number": 20,
+      "content": "Atrévete-te-te"
+    },
+    {
+      "number": 21,
+      "content": "Baila morena"
+    },
+    {
+      "number": 22,
+      "content": "Yo voy"
+    },
+    {
+      "number": 23,
+      "content": "Ven báilalo"
+    },
+    {
+      "number": 24,
+      "content": "Quiero bailar"
+    },
+    {
+      "number": 25,
+      "content": "Papi chulo"
+    },
+    {
+      "number": 26,
+      "content": "Pa' que retozen"
+    },
+    {
+      "number": 27,
+      "content": "Impacto"
+    },
+    {
+      "number": 28,
+      "content": "Pose"
+    },
+    {
+      "number": 29,
+      "content": "Llamado de emergencia"
+    },
+    {
+      "number": 30,
+      "content": "Limbo"
+    },
+    {
+      "number": 31,
+      "content": "Lovumba"
+    },
+    {
+      "number": 32,
+      "content": "Estoy enamorado"
+    },
+    {
+      "number": 33,
+      "content": "Te siento"
+    },
+    {
+      "number": 34,
+      "content": "Gracias a ti"
+    },
+    {
+      "number": 35,
+      "content": "Down"
+    },
+    {
+      "number": 36,
+      "content": "Ella y yo"
+    },
+    {
+      "number": 37,
+      "content": "Chulin culin chunfly"
+    },
+    {
+      "number": 38,
+      "content": "Noche de entierro"
+    },
+    {
+      "number": 39,
+      "content": "El tiburón"
+    },
+    {
+      "number": 40,
+      "content": "5 letras"
+    },
+    {
+      "number": 41,
+      "content": "Zun da da"
+    },
+    {
+      "number": 42,
+      "content": "Travesuras"
+    },
+    {
+      "number": 43,
+      "content": "El perdón"
+    },
+    {
+      "number": 44,
+      "content": "Hasta el amanecer"
+    },
+    {
+      "number": 45,
+      "content": "El amante"
+    },
+    {
+      "number": 46,
+      "content": "Ginza"
+    },
+    {
+      "number": 47,
+      "content": "Ay vamos"
+    },
+    {
+      "number": 48,
+      "content": "6 AM"
+    },
+    {
+      "number": 49,
+      "content": "Safari"
+    },
+    {
+      "number": 50,
+      "content": "Bobo"
+    },
+    {
+      "number": 51,
+      "content": "Mi gente"
+    },
+    {
+      "number": 52,
+      "content": "Reggaetón"
+    },
+    {
+      "number": 53,
+      "content": "Borró cassette"
+    },
+    {
+      "number": 54,
+      "content": "Sin contrato"
+    },
+    {
+      "number": 55,
+      "content": "El perdedor"
+    },
+    {
+      "number": 56,
+      "content": "Chantaje"
+    },
+    {
+      "number": 57,
+      "content": "Felices los 4"
+    },
+    {
+      "number": 58,
+      "content": "Corazón"
+    },
+    {
+      "number": 59,
+      "content": "Hawái"
+    },
+    {
+      "number": 60,
+      "content": "Despacito"
+    },
+    {
+      "number": 61,
+      "content": "Échame la culpa"
+    },
+    {
+      "number": 62,
+      "content": "Súbeme la radio"
+    },
+    {
+      "number": 63,
+      "content": "Bailando"
+    },
+    {
+      "number": 64,
+      "content": "Reggaetón lento"
+    },
+    {
+      "number": 65,
+      "content": "Shaky Shaky"
+    },
+    {
+      "number": 66,
+      "content": "Dura"
+    },
+    {
+      "number": 67,
+      "content": "Con calma"
+    },
+    {
+      "number": 68,
+      "content": "Vaina loca"
+    },
+    {
+      "number": 69,
+      "content": "Taki Taki"
+    },
+    {
+      "number": 70,
+      "content": "Se preparó"
+    },
+    {
+      "number": 71,
+      "content": "Dile que tú me quieres"
+    },
+    {
+      "number": 72,
+      "content": "Síguelo bailando"
+    },
+    {
+      "number": 73,
+      "content": "Escápate conmigo"
+    },
+    {
+      "number": 74,
+      "content": "Te boté"
+    },
+    {
+      "number": 75,
+      "content": "Sensualidad"
+    },
+    {
+      "number": 76,
+      "content": "Criminal"
+    },
+    {
+      "number": 77,
+      "content": "Mía"
+    },
+    {
+      "number": 78,
+      "content": "Loco contigo"
+    },
+    {
+      "number": 79,
+      "content": "No me conoce"
+    },
+    {
+      "number": 80,
+      "content": "Ella quiere beber"
+    },
+    {
+      "number": 81,
+      "content": "Otro trago"
+    },
+    {
+      "number": 82,
+      "content": "China"
+    },
+    {
+      "number": 83,
+      "content": "Tusa"
+    },
+    {
+      "number": 84,
+      "content": "Secreto"
+    },
+    {
+      "number": 85,
+      "content": "Mi cama"
+    },
+    {
+      "number": 86,
+      "content": "Con altura"
+    },
+    {
+      "number": 87,
+      "content": "Callaíta"
+    },
+    {
+      "number": 88,
+      "content": "11 PM"
+    },
+    {
+      "number": 89,
+      "content": "Soltera"
+    },
+    {
+      "number": 90,
+      "content": "La canción"
+    },
+    {
+      "number": 91,
+      "content": "Yo perreo sola"
+    },
+    {
+      "number": 92,
+      "content": "Safaera"
+    },
+    {
+      "number": 93,
+      "content": "Dákiti"
+    },
+    {
+      "number": 94,
+      "content": "Caramelo"
+    },
+    {
+      "number": 95,
+      "content": "Relación"
+    },
+    {
+      "number": 96,
+      "content": "Jeans"
+    },
+    {
+      "number": 97,
+      "content": "Bichota"
+    },
+    {
+      "number": 98,
+      "content": "Provenza"
+    },
+    {
+      "number": 99,
+      "content": "TQG"
+    },
+    {
+      "number": 100,
+      "content": "Mamiii"
+    },
+    {
+      "number": 101,
+      "content": "Yonaguni"
+    },
+    {
+      "number": 102,
+      "content": "Saoko"
+    },
+    {
+      "number": 103,
+      "content": "Mon Amour"
+    },
+    {
+      "number": 104,
+      "content": "Tiroteo"
+    },
+    {
+      "number": 105,
+      "content": "Pareja del año"
+    },
+    {
+      "number": 106,
+      "content": "Tití me preguntó"
+    },
+    {
+      "number": 107,
+      "content": "Me porto bonito"
+    },
+    {
+      "number": 108,
+      "content": "Ojitos lindos"
+    },
+    {
+      "number": 109,
+      "content": "Moscow Mule"
+    },
+    {
+      "number": 110,
+      "content": "Efecto"
+    },
+    {
+      "number": 111,
+      "content": "Hey Mor"
+    },
+    {
+      "number": 112,
+      "content": "Punto G"
+    },
+    {
+      "number": 113,
+      "content": "Playa del Inglés"
+    },
+    {
+      "number": 114,
+      "content": "Columbia"
+    },
+    {
+      "number": 115,
+      "content": "Feliz cumpleaños Ferxxo"
+    },
+    {
+      "number": 116,
+      "content": "Normal"
+    },
+    {
+      "number": 117,
+      "content": "Luna"
+    },
+    {
+      "number": 118,
+      "content": "Classy 101"
+    },
+    {
+      "number": 119,
+      "content": "Lala"
+    },
+    {
+      "number": 120,
+      "content": "Perro negro"
+    },
+    {
+      "number": 121,
+      "content": "Gata Only"
+    },
+    {
+      "number": 122,
+      "content": "DtMF"
+    }
+  ]
+}

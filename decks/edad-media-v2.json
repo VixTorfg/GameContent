@@ -1,0 +1,438 @@
+{
+  "id": "edad-media",
+  "name": "Edad Media",
+  "version": 2,
+  "theme": "Historia",
+  "subtheme": "Edad Media",
+  "description": "Castillos, caballeros y cruzadas: mil años de espadas, monjes y pestes para describir, susurrar en una palabra y acabar haciendo mímica con armadura.",
+  "language": "es",
+  "cardCount": 105,
+  "aesthetics": {
+    "colorPrimary": "#6B1F2E",
+    "colorSecondary": "#C9A227",
+    "colorText": "#F7E8C8",
+    "emoji": "🏰"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Caballero"
+    },
+    {
+      "number": 2,
+      "content": "Castillo"
+    },
+    {
+      "number": 3,
+      "content": "Armadura"
+    },
+    {
+      "number": 4,
+      "content": "Yelmo"
+    },
+    {
+      "number": 5,
+      "content": "Cota de malla"
+    },
+    {
+      "number": 6,
+      "content": "Espada"
+    },
+    {
+      "number": 7,
+      "content": "Escudo"
+    },
+    {
+      "number": 8,
+      "content": "Lanza"
+    },
+    {
+      "number": 9,
+      "content": "Ballesta"
+    },
+    {
+      "number": 10,
+      "content": "Catapulta"
+    },
+    {
+      "number": 11,
+      "content": "Ariete"
+    },
+    {
+      "number": 12,
+      "content": "Antorcha"
+    },
+    {
+      "number": 13,
+      "content": "Torre del homenaje"
+    },
+    {
+      "number": 14,
+      "content": "Puente levadizo"
+    },
+    {
+      "number": 15,
+      "content": "Foso"
+    },
+    {
+      "number": 16,
+      "content": "Muralla"
+    },
+    {
+      "number": 17,
+      "content": "Mazmorra"
+    },
+    {
+      "number": 18,
+      "content": "Catedral gótica"
+    },
+    {
+      "number": 19,
+      "content": "Monasterio"
+    },
+    {
+      "number": 20,
+      "content": "Vitral"
+    },
+    {
+      "number": 21,
+      "content": "Gárgola"
+    },
+    {
+      "number": 22,
+      "content": "Trono"
+    },
+    {
+      "number": 23,
+      "content": "Corona"
+    },
+    {
+      "number": 24,
+      "content": "Pergamino"
+    },
+    {
+      "number": 25,
+      "content": "Molino de viento"
+    },
+    {
+      "number": 26,
+      "content": "Dragón"
+    },
+    {
+      "number": 27,
+      "content": "Señor feudal"
+    },
+    {
+      "number": 28,
+      "content": "Siervo"
+    },
+    {
+      "number": 29,
+      "content": "Monje"
+    },
+    {
+      "number": 30,
+      "content": "Juglar"
+    },
+    {
+      "number": 31,
+      "content": "Bufón de la corte"
+    },
+    {
+      "number": 32,
+      "content": "Herrero"
+    },
+    {
+      "number": 33,
+      "content": "Verdugo"
+    },
+    {
+      "number": 34,
+      "content": "Alquimista"
+    },
+    {
+      "number": 35,
+      "content": "Cruzadas"
+    },
+    {
+      "number": 36,
+      "content": "Templario"
+    },
+    {
+      "number": 37,
+      "content": "Peste negra"
+    },
+    {
+      "number": 38,
+      "content": "Inquisición"
+    },
+    {
+      "number": 39,
+      "content": "Rey"
+    },
+    {
+      "number": 40,
+      "content": "Reina"
+    },
+    {
+      "number": 41,
+      "content": "Princesa"
+    },
+    {
+      "number": 42,
+      "content": "Príncipe"
+    },
+    {
+      "number": 43,
+      "content": "Escudero"
+    },
+    {
+      "number": 44,
+      "content": "Noble"
+    },
+    {
+      "number": 45,
+      "content": "Campesino"
+    },
+    {
+      "number": 46,
+      "content": "Mercader"
+    },
+    {
+      "number": 47,
+      "content": "Obispo"
+    },
+    {
+      "number": 48,
+      "content": "Papa"
+    },
+    {
+      "number": 49,
+      "content": "Monja"
+    },
+    {
+      "number": 50,
+      "content": "Fraile"
+    },
+    {
+      "number": 51,
+      "content": "Trovador"
+    },
+    {
+      "number": 52,
+      "content": "Arquero"
+    },
+    {
+      "number": 53,
+      "content": "Carcelero"
+    },
+    {
+      "number": 54,
+      "content": "Pregonero"
+    },
+    {
+      "number": 55,
+      "content": "Curandera"
+    },
+    {
+      "number": 56,
+      "content": "Bruja"
+    },
+    {
+      "number": 57,
+      "content": "Mendigo"
+    },
+    {
+      "number": 58,
+      "content": "El Cid"
+    },
+    {
+      "number": 59,
+      "content": "Juana de Arco"
+    },
+    {
+      "number": 60,
+      "content": "Carlomagno"
+    },
+    {
+      "number": 61,
+      "content": "Rey Arturo"
+    },
+    {
+      "number": 62,
+      "content": "Merlín"
+    },
+    {
+      "number": 63,
+      "content": "Robin Hood"
+    },
+    {
+      "number": 64,
+      "content": "Ricardo Corazón de León"
+    },
+    {
+      "number": 65,
+      "content": "Marco Polo"
+    },
+    {
+      "number": 66,
+      "content": "Gengis Kan"
+    },
+    {
+      "number": 67,
+      "content": "Alfonso X el Sabio"
+    },
+    {
+      "number": 68,
+      "content": "Isabel la Católica"
+    },
+    {
+      "number": 69,
+      "content": "Don Pelayo"
+    },
+    {
+      "number": 70,
+      "content": "Reconquista"
+    },
+    {
+      "number": 71,
+      "content": "Al-Ándalus"
+    },
+    {
+      "number": 72,
+      "content": "Alhambra"
+    },
+    {
+      "number": 73,
+      "content": "Mezquita de Córdoba"
+    },
+    {
+      "number": 74,
+      "content": "Camino de Santiago"
+    },
+    {
+      "number": 75,
+      "content": "Peregrino"
+    },
+    {
+      "number": 76,
+      "content": "Vikingos"
+    },
+    {
+      "number": 77,
+      "content": "Guerra de los Cien Años"
+    },
+    {
+      "number": 78,
+      "content": "Santo Grial"
+    },
+    {
+      "number": 79,
+      "content": "Mesa Redonda"
+    },
+    {
+      "number": 80,
+      "content": "Excalibur"
+    },
+    {
+      "number": 81,
+      "content": "Torneo"
+    },
+    {
+      "number": 82,
+      "content": "Duelo"
+    },
+    {
+      "number": 83,
+      "content": "Asedio"
+    },
+    {
+      "number": 84,
+      "content": "Aceite hirviendo"
+    },
+    {
+      "number": 85,
+      "content": "Almena"
+    },
+    {
+      "number": 86,
+      "content": "Escudo de armas"
+    },
+    {
+      "number": 87,
+      "content": "Maza"
+    },
+    {
+      "number": 88,
+      "content": "Hacha de guerra"
+    },
+    {
+      "number": 89,
+      "content": "Caballo de guerra"
+    },
+    {
+      "number": 90,
+      "content": "Cepo"
+    },
+    {
+      "number": 91,
+      "content": "Potro de tortura"
+    },
+    {
+      "number": 92,
+      "content": "Hoguera"
+    },
+    {
+      "number": 93,
+      "content": "Cadenas"
+    },
+    {
+      "number": 94,
+      "content": "Posada"
+    },
+    {
+      "number": 95,
+      "content": "Mercado medieval"
+    },
+    {
+      "number": 96,
+      "content": "Taberna"
+    },
+    {
+      "number": 97,
+      "content": "Banquete"
+    },
+    {
+      "number": 98,
+      "content": "Copa de vino"
+    },
+    {
+      "number": 99,
+      "content": "Jarra"
+    },
+    {
+      "number": 100,
+      "content": "Laúd"
+    },
+    {
+      "number": 101,
+      "content": "Reloj de arena"
+    },
+    {
+      "number": 102,
+      "content": "Pluma y tintero"
+    },
+    {
+      "number": 103,
+      "content": "Sello de lacre"
+    },
+    {
+      "number": 104,
+      "content": "Arado"
+    },
+    {
+      "number": 105,
+      "content": "Carreta"
+    }
+  ]
+}

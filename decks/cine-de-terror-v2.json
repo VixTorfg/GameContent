@@ -1,0 +1,414 @@
+{
+  "id": "cine-de-terror",
+  "name": "Cine de terror",
+  "version": 2,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Cine de terror",
+  "description": "Apaga la luz y baja la voz: títulos míticos, criaturas y objetos malditos para hacer temblar a tu equipo antes de que acabe el tiempo.",
+  "language": "es",
+  "cardCount": 99,
+  "aesthetics": {
+    "colorPrimary": "#14060B",
+    "colorSecondary": "#8E1220",
+    "colorText": "#F3E4E7",
+    "emoji": "🔪"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Nosferatu"
+    },
+    {
+      "number": 2,
+      "content": "La semilla del diablo"
+    },
+    {
+      "number": 3,
+      "content": "La matanza de Texas"
+    },
+    {
+      "number": 4,
+      "content": "Carrie"
+    },
+    {
+      "number": 5,
+      "content": "Poltergeist"
+    },
+    {
+      "number": 6,
+      "content": "La mosca"
+    },
+    {
+      "number": 7,
+      "content": "Misery"
+    },
+    {
+      "number": 8,
+      "content": "El sexto sentido"
+    },
+    {
+      "number": 9,
+      "content": "Los otros"
+    },
+    {
+      "number": 10,
+      "content": "El orfanato"
+    },
+    {
+      "number": 11,
+      "content": "REC"
+    },
+    {
+      "number": 12,
+      "content": "El aro"
+    },
+    {
+      "number": 13,
+      "content": "Annabelle"
+    },
+    {
+      "number": 14,
+      "content": "Vampiro"
+    },
+    {
+      "number": 15,
+      "content": "Hombre lobo"
+    },
+    {
+      "number": 16,
+      "content": "Zombi"
+    },
+    {
+      "number": 17,
+      "content": "Fantasma"
+    },
+    {
+      "number": 18,
+      "content": "Bruja"
+    },
+    {
+      "number": 19,
+      "content": "Payaso asesino"
+    },
+    {
+      "number": 20,
+      "content": "Muñeca diabólica"
+    },
+    {
+      "number": 21,
+      "content": "Casa encantada"
+    },
+    {
+      "number": 22,
+      "content": "Lápida"
+    },
+    {
+      "number": 23,
+      "content": "Ataúd"
+    },
+    {
+      "number": 24,
+      "content": "Cripta"
+    },
+    {
+      "number": 25,
+      "content": "Manicomio"
+    },
+    {
+      "number": 26,
+      "content": "Motosierra"
+    },
+    {
+      "number": 27,
+      "content": "Exorcismo"
+    },
+    {
+      "number": 28,
+      "content": "Tablero de ouija"
+    },
+    {
+      "number": 29,
+      "content": "El exorcista"
+    },
+    {
+      "number": 30,
+      "content": "Psicosis"
+    },
+    {
+      "number": 31,
+      "content": "El resplandor"
+    },
+    {
+      "number": 32,
+      "content": "Tiburón"
+    },
+    {
+      "number": 33,
+      "content": "Alien"
+    },
+    {
+      "number": 34,
+      "content": "Los pájaros"
+    },
+    {
+      "number": 35,
+      "content": "Halloween"
+    },
+    {
+      "number": 36,
+      "content": "Viernes 13"
+    },
+    {
+      "number": 37,
+      "content": "Pesadilla en Elm Street"
+    },
+    {
+      "number": 38,
+      "content": "Scream"
+    },
+    {
+      "number": 39,
+      "content": "Saw"
+    },
+    {
+      "number": 40,
+      "content": "El conjuro"
+    },
+    {
+      "number": 41,
+      "content": "La monja"
+    },
+    {
+      "number": 42,
+      "content": "It"
+    },
+    {
+      "number": 43,
+      "content": "Chucky"
+    },
+    {
+      "number": 44,
+      "content": "La profecía"
+    },
+    {
+      "number": 45,
+      "content": "Drácula"
+    },
+    {
+      "number": 46,
+      "content": "Frankenstein"
+    },
+    {
+      "number": 47,
+      "content": "La momia"
+    },
+    {
+      "number": 48,
+      "content": "El proyecto de la bruja de Blair"
+    },
+    {
+      "number": 49,
+      "content": "Paranormal Activity"
+    },
+    {
+      "number": 50,
+      "content": "Destino final"
+    },
+    {
+      "number": 51,
+      "content": "Sé lo que hicisteis el último verano"
+    },
+    {
+      "number": 52,
+      "content": "Resident Evil"
+    },
+    {
+      "number": 53,
+      "content": "Soy leyenda"
+    },
+    {
+      "number": 54,
+      "content": "M3GAN"
+    },
+    {
+      "number": 55,
+      "content": "El día de la bestia"
+    },
+    {
+      "number": 56,
+      "content": "Monstruo"
+    },
+    {
+      "number": 57,
+      "content": "Demonio"
+    },
+    {
+      "number": 58,
+      "content": "Poseído"
+    },
+    {
+      "number": 59,
+      "content": "Esqueleto"
+    },
+    {
+      "number": 60,
+      "content": "Asesino en serie"
+    },
+    {
+      "number": 61,
+      "content": "Científico loco"
+    },
+    {
+      "number": 62,
+      "content": "Hombre del saco"
+    },
+    {
+      "number": 63,
+      "content": "Cementerio"
+    },
+    {
+      "number": 64,
+      "content": "Sótano"
+    },
+    {
+      "number": 65,
+      "content": "Desván"
+    },
+    {
+      "number": 66,
+      "content": "Bosque oscuro"
+    },
+    {
+      "number": 67,
+      "content": "Cabaña en el bosque"
+    },
+    {
+      "number": 68,
+      "content": "Hotel embrujado"
+    },
+    {
+      "number": 69,
+      "content": "Castillo siniestro"
+    },
+    {
+      "number": 70,
+      "content": "Pasadizo secreto"
+    },
+    {
+      "number": 71,
+      "content": "Espejo maldito"
+    },
+    {
+      "number": 72,
+      "content": "Muñeco vudú"
+    },
+    {
+      "number": 73,
+      "content": "Libro de hechizos"
+    },
+    {
+      "number": 74,
+      "content": "Caja de música"
+    },
+    {
+      "number": 75,
+      "content": "Mecedora que se mueve sola"
+    },
+    {
+      "number": 76,
+      "content": "Puerta que chirría"
+    },
+    {
+      "number": 77,
+      "content": "Pasos en la escalera"
+    },
+    {
+      "number": 78,
+      "content": "Llamada anónima"
+    },
+    {
+      "number": 79,
+      "content": "Grito"
+    },
+    {
+      "number": 80,
+      "content": "Pesadilla"
+    },
+    {
+      "number": 81,
+      "content": "Sangre"
+    },
+    {
+      "number": 82,
+      "content": "Colmillos"
+    },
+    {
+      "number": 83,
+      "content": "Estaca"
+    },
+    {
+      "number": 84,
+      "content": "Crucifijo"
+    },
+    {
+      "number": 85,
+      "content": "Agua bendita"
+    },
+    {
+      "number": 86,
+      "content": "Ristra de ajos"
+    },
+    {
+      "number": 87,
+      "content": "Bala de plata"
+    },
+    {
+      "number": 88,
+      "content": "Luna llena"
+    },
+    {
+      "number": 89,
+      "content": "Telaraña"
+    },
+    {
+      "number": 90,
+      "content": "Murciélago"
+    },
+    {
+      "number": 91,
+      "content": "Cuervo"
+    },
+    {
+      "number": 92,
+      "content": "Gato negro"
+    },
+    {
+      "number": 93,
+      "content": "Calabaza de Halloween"
+    },
+    {
+      "number": 94,
+      "content": "Máscara de hockey"
+    },
+    {
+      "number": 95,
+      "content": "Cuchillo"
+    },
+    {
+      "number": 96,
+      "content": "Hacha"
+    },
+    {
+      "number": 97,
+      "content": "Guante con cuchillas"
+    },
+    {
+      "number": 98,
+      "content": "Vela apagada"
+    },
+    {
+      "number": 99,
+      "content": "Susto"
+    }
+  ]
+}

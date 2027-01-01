@@ -1,0 +1,398 @@
+{
+  "id": "esports-y-videojuegos-competitivos",
+  "name": "eSports y videojuegos competitivos",
+  "version": 2,
+  "theme": "Deportes",
+  "subtheme": "eSports y videojuegos competitivos",
+  "description": "Mando en mano, auriculares puestos y el estadio rugiendo: describe, resume y mímica el mundo de los eSports sin quedarte en lag.",
+  "language": "es",
+  "cardCount": 95,
+  "aesthetics": {
+    "colorPrimary": "#2B1B5A",
+    "colorSecondary": "#00E0C6",
+    "colorText": "#FFFFFF",
+    "emoji": "🎮"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Counter-Strike"
+    },
+    {
+      "number": 2,
+      "content": "Valorant"
+    },
+    {
+      "number": 3,
+      "content": "Overwatch"
+    },
+    {
+      "number": 4,
+      "content": "Rocket League"
+    },
+    {
+      "number": 5,
+      "content": "Clash Royale"
+    },
+    {
+      "number": 6,
+      "content": "Apex Legends"
+    },
+    {
+      "number": 7,
+      "content": "Super Smash Bros"
+    },
+    {
+      "number": 8,
+      "content": "Tekken"
+    },
+    {
+      "number": 9,
+      "content": "PUBG"
+    },
+    {
+      "number": 10,
+      "content": "Brawl Stars"
+    },
+    {
+      "number": 11,
+      "content": "FIFA"
+    },
+    {
+      "number": 12,
+      "content": "Faker"
+    },
+    {
+      "number": 13,
+      "content": "G2 Esports"
+    },
+    {
+      "number": 14,
+      "content": "Jugador profesional"
+    },
+    {
+      "number": 15,
+      "content": "Coach"
+    },
+    {
+      "number": 16,
+      "content": "LAN party"
+    },
+    {
+      "number": 17,
+      "content": "Torneo mundial"
+    },
+    {
+      "number": 18,
+      "content": "Final en estadio"
+    },
+    {
+      "number": 19,
+      "content": "Premio"
+    },
+    {
+      "number": 20,
+      "content": "Patrocinador"
+    },
+    {
+      "number": 21,
+      "content": "Fichaje"
+    },
+    {
+      "number": 22,
+      "content": "Trofeo"
+    },
+    {
+      "number": 23,
+      "content": "Mando"
+    },
+    {
+      "number": 24,
+      "content": "Teclado mecánico"
+    },
+    {
+      "number": 25,
+      "content": "Ratón gamer"
+    },
+    {
+      "number": 26,
+      "content": "Alfombrilla"
+    },
+    {
+      "number": 27,
+      "content": "Auriculares con micrófono"
+    },
+    {
+      "number": 28,
+      "content": "Silla gamer"
+    },
+    {
+      "number": 29,
+      "content": "Monitor"
+    },
+    {
+      "number": 30,
+      "content": "Ordenador gamer"
+    },
+    {
+      "number": 31,
+      "content": "Luces RGB"
+    },
+    {
+      "number": 32,
+      "content": "Joystick"
+    },
+    {
+      "number": 33,
+      "content": "League of Legends"
+    },
+    {
+      "number": 34,
+      "content": "Fortnite"
+    },
+    {
+      "number": 35,
+      "content": "Call of Duty"
+    },
+    {
+      "number": 36,
+      "content": "Warzone"
+    },
+    {
+      "number": 37,
+      "content": "Street Fighter"
+    },
+    {
+      "number": 38,
+      "content": "Mortal Kombat"
+    },
+    {
+      "number": 39,
+      "content": "Pokémon"
+    },
+    {
+      "number": 40,
+      "content": "Age of Empires"
+    },
+    {
+      "number": 41,
+      "content": "World of Warcraft"
+    },
+    {
+      "number": 42,
+      "content": "Mario Kart"
+    },
+    {
+      "number": 43,
+      "content": "NBA 2K"
+    },
+    {
+      "number": 44,
+      "content": "Free Fire"
+    },
+    {
+      "number": 45,
+      "content": "Tetris"
+    },
+    {
+      "number": 46,
+      "content": "Heretics"
+    },
+    {
+      "number": 47,
+      "content": "KOI"
+    },
+    {
+      "number": 48,
+      "content": "TheGrefg"
+    },
+    {
+      "number": 49,
+      "content": "Ibai"
+    },
+    {
+      "number": 50,
+      "content": "Ranked"
+    },
+    {
+      "number": 51,
+      "content": "Subir de rango"
+    },
+    {
+      "number": 52,
+      "content": "Headshot"
+    },
+    {
+      "number": 53,
+      "content": "Kill"
+    },
+    {
+      "number": 54,
+      "content": "Asistencia"
+    },
+    {
+      "number": 55,
+      "content": "Remontada"
+    },
+    {
+      "number": 56,
+      "content": "Ace"
+    },
+    {
+      "number": 57,
+      "content": "Clutch"
+    },
+    {
+      "number": 58,
+      "content": "Rush"
+    },
+    {
+      "number": 59,
+      "content": "Camper"
+    },
+    {
+      "number": 60,
+      "content": "Francotirador"
+    },
+    {
+      "number": 61,
+      "content": "Granada"
+    },
+    {
+      "number": 62,
+      "content": "Bomba plantada"
+    },
+    {
+      "number": 63,
+      "content": "Chaleco antibalas"
+    },
+    {
+      "number": 64,
+      "content": "Torreta"
+    },
+    {
+      "number": 65,
+      "content": "Jungla"
+    },
+    {
+      "number": 66,
+      "content": "Soporte"
+    },
+    {
+      "number": 67,
+      "content": "Tanque"
+    },
+    {
+      "number": 68,
+      "content": "Sanador"
+    },
+    {
+      "number": 69,
+      "content": "Skin"
+    },
+    {
+      "number": 70,
+      "content": "Pase de batalla"
+    },
+    {
+      "number": 71,
+      "content": "Pavos"
+    },
+    {
+      "number": 72,
+      "content": "Construir muros"
+    },
+    {
+      "number": 73,
+      "content": "La tormenta"
+    },
+    {
+      "number": 74,
+      "content": "Autobús de batalla"
+    },
+    {
+      "number": 75,
+      "content": "Combo"
+    },
+    {
+      "number": 76,
+      "content": "Noob"
+    },
+    {
+      "number": 77,
+      "content": "Pro player"
+    },
+    {
+      "number": 78,
+      "content": "Tryhard"
+    },
+    {
+      "number": 79,
+      "content": "GG"
+    },
+    {
+      "number": 80,
+      "content": "Rage quit"
+    },
+    {
+      "number": 81,
+      "content": "AFK"
+    },
+    {
+      "number": 82,
+      "content": "Lag"
+    },
+    {
+      "number": 83,
+      "content": "Ping"
+    },
+    {
+      "number": 84,
+      "content": "FPS"
+    },
+    {
+      "number": 85,
+      "content": "Trampas"
+    },
+    {
+      "number": 86,
+      "content": "Hacker"
+    },
+    {
+      "number": 87,
+      "content": "Baneo"
+    },
+    {
+      "number": 88,
+      "content": "Chat de voz"
+    },
+    {
+      "number": 89,
+      "content": "Capitán del equipo"
+    },
+    {
+      "number": 90,
+      "content": "Fase de grupos"
+    },
+    {
+      "number": 91,
+      "content": "Directo"
+    },
+    {
+      "number": 92,
+      "content": "Bebida energética"
+    },
+    {
+      "number": 93,
+      "content": "Muñeca dolorida"
+    },
+    {
+      "number": 94,
+      "content": "Ojeras"
+    },
+    {
+      "number": 95,
+      "content": "Micrófono silenciado"
+    }
+  ]
+}

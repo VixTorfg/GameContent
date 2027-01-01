@@ -1,0 +1,398 @@
+{
+  "id": "moda-y-disenadores",
+  "name": "Moda y diseñadores",
+  "version": 2,
+  "theme": "Arte y música",
+  "subtheme": "Moda y diseñadores",
+  "description": "De la aguja a la pasarela: diseñadores legendarios, prendas icónicas y todo el glamour del mundo de la moda esperando que lo adivines.",
+  "language": "es",
+  "cardCount": 95,
+  "aesthetics": {
+    "colorPrimary": "#1F1B24",
+    "colorSecondary": "#D9A3B3",
+    "colorText": "#F7ECE1",
+    "emoji": "👗"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Coco Chanel"
+    },
+    {
+      "number": 2,
+      "content": "Dior"
+    },
+    {
+      "number": 3,
+      "content": "Yves Saint Laurent"
+    },
+    {
+      "number": 4,
+      "content": "Armani"
+    },
+    {
+      "number": 5,
+      "content": "Versace"
+    },
+    {
+      "number": 6,
+      "content": "Valentino"
+    },
+    {
+      "number": 7,
+      "content": "Karl Lagerfeld"
+    },
+    {
+      "number": 8,
+      "content": "Jean Paul Gaultier"
+    },
+    {
+      "number": 9,
+      "content": "Ralph Lauren"
+    },
+    {
+      "number": 10,
+      "content": "Calvin Klein"
+    },
+    {
+      "number": 11,
+      "content": "Balenciaga"
+    },
+    {
+      "number": 12,
+      "content": "Manolo Blahnik"
+    },
+    {
+      "number": 13,
+      "content": "Paco Rabanne"
+    },
+    {
+      "number": 14,
+      "content": "Carolina Herrera"
+    },
+    {
+      "number": 15,
+      "content": "Agatha Ruiz de la Prada"
+    },
+    {
+      "number": 16,
+      "content": "Louboutin"
+    },
+    {
+      "number": 17,
+      "content": "Louis Vuitton"
+    },
+    {
+      "number": 18,
+      "content": "Prada"
+    },
+    {
+      "number": 19,
+      "content": "Pasarela"
+    },
+    {
+      "number": 20,
+      "content": "Desfile de moda"
+    },
+    {
+      "number": 21,
+      "content": "Alta costura"
+    },
+    {
+      "number": 22,
+      "content": "Semana de la Moda"
+    },
+    {
+      "number": 23,
+      "content": "Met Gala"
+    },
+    {
+      "number": 24,
+      "content": "Vogue"
+    },
+    {
+      "number": 25,
+      "content": "Top model"
+    },
+    {
+      "number": 26,
+      "content": "Sastre"
+    },
+    {
+      "number": 27,
+      "content": "Modista"
+    },
+    {
+      "number": 28,
+      "content": "Estilista"
+    },
+    {
+      "number": 29,
+      "content": "Maniquí"
+    },
+    {
+      "number": 30,
+      "content": "Máquina de coser"
+    },
+    {
+      "number": 31,
+      "content": "Cinta métrica"
+    },
+    {
+      "number": 32,
+      "content": "Alfiler"
+    },
+    {
+      "number": 33,
+      "content": "Dedal"
+    },
+    {
+      "number": 34,
+      "content": "Patrón de costura"
+    },
+    {
+      "number": 35,
+      "content": "Percha"
+    },
+    {
+      "number": 36,
+      "content": "Vestido"
+    },
+    {
+      "number": 37,
+      "content": "Falda"
+    },
+    {
+      "number": 38,
+      "content": "Minifalda"
+    },
+    {
+      "number": 39,
+      "content": "Pantalón"
+    },
+    {
+      "number": 40,
+      "content": "Vaqueros"
+    },
+    {
+      "number": 41,
+      "content": "Camiseta"
+    },
+    {
+      "number": 42,
+      "content": "Jersey"
+    },
+    {
+      "number": 43,
+      "content": "Chaqueta"
+    },
+    {
+      "number": 44,
+      "content": "Abrigo"
+    },
+    {
+      "number": 45,
+      "content": "Traje"
+    },
+    {
+      "number": 46,
+      "content": "Esmoquin"
+    },
+    {
+      "number": 47,
+      "content": "Corbata"
+    },
+    {
+      "number": 48,
+      "content": "Pajarita"
+    },
+    {
+      "number": 49,
+      "content": "Bikini"
+    },
+    {
+      "number": 50,
+      "content": "Pijama"
+    },
+    {
+      "number": 51,
+      "content": "Chándal"
+    },
+    {
+      "number": 52,
+      "content": "Vestido de novia"
+    },
+    {
+      "number": 53,
+      "content": "Zapatos de tacón"
+    },
+    {
+      "number": 54,
+      "content": "Zapatillas"
+    },
+    {
+      "number": 55,
+      "content": "Botas"
+    },
+    {
+      "number": 56,
+      "content": "Chanclas"
+    },
+    {
+      "number": 57,
+      "content": "Calcetines"
+    },
+    {
+      "number": 58,
+      "content": "Guantes"
+    },
+    {
+      "number": 59,
+      "content": "Bufanda"
+    },
+    {
+      "number": 60,
+      "content": "Gorra"
+    },
+    {
+      "number": 61,
+      "content": "Sombrero"
+    },
+    {
+      "number": 62,
+      "content": "Boina"
+    },
+    {
+      "number": 63,
+      "content": "Cinturón"
+    },
+    {
+      "number": 64,
+      "content": "Bolso"
+    },
+    {
+      "number": 65,
+      "content": "Gafas de sol"
+    },
+    {
+      "number": 66,
+      "content": "Collar"
+    },
+    {
+      "number": 67,
+      "content": "Pendientes"
+    },
+    {
+      "number": 68,
+      "content": "Anillo"
+    },
+    {
+      "number": 69,
+      "content": "Tirantes"
+    },
+    {
+      "number": 70,
+      "content": "Corsé"
+    },
+    {
+      "number": 71,
+      "content": "Pintalabios"
+    },
+    {
+      "number": 72,
+      "content": "Maquillaje"
+    },
+    {
+      "number": 73,
+      "content": "Perfume"
+    },
+    {
+      "number": 74,
+      "content": "Peluquería"
+    },
+    {
+      "number": 75,
+      "content": "Probador"
+    },
+    {
+      "number": 76,
+      "content": "Espejo"
+    },
+    {
+      "number": 77,
+      "content": "Escaparate"
+    },
+    {
+      "number": 78,
+      "content": "Rebajas"
+    },
+    {
+      "number": 79,
+      "content": "Armario"
+    },
+    {
+      "number": 80,
+      "content": "Plancha"
+    },
+    {
+      "number": 81,
+      "content": "Tijeras"
+    },
+    {
+      "number": 82,
+      "content": "Aguja e hilo"
+    },
+    {
+      "number": 83,
+      "content": "Botón"
+    },
+    {
+      "number": 84,
+      "content": "Cremallera"
+    },
+    {
+      "number": 85,
+      "content": "Lentejuelas"
+    },
+    {
+      "number": 86,
+      "content": "Estampado de leopardo"
+    },
+    {
+      "number": 87,
+      "content": "Zara"
+    },
+    {
+      "number": 88,
+      "content": "Gucci"
+    },
+    {
+      "number": 89,
+      "content": "Amancio Ortega"
+    },
+    {
+      "number": 90,
+      "content": "Posar"
+    },
+    {
+      "number": 91,
+      "content": "Selfi en el espejo"
+    },
+    {
+      "number": 92,
+      "content": "Alfombra roja"
+    },
+    {
+      "number": 93,
+      "content": "Disfraz"
+    },
+    {
+      "number": 94,
+      "content": "Traje de flamenca"
+    },
+    {
+      "number": 95,
+      "content": "Kimono"
+    }
+  ]
+}

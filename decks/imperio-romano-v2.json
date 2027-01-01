@@ -1,0 +1,342 @@
+{
+  "id": "imperio-romano",
+  "name": "Imperio romano",
+  "version": 2,
+  "theme": "Historia",
+  "subtheme": "Imperio romano",
+  "description": "Cuadrigas a toda velocidad, gladiadores con red y tridente y un público rugiendo en las gradas: baja a la arena y haz que tu equipo lo adivine.",
+  "language": "es",
+  "cardCount": 81,
+  "aesthetics": {
+    "colorPrimary": "#8C1C13",
+    "colorSecondary": "#D4A437",
+    "colorText": "#FFF4E0",
+    "emoji": "🏟️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Gladiador"
+    },
+    {
+      "number": 2,
+      "content": "Carrera de cuadrigas"
+    },
+    {
+      "number": 3,
+      "content": "Cuadriga"
+    },
+    {
+      "number": 4,
+      "content": "Corona de laurel"
+    },
+    {
+      "number": 5,
+      "content": "Tridente"
+    },
+    {
+      "number": 6,
+      "content": "Red de gladiador"
+    },
+    {
+      "number": 7,
+      "content": "Casco de gladiador"
+    },
+    {
+      "number": 8,
+      "content": "Escudo romano"
+    },
+    {
+      "number": 9,
+      "content": "Daga"
+    },
+    {
+      "number": 10,
+      "content": "Pulgar hacia abajo"
+    },
+    {
+      "number": 11,
+      "content": "Pulgar hacia arriba"
+    },
+    {
+      "number": 12,
+      "content": "Ave, César"
+    },
+    {
+      "number": 13,
+      "content": "Pan y circo"
+    },
+    {
+      "number": 14,
+      "content": "Julio César"
+    },
+    {
+      "number": 15,
+      "content": "Augusto"
+    },
+    {
+      "number": 16,
+      "content": "Nerón"
+    },
+    {
+      "number": 17,
+      "content": "Calígula"
+    },
+    {
+      "number": 18,
+      "content": "Trajano"
+    },
+    {
+      "number": 19,
+      "content": "Adriano"
+    },
+    {
+      "number": 20,
+      "content": "Marco Aurelio"
+    },
+    {
+      "number": 21,
+      "content": "Constantino"
+    },
+    {
+      "number": 22,
+      "content": "Cicerón"
+    },
+    {
+      "number": 23,
+      "content": "Séneca"
+    },
+    {
+      "number": 24,
+      "content": "Marco Antonio"
+    },
+    {
+      "number": 25,
+      "content": "Cleopatra"
+    },
+    {
+      "number": 26,
+      "content": "Espartaco"
+    },
+    {
+      "number": 27,
+      "content": "Aníbal"
+    },
+    {
+      "number": 28,
+      "content": "Bruto"
+    },
+    {
+      "number": 29,
+      "content": "Atila"
+    },
+    {
+      "number": 30,
+      "content": "Rómulo y Remo"
+    },
+    {
+      "number": 31,
+      "content": "Loba Capitolina"
+    },
+    {
+      "number": 32,
+      "content": "Roma"
+    },
+    {
+      "number": 33,
+      "content": "Coliseo"
+    },
+    {
+      "number": 34,
+      "content": "Foro romano"
+    },
+    {
+      "number": 35,
+      "content": "Panteón"
+    },
+    {
+      "number": 36,
+      "content": "Senado"
+    },
+    {
+      "number": 37,
+      "content": "Acueducto"
+    },
+    {
+      "number": 38,
+      "content": "Calzada romana"
+    },
+    {
+      "number": 39,
+      "content": "Termas"
+    },
+    {
+      "number": 40,
+      "content": "Arco de triunfo"
+    },
+    {
+      "number": 41,
+      "content": "Teatro romano"
+    },
+    {
+      "number": 42,
+      "content": "Catacumbas"
+    },
+    {
+      "number": 43,
+      "content": "Pompeya"
+    },
+    {
+      "number": 44,
+      "content": "Vesubio"
+    },
+    {
+      "number": 45,
+      "content": "Cartago"
+    },
+    {
+      "number": 46,
+      "content": "Hispania"
+    },
+    {
+      "number": 47,
+      "content": "Mérida"
+    },
+    {
+      "number": 48,
+      "content": "Río Tíber"
+    },
+    {
+      "number": 49,
+      "content": "Emperador"
+    },
+    {
+      "number": 50,
+      "content": "Senador"
+    },
+    {
+      "number": 51,
+      "content": "Plebeyo"
+    },
+    {
+      "number": 52,
+      "content": "Esclavo"
+    },
+    {
+      "number": 53,
+      "content": "Legionario"
+    },
+    {
+      "number": 54,
+      "content": "Centurión"
+    },
+    {
+      "number": 55,
+      "content": "Legión"
+    },
+    {
+      "number": 56,
+      "content": "Formación tortuga"
+    },
+    {
+      "number": 57,
+      "content": "Catapulta"
+    },
+    {
+      "number": 58,
+      "content": "Elefantes de guerra"
+    },
+    {
+      "number": 59,
+      "content": "Puñalada por la espalda"
+    },
+    {
+      "number": 60,
+      "content": "La suerte está echada"
+    },
+    {
+      "number": 61,
+      "content": "Incendio de Roma"
+    },
+    {
+      "number": 62,
+      "content": "Caída del Imperio"
+    },
+    {
+      "number": 63,
+      "content": "Bárbaros"
+    },
+    {
+      "number": 64,
+      "content": "Júpiter"
+    },
+    {
+      "number": 65,
+      "content": "Marte"
+    },
+    {
+      "number": 66,
+      "content": "Venus"
+    },
+    {
+      "number": 67,
+      "content": "Neptuno"
+    },
+    {
+      "number": 68,
+      "content": "Baco"
+    },
+    {
+      "number": 69,
+      "content": "Vulcano"
+    },
+    {
+      "number": 70,
+      "content": "Toga"
+    },
+    {
+      "number": 71,
+      "content": "Túnica"
+    },
+    {
+      "number": 72,
+      "content": "Sandalias"
+    },
+    {
+      "number": 73,
+      "content": "Latín"
+    },
+    {
+      "number": 74,
+      "content": "Números romanos"
+    },
+    {
+      "number": 75,
+      "content": "Mosaico"
+    },
+    {
+      "number": 76,
+      "content": "Pergamino"
+    },
+    {
+      "number": 77,
+      "content": "Banquete"
+    },
+    {
+      "number": 78,
+      "content": "Uvas"
+    },
+    {
+      "number": 79,
+      "content": "Ánfora"
+    },
+    {
+      "number": 80,
+      "content": "Mercado"
+    },
+    {
+      "number": 81,
+      "content": "Letrinas"
+    }
+  ]
+}

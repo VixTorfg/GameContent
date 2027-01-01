@@ -1,0 +1,442 @@
+{
+  "id": "literatura-y-escritores",
+  "name": "Literatura y escritores",
+  "version": 2,
+  "theme": "Arte y música",
+  "subtheme": "Literatura y escritores",
+  "description": "Plumas, musas y novelas inolvidables: haz que tu equipo adivine a los grandes nombres y objetos del mundo de los libros.",
+  "language": "es",
+  "cardCount": 106,
+  "aesthetics": {
+    "colorPrimary": "#6B2D3C",
+    "colorSecondary": "#D9B382",
+    "colorText": "#FFF6E8",
+    "emoji": "📚"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Federico García Lorca"
+    },
+    {
+      "number": 2,
+      "content": "Antonio Machado"
+    },
+    {
+      "number": 3,
+      "content": "Gustavo Adolfo Bécquer"
+    },
+    {
+      "number": 4,
+      "content": "Lope de Vega"
+    },
+    {
+      "number": 5,
+      "content": "Francisco de Quevedo"
+    },
+    {
+      "number": 6,
+      "content": "Benito Pérez Galdós"
+    },
+    {
+      "number": 7,
+      "content": "Pablo Neruda"
+    },
+    {
+      "number": 8,
+      "content": "Gabriel García Márquez"
+    },
+    {
+      "number": 9,
+      "content": "Julio Cortázar"
+    },
+    {
+      "number": 10,
+      "content": "Mario Vargas Llosa"
+    },
+    {
+      "number": 11,
+      "content": "Isabel Allende"
+    },
+    {
+      "number": 12,
+      "content": "Edgar Allan Poe"
+    },
+    {
+      "number": 13,
+      "content": "Julio Verne"
+    },
+    {
+      "number": 14,
+      "content": "Agatha Christie"
+    },
+    {
+      "number": 15,
+      "content": "Jane Austen"
+    },
+    {
+      "number": 16,
+      "content": "Charles Dickens"
+    },
+    {
+      "number": 17,
+      "content": "Víctor Hugo"
+    },
+    {
+      "number": 18,
+      "content": "Alejandro Dumas"
+    },
+    {
+      "number": 19,
+      "content": "Oscar Wilde"
+    },
+    {
+      "number": 20,
+      "content": "Ernest Hemingway"
+    },
+    {
+      "number": 21,
+      "content": "Mark Twain"
+    },
+    {
+      "number": 22,
+      "content": "George Orwell"
+    },
+    {
+      "number": 23,
+      "content": "J.R.R. Tolkien"
+    },
+    {
+      "number": 24,
+      "content": "Stephen King"
+    },
+    {
+      "number": 25,
+      "content": "Hermanos Grimm"
+    },
+    {
+      "number": 26,
+      "content": "Lewis Carroll"
+    },
+    {
+      "number": 27,
+      "content": "El principito"
+    },
+    {
+      "number": 28,
+      "content": "El lazarillo de Tormes"
+    },
+    {
+      "number": 29,
+      "content": "La Celestina"
+    },
+    {
+      "number": 30,
+      "content": "Platero y yo"
+    },
+    {
+      "number": 31,
+      "content": "La Divina Comedia"
+    },
+    {
+      "number": 32,
+      "content": "Novela"
+    },
+    {
+      "number": 33,
+      "content": "Poema"
+    },
+    {
+      "number": 34,
+      "content": "Libro"
+    },
+    {
+      "number": 35,
+      "content": "Cuento"
+    },
+    {
+      "number": 36,
+      "content": "Escritor"
+    },
+    {
+      "number": 37,
+      "content": "Lector"
+    },
+    {
+      "number": 38,
+      "content": "Página"
+    },
+    {
+      "number": 39,
+      "content": "Portada"
+    },
+    {
+      "number": 40,
+      "content": "Biblioteca"
+    },
+    {
+      "number": 41,
+      "content": "Librería"
+    },
+    {
+      "number": 42,
+      "content": "Pluma"
+    },
+    {
+      "number": 43,
+      "content": "Tintero"
+    },
+    {
+      "number": 44,
+      "content": "Máquina de escribir"
+    },
+    {
+      "number": 45,
+      "content": "Marcapáginas"
+    },
+    {
+      "number": 46,
+      "content": "Estantería"
+    },
+    {
+      "number": 47,
+      "content": "Diccionario"
+    },
+    {
+      "number": 48,
+      "content": "Enciclopedia"
+    },
+    {
+      "number": 49,
+      "content": "Diario"
+    },
+    {
+      "number": 50,
+      "content": "Cómic"
+    },
+    {
+      "number": 51,
+      "content": "Caperucita Roja"
+    },
+    {
+      "number": 52,
+      "content": "Los tres cerditos"
+    },
+    {
+      "number": 53,
+      "content": "Pinocho"
+    },
+    {
+      "number": 54,
+      "content": "Cenicienta"
+    },
+    {
+      "number": 55,
+      "content": "Peter Pan"
+    },
+    {
+      "number": 56,
+      "content": "Harry Potter"
+    },
+    {
+      "number": 57,
+      "content": "Don Quijote"
+    },
+    {
+      "number": 58,
+      "content": "Drácula"
+    },
+    {
+      "number": 59,
+      "content": "Frankenstein"
+    },
+    {
+      "number": 60,
+      "content": "Sherlock Holmes"
+    },
+    {
+      "number": 61,
+      "content": "Robin Hood"
+    },
+    {
+      "number": 62,
+      "content": "Pippi Calzaslargas"
+    },
+    {
+      "number": 63,
+      "content": "Papá Noel"
+    },
+    {
+      "number": 64,
+      "content": "Miguel de Cervantes"
+    },
+    {
+      "number": 65,
+      "content": "William Shakespeare"
+    },
+    {
+      "number": 66,
+      "content": "J.K. Rowling"
+    },
+    {
+      "number": 67,
+      "content": "Roald Dahl"
+    },
+    {
+      "number": 68,
+      "content": "Hans Christian Andersen"
+    },
+    {
+      "number": 69,
+      "content": "Gloria Fuertes"
+    },
+    {
+      "number": 70,
+      "content": "Arturo Pérez-Reverte"
+    },
+    {
+      "number": 71,
+      "content": "Carlos Ruiz Zafón"
+    },
+    {
+      "number": 72,
+      "content": "Romeo y Julieta"
+    },
+    {
+      "number": 73,
+      "content": "Hamlet"
+    },
+    {
+      "number": 74,
+      "content": "Moby Dick"
+    },
+    {
+      "number": 75,
+      "content": "La isla del tesoro"
+    },
+    {
+      "number": 76,
+      "content": "Veinte mil leguas de viaje submarino"
+    },
+    {
+      "number": 77,
+      "content": "Alicia en el país de las maravillas"
+    },
+    {
+      "number": 78,
+      "content": "Los tres mosqueteros"
+    },
+    {
+      "number": 79,
+      "content": "El señor de los anillos"
+    },
+    {
+      "number": 80,
+      "content": "Cien años de soledad"
+    },
+    {
+      "number": 81,
+      "content": "Manolito Gafotas"
+    },
+    {
+      "number": 82,
+      "content": "Las mil y una noches"
+    },
+    {
+      "number": 83,
+      "content": "Poeta"
+    },
+    {
+      "number": 84,
+      "content": "Verso"
+    },
+    {
+      "number": 85,
+      "content": "Rima"
+    },
+    {
+      "number": 86,
+      "content": "Capítulo"
+    },
+    {
+      "number": 87,
+      "content": "Final feliz"
+    },
+    {
+      "number": 88,
+      "content": "Protagonista"
+    },
+    {
+      "number": 89,
+      "content": "Villano"
+    },
+    {
+      "number": 90,
+      "content": "Fábula"
+    },
+    {
+      "number": 91,
+      "content": "Leyenda"
+    },
+    {
+      "number": 92,
+      "content": "Refrán"
+    },
+    {
+      "number": 93,
+      "content": "Trabalenguas"
+    },
+    {
+      "number": 94,
+      "content": "Adivinanza"
+    },
+    {
+      "number": 95,
+      "content": "Premio Nobel"
+    },
+    {
+      "number": 96,
+      "content": "Firma de libros"
+    },
+    {
+      "number": 97,
+      "content": "Miguel de Unamuno"
+    },
+    {
+      "number": 98,
+      "content": "Camilo José Cela"
+    },
+    {
+      "number": 99,
+      "content": "Miguel Delibes"
+    },
+    {
+      "number": 100,
+      "content": "Homero"
+    },
+    {
+      "number": 101,
+      "content": "Fuenteovejuna"
+    },
+    {
+      "number": 102,
+      "content": "Metáfora"
+    },
+    {
+      "number": 103,
+      "content": "Manuscrito"
+    },
+    {
+      "number": 104,
+      "content": "Imprenta"
+    },
+    {
+      "number": 105,
+      "content": "Moraleja"
+    },
+    {
+      "number": 106,
+      "content": "Musa"
+    }
+  ]
+}

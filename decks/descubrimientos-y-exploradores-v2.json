@@ -1,0 +1,370 @@
+{
+  "id": "descubrimientos-y-exploradores",
+  "name": "Descubrimientos y exploradores",
+  "version": 2,
+  "theme": "Historia",
+  "subtheme": "Descubrimientos y exploradores",
+  "description": "Iza velas, saca el catalejo y lánzate a lo desconocido: navegantes, hielos polares, rutas legendarias y tesoros por descubrir.",
+  "language": "es",
+  "cardCount": 88,
+  "aesthetics": {
+    "colorPrimary": "#1B3A5C",
+    "colorSecondary": "#C9A227",
+    "colorText": "#F5E8C7",
+    "emoji": "🧭"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Cristóbal Colón"
+    },
+    {
+      "number": 2,
+      "content": "Fernando de Magallanes"
+    },
+    {
+      "number": 3,
+      "content": "Juan Sebastián Elcano"
+    },
+    {
+      "number": 4,
+      "content": "Vasco da Gama"
+    },
+    {
+      "number": 5,
+      "content": "Marco Polo"
+    },
+    {
+      "number": 6,
+      "content": "Américo Vespucio"
+    },
+    {
+      "number": 7,
+      "content": "Hernán Cortés"
+    },
+    {
+      "number": 8,
+      "content": "Francisco Pizarro"
+    },
+    {
+      "number": 9,
+      "content": "James Cook"
+    },
+    {
+      "number": 10,
+      "content": "Erik el Rojo"
+    },
+    {
+      "number": 11,
+      "content": "Jacques Cousteau"
+    },
+    {
+      "number": 12,
+      "content": "Amelia Earhart"
+    },
+    {
+      "number": 13,
+      "content": "Carabela"
+    },
+    {
+      "number": 14,
+      "content": "La Santa María"
+    },
+    {
+      "number": 15,
+      "content": "Catalejo"
+    },
+    {
+      "number": 16,
+      "content": "Rosa de los vientos"
+    },
+    {
+      "number": 17,
+      "content": "Cuaderno de bitácora"
+    },
+    {
+      "number": 18,
+      "content": "Globo terráqueo"
+    },
+    {
+      "number": 19,
+      "content": "Mapa antiguo"
+    },
+    {
+      "number": 20,
+      "content": "Grumete"
+    },
+    {
+      "number": 21,
+      "content": "Naufragio"
+    },
+    {
+      "number": 22,
+      "content": "Tierra a la vista"
+    },
+    {
+      "number": 23,
+      "content": "Nuevo Mundo"
+    },
+    {
+      "number": 24,
+      "content": "Vuelta al mundo"
+    },
+    {
+      "number": 25,
+      "content": "Ruta de la Seda"
+    },
+    {
+      "number": 26,
+      "content": "Francis Drake"
+    },
+    {
+      "number": 27,
+      "content": "Charles Darwin"
+    },
+    {
+      "number": 28,
+      "content": "Yuri Gagarin"
+    },
+    {
+      "number": 29,
+      "content": "Neil Armstrong"
+    },
+    {
+      "number": 30,
+      "content": "Isabel la Católica"
+    },
+    {
+      "number": 31,
+      "content": "Indiana Jones"
+    },
+    {
+      "number": 32,
+      "content": "Phileas Fogg"
+    },
+    {
+      "number": 33,
+      "content": "Polo Norte"
+    },
+    {
+      "number": 34,
+      "content": "Polo Sur"
+    },
+    {
+      "number": 35,
+      "content": "Antártida"
+    },
+    {
+      "number": 36,
+      "content": "Océano Pacífico"
+    },
+    {
+      "number": 37,
+      "content": "Everest"
+    },
+    {
+      "number": 38,
+      "content": "Amazonas"
+    },
+    {
+      "number": 39,
+      "content": "Islas Galápagos"
+    },
+    {
+      "number": 40,
+      "content": "Machu Picchu"
+    },
+    {
+      "number": 41,
+      "content": "Tutankamón"
+    },
+    {
+      "number": 42,
+      "content": "El Dorado"
+    },
+    {
+      "number": 43,
+      "content": "Fuente de la eterna juventud"
+    },
+    {
+      "number": 44,
+      "content": "Atlántida"
+    },
+    {
+      "number": 45,
+      "content": "Isla desierta"
+    },
+    {
+      "number": 46,
+      "content": "Luna"
+    },
+    {
+      "number": 47,
+      "content": "Especias"
+    },
+    {
+      "number": 48,
+      "content": "Brújula"
+    },
+    {
+      "number": 49,
+      "content": "Reloj de arena"
+    },
+    {
+      "number": 50,
+      "content": "Ancla"
+    },
+    {
+      "number": 51,
+      "content": "Timón"
+    },
+    {
+      "number": 52,
+      "content": "Vela"
+    },
+    {
+      "number": 53,
+      "content": "Mástil"
+    },
+    {
+      "number": 54,
+      "content": "Vigía"
+    },
+    {
+      "number": 55,
+      "content": "Capitán"
+    },
+    {
+      "number": 56,
+      "content": "Tripulación"
+    },
+    {
+      "number": 57,
+      "content": "Motín"
+    },
+    {
+      "number": 58,
+      "content": "Tormenta"
+    },
+    {
+      "number": 59,
+      "content": "Polizón"
+    },
+    {
+      "number": 60,
+      "content": "Bodega"
+    },
+    {
+      "number": 61,
+      "content": "Barril"
+    },
+    {
+      "number": 62,
+      "content": "Bote salvavidas"
+    },
+    {
+      "number": 63,
+      "content": "Mensaje en una botella"
+    },
+    {
+      "number": 64,
+      "content": "Faro"
+    },
+    {
+      "number": 65,
+      "content": "Expedición"
+    },
+    {
+      "number": 66,
+      "content": "Trineo de perros"
+    },
+    {
+      "number": 67,
+      "content": "Iglú"
+    },
+    {
+      "number": 68,
+      "content": "Tienda de campaña"
+    },
+    {
+      "number": 69,
+      "content": "Campamento base"
+    },
+    {
+      "number": 70,
+      "content": "Machete"
+    },
+    {
+      "number": 71,
+      "content": "Cantimplora"
+    },
+    {
+      "number": 72,
+      "content": "Prismáticos"
+    },
+    {
+      "number": 73,
+      "content": "Lupa"
+    },
+    {
+      "number": 74,
+      "content": "Diario de viaje"
+    },
+    {
+      "number": 75,
+      "content": "Camello"
+    },
+    {
+      "number": 76,
+      "content": "Caravana"
+    },
+    {
+      "number": 77,
+      "content": "Submarino"
+    },
+    {
+      "number": 78,
+      "content": "Globo aerostático"
+    },
+    {
+      "number": 79,
+      "content": "Avioneta"
+    },
+    {
+      "number": 80,
+      "content": "Cohete"
+    },
+    {
+      "number": 81,
+      "content": "Fósil"
+    },
+    {
+      "number": 82,
+      "content": "Excavación"
+    },
+    {
+      "number": 83,
+      "content": "Tesoro"
+    },
+    {
+      "number": 84,
+      "content": "Mapa del tesoro"
+    },
+    {
+      "number": 85,
+      "content": "Bandera"
+    },
+    {
+      "number": 86,
+      "content": "Nativos"
+    },
+    {
+      "number": 87,
+      "content": "Selva"
+    },
+    {
+      "number": 88,
+      "content": "Arenas movedizas"
+    }
+  ]
+}

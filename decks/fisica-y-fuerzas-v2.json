@@ -1,0 +1,422 @@
+{
+  "id": "fisica-y-fuerzas",
+  "name": "Física y fuerzas",
+  "version": 2,
+  "theme": "Ciencia",
+  "subtheme": "Física y fuerzas",
+  "description": "Palancas, imanes, rayos y caídas libres: describe, resume en una palabra y luego represéntalo sin hablar. Que la fuerza te acompañe.",
+  "language": "es",
+  "cardCount": 101,
+  "aesthetics": {
+    "colorPrimary": "#10274A",
+    "colorSecondary": "#F2C94C",
+    "colorText": "#FFFFFF",
+    "emoji": "🧲"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Imán"
+    },
+    {
+      "number": 2,
+      "content": "Brújula"
+    },
+    {
+      "number": 3,
+      "content": "Palanca"
+    },
+    {
+      "number": 4,
+      "content": "Polea"
+    },
+    {
+      "number": 5,
+      "content": "Engranaje"
+    },
+    {
+      "number": 6,
+      "content": "Muelle"
+    },
+    {
+      "number": 7,
+      "content": "Péndulo"
+    },
+    {
+      "number": 8,
+      "content": "Balanza"
+    },
+    {
+      "number": 9,
+      "content": "Rozamiento"
+    },
+    {
+      "number": 10,
+      "content": "Inercia"
+    },
+    {
+      "number": 11,
+      "content": "Fuerza centrífuga"
+    },
+    {
+      "number": 12,
+      "content": "Presión"
+    },
+    {
+      "number": 13,
+      "content": "Vacío"
+    },
+    {
+      "number": 14,
+      "content": "Densidad"
+    },
+    {
+      "number": 15,
+      "content": "Peso"
+    },
+    {
+      "number": 16,
+      "content": "Masa"
+    },
+    {
+      "number": 17,
+      "content": "Velocidad"
+    },
+    {
+      "number": 18,
+      "content": "Aceleración"
+    },
+    {
+      "number": 19,
+      "content": "Caída libre"
+    },
+    {
+      "number": 20,
+      "content": "Potencia"
+    },
+    {
+      "number": 21,
+      "content": "Electricidad estática"
+    },
+    {
+      "number": 22,
+      "content": "Corriente eléctrica"
+    },
+    {
+      "number": 23,
+      "content": "Pila"
+    },
+    {
+      "number": 24,
+      "content": "Circuito eléctrico"
+    },
+    {
+      "number": 25,
+      "content": "Bombilla"
+    },
+    {
+      "number": 26,
+      "content": "Cortocircuito"
+    },
+    {
+      "number": 27,
+      "content": "Rayo"
+    },
+    {
+      "number": 28,
+      "content": "Motor eléctrico"
+    },
+    {
+      "number": 29,
+      "content": "Calor"
+    },
+    {
+      "number": 30,
+      "content": "Temperatura"
+    },
+    {
+      "number": 31,
+      "content": "Termómetro"
+    },
+    {
+      "number": 32,
+      "content": "Luz"
+    },
+    {
+      "number": 33,
+      "content": "Láser"
+    },
+    {
+      "number": 34,
+      "content": "Gravedad"
+    },
+    {
+      "number": 35,
+      "content": "Fuerza"
+    },
+    {
+      "number": 36,
+      "content": "Energía"
+    },
+    {
+      "number": 37,
+      "content": "Movimiento"
+    },
+    {
+      "number": 38,
+      "content": "Equilibrio"
+    },
+    {
+      "number": 39,
+      "content": "Centro de gravedad"
+    },
+    {
+      "number": 40,
+      "content": "Impulso"
+    },
+    {
+      "number": 41,
+      "content": "Choque"
+    },
+    {
+      "number": 42,
+      "content": "Rebote"
+    },
+    {
+      "number": 43,
+      "content": "Flotar"
+    },
+    {
+      "number": 44,
+      "content": "Principio de Arquímedes"
+    },
+    {
+      "number": 45,
+      "content": "Aerodinámica"
+    },
+    {
+      "number": 46,
+      "content": "Resistencia del aire"
+    },
+    {
+      "number": 47,
+      "content": "Ingravidez"
+    },
+    {
+      "number": 48,
+      "content": "Elasticidad"
+    },
+    {
+      "number": 49,
+      "content": "Tornillo"
+    },
+    {
+      "number": 50,
+      "content": "Rueda"
+    },
+    {
+      "number": 51,
+      "content": "Manivela"
+    },
+    {
+      "number": 52,
+      "content": "Catapulta"
+    },
+    {
+      "number": 53,
+      "content": "Balancín"
+    },
+    {
+      "number": 54,
+      "content": "Tirachinas"
+    },
+    {
+      "number": 55,
+      "content": "Trampolín"
+    },
+    {
+      "number": 56,
+      "content": "Tobogán"
+    },
+    {
+      "number": 57,
+      "content": "Columpio"
+    },
+    {
+      "number": 58,
+      "content": "Peonza"
+    },
+    {
+      "number": 59,
+      "content": "Yoyó"
+    },
+    {
+      "number": 60,
+      "content": "Paracaídas"
+    },
+    {
+      "number": 61,
+      "content": "Globo aerostático"
+    },
+    {
+      "number": 62,
+      "content": "Submarino"
+    },
+    {
+      "number": 63,
+      "content": "Ventosa"
+    },
+    {
+      "number": 64,
+      "content": "Jeringuilla"
+    },
+    {
+      "number": 65,
+      "content": "Olla a presión"
+    },
+    {
+      "number": 66,
+      "content": "Máquina de vapor"
+    },
+    {
+      "number": 67,
+      "content": "Turbina"
+    },
+    {
+      "number": 68,
+      "content": "Molino de viento"
+    },
+    {
+      "number": 69,
+      "content": "Panel solar"
+    },
+    {
+      "number": 70,
+      "content": "Pararrayos"
+    },
+    {
+      "number": 71,
+      "content": "Interruptor"
+    },
+    {
+      "number": 72,
+      "content": "Enchufe"
+    },
+    {
+      "number": 73,
+      "content": "Batería"
+    },
+    {
+      "number": 74,
+      "content": "Generador"
+    },
+    {
+      "number": 75,
+      "content": "Voltaje"
+    },
+    {
+      "number": 76,
+      "content": "Resistencia"
+    },
+    {
+      "number": 77,
+      "content": "Chispa"
+    },
+    {
+      "number": 78,
+      "content": "Sonido"
+    },
+    {
+      "number": 79,
+      "content": "Eco"
+    },
+    {
+      "number": 80,
+      "content": "Onda"
+    },
+    {
+      "number": 81,
+      "content": "Vibración"
+    },
+    {
+      "number": 82,
+      "content": "Frecuencia"
+    },
+    {
+      "number": 83,
+      "content": "Barrera del sonido"
+    },
+    {
+      "number": 84,
+      "content": "Espejo"
+    },
+    {
+      "number": 85,
+      "content": "Lente"
+    },
+    {
+      "number": 86,
+      "content": "Lupa"
+    },
+    {
+      "number": 87,
+      "content": "Prisma"
+    },
+    {
+      "number": 88,
+      "content": "Arcoíris"
+    },
+    {
+      "number": 89,
+      "content": "Sombra"
+    },
+    {
+      "number": 90,
+      "content": "Rayos X"
+    },
+    {
+      "number": 91,
+      "content": "Infrarrojos"
+    },
+    {
+      "number": 92,
+      "content": "Microondas"
+    },
+    {
+      "number": 93,
+      "content": "Radio"
+    },
+    {
+      "number": 94,
+      "content": "Fibra óptica"
+    },
+    {
+      "number": 95,
+      "content": "Ebullición"
+    },
+    {
+      "number": 96,
+      "content": "Congelación"
+    },
+    {
+      "number": 97,
+      "content": "Radiactividad"
+    },
+    {
+      "number": 98,
+      "content": "Energía nuclear"
+    },
+    {
+      "number": 99,
+      "content": "Relatividad"
+    },
+    {
+      "number": 100,
+      "content": "Isaac Newton"
+    },
+    {
+      "number": 101,
+      "content": "Manzana de Newton"
+    }
+  ]
+}

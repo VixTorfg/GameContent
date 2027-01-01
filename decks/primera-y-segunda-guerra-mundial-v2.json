@@ -1,0 +1,282 @@
+{
+  "id": "primera-y-segunda-guerra-mundial",
+  "name": "Primera y Segunda Guerra Mundial",
+  "version": 2,
+  "theme": "Historia",
+  "subtheme": "Primera y Segunda Guerra Mundial",
+  "description": "De las trincheras al desembarco de Normandía: mazo de batallas, inventos, líderes y símbolos de las dos grandes guerras del siglo XX.",
+  "language": "es",
+  "cardCount": 66,
+  "aesthetics": {
+    "colorPrimary": "#3F4A3C",
+    "colorSecondary": "#8C7B5A",
+    "colorText": "#F2EFE6",
+    "emoji": "🪖"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Primera Guerra Mundial"
+    },
+    {
+      "number": 2,
+      "content": "Segunda Guerra Mundial"
+    },
+    {
+      "number": 3,
+      "content": "Trinchera"
+    },
+    {
+      "number": 4,
+      "content": "Alambre de espino"
+    },
+    {
+      "number": 5,
+      "content": "Máscara antigás"
+    },
+    {
+      "number": 6,
+      "content": "Bayoneta"
+    },
+    {
+      "number": 7,
+      "content": "Ametralladora"
+    },
+    {
+      "number": 8,
+      "content": "Tanque de guerra"
+    },
+    {
+      "number": 9,
+      "content": "Zepelín"
+    },
+    {
+      "number": 10,
+      "content": "Barón Rojo"
+    },
+    {
+      "number": 11,
+      "content": "Submarino"
+    },
+    {
+      "number": 12,
+      "content": "Torpedo"
+    },
+    {
+      "number": 13,
+      "content": "Paloma mensajera"
+    },
+    {
+      "number": 14,
+      "content": "Casco de acero"
+    },
+    {
+      "number": 15,
+      "content": "Adolf Hitler"
+    },
+    {
+      "number": 16,
+      "content": "Winston Churchill"
+    },
+    {
+      "number": 17,
+      "content": "Franklin D. Roosevelt"
+    },
+    {
+      "number": 18,
+      "content": "Iósif Stalin"
+    },
+    {
+      "number": 19,
+      "content": "Benito Mussolini"
+    },
+    {
+      "number": 20,
+      "content": "Charles de Gaulle"
+    },
+    {
+      "number": 21,
+      "content": "Ana Frank"
+    },
+    {
+      "number": 22,
+      "content": "La lista de Schindler"
+    },
+    {
+      "number": 23,
+      "content": "Tercer Reich"
+    },
+    {
+      "number": 24,
+      "content": "Pearl Harbor"
+    },
+    {
+      "number": 25,
+      "content": "Desembarco de Normandía"
+    },
+    {
+      "number": 26,
+      "content": "Stalingrado"
+    },
+    {
+      "number": 27,
+      "content": "Resistencia francesa"
+    },
+    {
+      "number": 28,
+      "content": "Holocausto"
+    },
+    {
+      "number": 29,
+      "content": "Gripe española"
+    },
+    {
+      "number": 30,
+      "content": "Aliados"
+    },
+    {
+      "number": 31,
+      "content": "Alan Turing"
+    },
+    {
+      "number": 32,
+      "content": "Máquina Enigma"
+    },
+    {
+      "number": 33,
+      "content": "Dunkerque"
+    },
+    {
+      "number": 34,
+      "content": "Bomba atómica"
+    },
+    {
+      "number": 35,
+      "content": "Hiroshima"
+    },
+    {
+      "number": 36,
+      "content": "Juicios de Núremberg"
+    },
+    {
+      "number": 37,
+      "content": "Kamikaze"
+    },
+    {
+      "number": 38,
+      "content": "ONU"
+    },
+    {
+      "number": 39,
+      "content": "Soldado"
+    },
+    {
+      "number": 40,
+      "content": "General"
+    },
+    {
+      "number": 41,
+      "content": "Francotirador"
+    },
+    {
+      "number": 42,
+      "content": "Paracaidista"
+    },
+    {
+      "number": 43,
+      "content": "Piloto de caza"
+    },
+    {
+      "number": 44,
+      "content": "Enfermera"
+    },
+    {
+      "number": 45,
+      "content": "Espía"
+    },
+    {
+      "number": 46,
+      "content": "Mensaje cifrado"
+    },
+    {
+      "number": 47,
+      "content": "Código morse"
+    },
+    {
+      "number": 48,
+      "content": "Radio"
+    },
+    {
+      "number": 49,
+      "content": "Granada"
+    },
+    {
+      "number": 50,
+      "content": "Fusil"
+    },
+    {
+      "number": 51,
+      "content": "Cañón"
+    },
+    {
+      "number": 52,
+      "content": "Mina"
+    },
+    {
+      "number": 53,
+      "content": "Búnker"
+    },
+    {
+      "number": 54,
+      "content": "Refugio antiaéreo"
+    },
+    {
+      "number": 55,
+      "content": "Sirena antiaérea"
+    },
+    {
+      "number": 56,
+      "content": "Bombardero"
+    },
+    {
+      "number": 57,
+      "content": "Avión de combate"
+    },
+    {
+      "number": 58,
+      "content": "Portaaviones"
+    },
+    {
+      "number": 59,
+      "content": "Acorazado"
+    },
+    {
+      "number": 60,
+      "content": "Jeep"
+    },
+    {
+      "number": 61,
+      "content": "Carta desde el frente"
+    },
+    {
+      "number": 62,
+      "content": "Medalla"
+    },
+    {
+      "number": 63,
+      "content": "Bandera blanca"
+    },
+    {
+      "number": 64,
+      "content": "Camuflaje"
+    },
+    {
+      "number": 65,
+      "content": "Rendición"
+    },
+    {
+      "number": 66,
+      "content": "Día de la Victoria"
+    }
+  ]
+}

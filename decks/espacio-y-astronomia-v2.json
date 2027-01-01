@@ -1,0 +1,346 @@
+{
+  "id": "espacio-y-astronomia",
+  "name": "Espacio y astronomía",
+  "version": 2,
+  "theme": "Ciencia",
+  "subtheme": "Espacio y astronomía",
+  "description": "Del despegue al agujero negro: describe, resume en una palabra y mímica el universo entero sin salir del salón.",
+  "language": "es",
+  "cardCount": 82,
+  "aesthetics": {
+    "colorPrimary": "#0B1B3F",
+    "colorSecondary": "#F2A93B",
+    "colorText": "#FFFFFF",
+    "emoji": "🪐"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Casco espacial"
+    },
+    {
+      "number": 2,
+      "content": "Alunizaje"
+    },
+    {
+      "number": 3,
+      "content": "Bandera en la Luna"
+    },
+    {
+      "number": 4,
+      "content": "Huella en la Luna"
+    },
+    {
+      "number": 5,
+      "content": "Turismo espacial"
+    },
+    {
+      "number": 6,
+      "content": "Basura espacial"
+    },
+    {
+      "number": 7,
+      "content": "Panel solar"
+    },
+    {
+      "number": 8,
+      "content": "Antena parabólica"
+    },
+    {
+      "number": 9,
+      "content": "Universo"
+    },
+    {
+      "number": 10,
+      "content": "Galaxia"
+    },
+    {
+      "number": 11,
+      "content": "Vía Láctea"
+    },
+    {
+      "number": 12,
+      "content": "Estrella"
+    },
+    {
+      "number": 13,
+      "content": "Estrella polar"
+    },
+    {
+      "number": 14,
+      "content": "Constelación"
+    },
+    {
+      "number": 15,
+      "content": "Osa Mayor"
+    },
+    {
+      "number": 16,
+      "content": "Nebulosa"
+    },
+    {
+      "number": 17,
+      "content": "Supernova"
+    },
+    {
+      "number": 18,
+      "content": "Agujero negro"
+    },
+    {
+      "number": 19,
+      "content": "Big Bang"
+    },
+    {
+      "number": 20,
+      "content": "Materia oscura"
+    },
+    {
+      "number": 21,
+      "content": "Año luz"
+    },
+    {
+      "number": 22,
+      "content": "Ingravidez"
+    },
+    {
+      "number": 23,
+      "content": "Multiverso"
+    },
+    {
+      "number": 24,
+      "content": "Teoría de la relatividad"
+    },
+    {
+      "number": 25,
+      "content": "Telescopio"
+    },
+    {
+      "number": 26,
+      "content": "Observatorio"
+    },
+    {
+      "number": 27,
+      "content": "Cohete"
+    },
+    {
+      "number": 28,
+      "content": "Astronauta"
+    },
+    {
+      "number": 29,
+      "content": "Traje espacial"
+    },
+    {
+      "number": 30,
+      "content": "Nave espacial"
+    },
+    {
+      "number": 31,
+      "content": "Transbordador"
+    },
+    {
+      "number": 32,
+      "content": "Estación espacial"
+    },
+    {
+      "number": 33,
+      "content": "Satélite"
+    },
+    {
+      "number": 34,
+      "content": "Sonda espacial"
+    },
+    {
+      "number": 35,
+      "content": "Rover"
+    },
+    {
+      "number": 36,
+      "content": "Cápsula"
+    },
+    {
+      "number": 37,
+      "content": "Despegue"
+    },
+    {
+      "number": 38,
+      "content": "Cuenta atrás"
+    },
+    {
+      "number": 39,
+      "content": "Aterrizaje"
+    },
+    {
+      "number": 40,
+      "content": "Paseo espacial"
+    },
+    {
+      "number": 41,
+      "content": "Plataforma de lanzamiento"
+    },
+    {
+      "number": 42,
+      "content": "Centro de control"
+    },
+    {
+      "number": 43,
+      "content": "Comida de astronauta"
+    },
+    {
+      "number": 44,
+      "content": "NASA"
+    },
+    {
+      "number": 45,
+      "content": "SpaceX"
+    },
+    {
+      "number": 46,
+      "content": "Apolo 11"
+    },
+    {
+      "number": 47,
+      "content": "Sputnik"
+    },
+    {
+      "number": 48,
+      "content": "Hubble"
+    },
+    {
+      "number": 49,
+      "content": "Neil Armstrong"
+    },
+    {
+      "number": 50,
+      "content": "Yuri Gagarin"
+    },
+    {
+      "number": 51,
+      "content": "Laika"
+    },
+    {
+      "number": 52,
+      "content": "Valentina Tereshkova"
+    },
+    {
+      "number": 53,
+      "content": "Buzz Aldrin"
+    },
+    {
+      "number": 54,
+      "content": "Pedro Duque"
+    },
+    {
+      "number": 55,
+      "content": "Galileo Galilei"
+    },
+    {
+      "number": 56,
+      "content": "Copérnico"
+    },
+    {
+      "number": 57,
+      "content": "Kepler"
+    },
+    {
+      "number": 58,
+      "content": "Isaac Newton"
+    },
+    {
+      "number": 59,
+      "content": "Stephen Hawking"
+    },
+    {
+      "number": 60,
+      "content": "Carl Sagan"
+    },
+    {
+      "number": 61,
+      "content": "Osa Menor"
+    },
+    {
+      "number": 62,
+      "content": "Agujero de gusano"
+    },
+    {
+      "number": 63,
+      "content": "Andrómeda"
+    },
+    {
+      "number": 64,
+      "content": "Albert Einstein"
+    },
+    {
+      "number": 65,
+      "content": "Cinturón de Orión"
+    },
+    {
+      "number": 66,
+      "content": "Elon Musk"
+    },
+    {
+      "number": 67,
+      "content": "Agencia Espacial Europea"
+    },
+    {
+      "number": 68,
+      "content": "Challenger"
+    },
+    {
+      "number": 69,
+      "content": "Brazo robótico"
+    },
+    {
+      "number": 70,
+      "content": "Simulador de vuelo"
+    },
+    {
+      "number": 71,
+      "content": "Colonia en Marte"
+    },
+    {
+      "number": 72,
+      "content": "Abducción"
+    },
+    {
+      "number": 73,
+      "content": "Invasión alienígena"
+    },
+    {
+      "number": 74,
+      "content": "Ciencia ficción"
+    },
+    {
+      "number": 75,
+      "content": "Vacío"
+    },
+    {
+      "number": 76,
+      "content": "Velocidad de la luz"
+    },
+    {
+      "number": 77,
+      "content": "Extraterrestre"
+    },
+    {
+      "number": 78,
+      "content": "Ovni"
+    },
+    {
+      "number": 79,
+      "content": "Planetario"
+    },
+    {
+      "number": 80,
+      "content": "Prismáticos"
+    },
+    {
+      "number": 81,
+      "content": "Signo del zodiaco"
+    },
+    {
+      "number": 82,
+      "content": "Astrónomo"
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "id": "deportes-extremos-y-de-aventura",
+  "name": "Deportes extremos y de aventura",
+  "version": 2,
+  "theme": "Deportes",
+  "subtheme": "Deportes extremos y de aventura",
+  "description": "Adrenalina pura en forma de carta: saltos al vacío, olas gigantes y descensos imposibles. ¿Sabrás hacer adivinar a tu equipo la locura que te ha tocado?",
+  "language": "es",
+  "cardCount": 84,
+  "aesthetics": {
+    "colorPrimary": "#1B3A5B",
+    "colorSecondary": "#F26419",
+    "colorText": "#FFFFFF",
+    "emoji": "🪂"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Paracaidismo"
+    },
+    {
+      "number": 2,
+      "content": "Puenting"
+    },
+    {
+      "number": 3,
+      "content": "Parapente"
+    },
+    {
+      "number": 4,
+      "content": "Ala delta"
+    },
+    {
+      "number": 5,
+      "content": "Paracaídas"
+    },
+    {
+      "number": 6,
+      "content": "Globo aerostático"
+    },
+    {
+      "number": 7,
+      "content": "Escalada en roca"
+    },
+    {
+      "number": 8,
+      "content": "Escalada en hielo"
+    },
+    {
+      "number": 9,
+      "content": "Rápel"
+    },
+    {
+      "number": 10,
+      "content": "Alpinismo"
+    },
+    {
+      "number": 11,
+      "content": "Rafting"
+    },
+    {
+      "number": 12,
+      "content": "Kayak de aguas bravas"
+    },
+    {
+      "number": 13,
+      "content": "Surf"
+    },
+    {
+      "number": 14,
+      "content": "Windsurf"
+    },
+    {
+      "number": 15,
+      "content": "Kitesurf"
+    },
+    {
+      "number": 16,
+      "content": "Esquí acuático"
+    },
+    {
+      "number": 17,
+      "content": "Buceo"
+    },
+    {
+      "number": 18,
+      "content": "Motocross"
+    },
+    {
+      "number": 19,
+      "content": "Quad"
+    },
+    {
+      "number": 20,
+      "content": "BMX"
+    },
+    {
+      "number": 21,
+      "content": "Monopatín"
+    },
+    {
+      "number": 22,
+      "content": "Tirolina"
+    },
+    {
+      "number": 23,
+      "content": "Parkour"
+    },
+    {
+      "number": 24,
+      "content": "Ultramaratón"
+    },
+    {
+      "number": 25,
+      "content": "Carrera de montaña"
+    },
+    {
+      "number": 26,
+      "content": "Rodeo"
+    },
+    {
+      "number": 27,
+      "content": "Snowboard"
+    },
+    {
+      "number": 28,
+      "content": "Ironman"
+    },
+    {
+      "number": 29,
+      "content": "Senderismo"
+    },
+    {
+      "number": 30,
+      "content": "Supervivencia"
+    },
+    {
+      "number": 31,
+      "content": "Columpio gigante"
+    },
+    {
+      "number": 32,
+      "content": "Paddle surf"
+    },
+    {
+      "number": 33,
+      "content": "Moto acuática"
+    },
+    {
+      "number": 34,
+      "content": "Buceo con tiburones"
+    },
+    {
+      "number": 35,
+      "content": "Karting"
+    },
+    {
+      "number": 36,
+      "content": "Salto en moto"
+    },
+    {
+      "number": 37,
+      "content": "Paintball"
+    },
+    {
+      "number": 38,
+      "content": "Safari"
+    },
+    {
+      "number": 39,
+      "content": "Encierro"
+    },
+    {
+      "number": 40,
+      "content": "Túnel de viento"
+    },
+    {
+      "number": 41,
+      "content": "Montaña rusa"
+    },
+    {
+      "number": 42,
+      "content": "Arnés"
+    },
+    {
+      "number": 43,
+      "content": "Mosquetón"
+    },
+    {
+      "number": 44,
+      "content": "Cuerda"
+    },
+    {
+      "number": 45,
+      "content": "Pies de gato"
+    },
+    {
+      "number": 46,
+      "content": "Magnesio"
+    },
+    {
+      "number": 47,
+      "content": "Piolet"
+    },
+    {
+      "number": 48,
+      "content": "Crampones"
+    },
+    {
+      "number": 49,
+      "content": "Casco"
+    },
+    {
+      "number": 50,
+      "content": "Neopreno"
+    },
+    {
+      "number": 51,
+      "content": "Aletas"
+    },
+    {
+      "number": 52,
+      "content": "Bombona de oxígeno"
+    },
+    {
+      "number": 53,
+      "content": "Gafas de buceo"
+    },
+    {
+      "number": 54,
+      "content": "Tubo de snorkel"
+    },
+    {
+      "number": 55,
+      "content": "Chaleco salvavidas"
+    },
+    {
+      "number": 56,
+      "content": "Rodilleras"
+    },
+    {
+      "number": 57,
+      "content": "Coderas"
+    },
+    {
+      "number": 58,
+      "content": "Cámara en el casco"
+    },
+    {
+      "number": 59,
+      "content": "Brújula"
+    },
+    {
+      "number": 60,
+      "content": "Tienda de campaña"
+    },
+    {
+      "number": 61,
+      "content": "Linterna frontal"
+    },
+    {
+      "number": 62,
+      "content": "Cantimplora"
+    },
+    {
+      "number": 63,
+      "content": "Botiquín"
+    },
+    {
+      "number": 64,
+      "content": "Bengala"
+    },
+    {
+      "number": 65,
+      "content": "Adrenalina"
+    },
+    {
+      "number": 66,
+      "content": "Vértigo"
+    },
+    {
+      "number": 67,
+      "content": "Salto al vacío"
+    },
+    {
+      "number": 68,
+      "content": "Caída libre"
+    },
+    {
+      "number": 69,
+      "content": "Instructor"
+    },
+    {
+      "number": 70,
+      "content": "Cuenta atrás"
+    },
+    {
+      "number": 71,
+      "content": "Grito de pánico"
+    },
+    {
+      "number": 72,
+      "content": "Escayola"
+    },
+    {
+      "number": 73,
+      "content": "Campamento base"
+    },
+    {
+      "number": 74,
+      "content": "Cumbre"
+    },
+    {
+      "number": 75,
+      "content": "Cascada"
+    },
+    {
+      "number": 76,
+      "content": "Cañón"
+    },
+    {
+      "number": 77,
+      "content": "Cueva"
+    },
+    {
+      "number": 78,
+      "content": "Ola gigante"
+    },
+    {
+      "number": 79,
+      "content": "Rápidos"
+    },
+    {
+      "number": 80,
+      "content": "Acantilado"
+    },
+    {
+      "number": 81,
+      "content": "Submarinismo"
+    },
+    {
+      "number": 82,
+      "content": "Jesús Calleja"
+    },
+    {
+      "number": 83,
+      "content": "Tony Hawk"
+    },
+    {
+      "number": 84,
+      "content": "Frank Cuesta"
+    }
+  ]
+}

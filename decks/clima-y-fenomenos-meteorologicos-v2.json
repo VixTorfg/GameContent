@@ -1,0 +1,418 @@
+{
+  "id": "clima-y-fenomenos-meteorologicos",
+  "name": "Clima y fenómenos meteorológicos",
+  "version": 2,
+  "theme": "Geografía",
+  "subtheme": "Clima y fenómenos meteorológicos",
+  "description": "Del arco iris al huracán: describe, resume en una palabra y haz mímica de todo lo que pasa cuando miras al cielo.",
+  "language": "es",
+  "cardCount": 100,
+  "aesthetics": {
+    "colorPrimary": "#1E6FA8",
+    "colorSecondary": "#BFE3F5",
+    "colorText": "#FFFFFF",
+    "emoji": "🌦️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Lluvia"
+    },
+    {
+      "number": 2,
+      "content": "Llovizna"
+    },
+    {
+      "number": 3,
+      "content": "Chubasco"
+    },
+    {
+      "number": 4,
+      "content": "Nieve"
+    },
+    {
+      "number": 5,
+      "content": "Copo de nieve"
+    },
+    {
+      "number": 6,
+      "content": "Granizo"
+    },
+    {
+      "number": 7,
+      "content": "Niebla"
+    },
+    {
+      "number": 8,
+      "content": "Viento"
+    },
+    {
+      "number": 9,
+      "content": "Brisa"
+    },
+    {
+      "number": 10,
+      "content": "Ventisca"
+    },
+    {
+      "number": 11,
+      "content": "Tornado"
+    },
+    {
+      "number": 12,
+      "content": "Huracán"
+    },
+    {
+      "number": 13,
+      "content": "Tifón"
+    },
+    {
+      "number": 14,
+      "content": "Trueno"
+    },
+    {
+      "number": 15,
+      "content": "Relámpago"
+    },
+    {
+      "number": 16,
+      "content": "Tormenta eléctrica"
+    },
+    {
+      "number": 17,
+      "content": "Arco iris"
+    },
+    {
+      "number": 18,
+      "content": "Nube"
+    },
+    {
+      "number": 19,
+      "content": "Monzón"
+    },
+    {
+      "number": 20,
+      "content": "Sequía"
+    },
+    {
+      "number": 21,
+      "content": "Inundación"
+    },
+    {
+      "number": 22,
+      "content": "Ola de calor"
+    },
+    {
+      "number": 23,
+      "content": "Ola de frío"
+    },
+    {
+      "number": 24,
+      "content": "Helada"
+    },
+    {
+      "number": 25,
+      "content": "Escarcha"
+    },
+    {
+      "number": 26,
+      "content": "Rocío"
+    },
+    {
+      "number": 27,
+      "content": "Carámbano"
+    },
+    {
+      "number": 28,
+      "content": "Avalancha"
+    },
+    {
+      "number": 29,
+      "content": "Bochorno"
+    },
+    {
+      "number": 30,
+      "content": "Humedad"
+    },
+    {
+      "number": 31,
+      "content": "Remolino"
+    },
+    {
+      "number": 32,
+      "content": "Anticiclón"
+    },
+    {
+      "number": 33,
+      "content": "Borrasca"
+    },
+    {
+      "number": 34,
+      "content": "Veleta"
+    },
+    {
+      "number": 35,
+      "content": "Hombre del tiempo"
+    },
+    {
+      "number": 36,
+      "content": "Diluvio"
+    },
+    {
+      "number": 37,
+      "content": "Neblina"
+    },
+    {
+      "number": 38,
+      "content": "DANA"
+    },
+    {
+      "number": 39,
+      "content": "Aguanieve"
+    },
+    {
+      "number": 40,
+      "content": "Nevada"
+    },
+    {
+      "number": 41,
+      "content": "Muñeco de nieve"
+    },
+    {
+      "number": 42,
+      "content": "Bola de nieve"
+    },
+    {
+      "number": 43,
+      "content": "Hielo"
+    },
+    {
+      "number": 44,
+      "content": "Charco"
+    },
+    {
+      "number": 45,
+      "content": "Riada"
+    },
+    {
+      "number": 46,
+      "content": "Deshielo"
+    },
+    {
+      "number": 47,
+      "content": "Vendaval"
+    },
+    {
+      "number": 48,
+      "content": "Calima"
+    },
+    {
+      "number": 49,
+      "content": "Tormenta de arena"
+    },
+    {
+      "number": 50,
+      "content": "Tormenta de nieve"
+    },
+    {
+      "number": 51,
+      "content": "Ciclón"
+    },
+    {
+      "number": 52,
+      "content": "Ojo del huracán"
+    },
+    {
+      "number": 53,
+      "content": "Rayo"
+    },
+    {
+      "number": 54,
+      "content": "Pararrayos"
+    },
+    {
+      "number": 55,
+      "content": "Aurora boreal"
+    },
+    {
+      "number": 56,
+      "content": "Espejismo"
+    },
+    {
+      "number": 57,
+      "content": "Nubarrón"
+    },
+    {
+      "number": 58,
+      "content": "Cielo despejado"
+    },
+    {
+      "number": 59,
+      "content": "Contaminación"
+    },
+    {
+      "number": 60,
+      "content": "Temperatura"
+    },
+    {
+      "number": 61,
+      "content": "Termómetro"
+    },
+    {
+      "number": 62,
+      "content": "Grados bajo cero"
+    },
+    {
+      "number": 63,
+      "content": "Mapa del tiempo"
+    },
+    {
+      "number": 64,
+      "content": "Pronóstico"
+    },
+    {
+      "number": 65,
+      "content": "Alerta roja"
+    },
+    {
+      "number": 66,
+      "content": "Cambio climático"
+    },
+    {
+      "number": 67,
+      "content": "Efecto invernadero"
+    },
+    {
+      "number": 68,
+      "content": "Calentamiento global"
+    },
+    {
+      "number": 69,
+      "content": "Capa de ozono"
+    },
+    {
+      "number": 70,
+      "content": "El Niño"
+    },
+    {
+      "number": 71,
+      "content": "Primavera"
+    },
+    {
+      "number": 72,
+      "content": "Verano"
+    },
+    {
+      "number": 73,
+      "content": "Otoño"
+    },
+    {
+      "number": 74,
+      "content": "Invierno"
+    },
+    {
+      "number": 75,
+      "content": "Clima tropical"
+    },
+    {
+      "number": 76,
+      "content": "Paraguas"
+    },
+    {
+      "number": 77,
+      "content": "Chubasquero"
+    },
+    {
+      "number": 78,
+      "content": "Botas de agua"
+    },
+    {
+      "number": 79,
+      "content": "Bufanda"
+    },
+    {
+      "number": 80,
+      "content": "Abrigo"
+    },
+    {
+      "number": 81,
+      "content": "Guantes"
+    },
+    {
+      "number": 82,
+      "content": "Gorro de lana"
+    },
+    {
+      "number": 83,
+      "content": "Abanico"
+    },
+    {
+      "number": 84,
+      "content": "Ventilador"
+    },
+    {
+      "number": 85,
+      "content": "Aire acondicionado"
+    },
+    {
+      "number": 86,
+      "content": "Calefacción"
+    },
+    {
+      "number": 87,
+      "content": "Sombrilla"
+    },
+    {
+      "number": 88,
+      "content": "Crema solar"
+    },
+    {
+      "number": 89,
+      "content": "Gafas de sol"
+    },
+    {
+      "number": 90,
+      "content": "Quitanieves"
+    },
+    {
+      "number": 91,
+      "content": "Cadenas para la nieve"
+    },
+    {
+      "number": 92,
+      "content": "Trineo"
+    },
+    {
+      "number": 93,
+      "content": "Cometa"
+    },
+    {
+      "number": 94,
+      "content": "Molino de viento"
+    },
+    {
+      "number": 95,
+      "content": "Danza de la lluvia"
+    },
+    {
+      "number": 96,
+      "content": "Quemadura solar"
+    },
+    {
+      "number": 97,
+      "content": "Insolación"
+    },
+    {
+      "number": 98,
+      "content": "Tiritar"
+    },
+    {
+      "number": 99,
+      "content": "Sudor"
+    },
+    {
+      "number": 100,
+      "content": "Resfriado"
+    }
+  ]
+}

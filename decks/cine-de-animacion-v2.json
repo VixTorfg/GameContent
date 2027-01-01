@@ -1,0 +1,434 @@
+{
+  "id": "cine-de-animacion",
+  "name": "Cine de animación",
+  "version": 2,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Cine de animación",
+  "description": "Princesas, monstruos, dragones y mascotas parlanchinas: dibuja, susurra y haz el payaso para que tu equipo adivine los clásicos de la animación.",
+  "language": "es",
+  "cardCount": 104,
+  "aesthetics": {
+    "colorPrimary": "#2E1A47",
+    "colorSecondary": "#FFC93C",
+    "colorText": "#FFF4E0",
+    "emoji": "🎞️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "El rey león"
+    },
+    {
+      "number": 2,
+      "content": "La bella y la bestia"
+    },
+    {
+      "number": 3,
+      "content": "Blancanieves"
+    },
+    {
+      "number": 4,
+      "content": "Cenicienta"
+    },
+    {
+      "number": 5,
+      "content": "La sirenita"
+    },
+    {
+      "number": 6,
+      "content": "Aladdín"
+    },
+    {
+      "number": 7,
+      "content": "Pinocho"
+    },
+    {
+      "number": 8,
+      "content": "Bambi"
+    },
+    {
+      "number": 9,
+      "content": "Dumbo"
+    },
+    {
+      "number": 10,
+      "content": "El libro de la selva"
+    },
+    {
+      "number": 11,
+      "content": "Peter Pan"
+    },
+    {
+      "number": 12,
+      "content": "101 dálmatas"
+    },
+    {
+      "number": 13,
+      "content": "Mulán"
+    },
+    {
+      "number": 14,
+      "content": "Tarzán"
+    },
+    {
+      "number": 15,
+      "content": "Pocahontas"
+    },
+    {
+      "number": 16,
+      "content": "El jorobado de Notre Dame"
+    },
+    {
+      "number": 17,
+      "content": "Frozen"
+    },
+    {
+      "number": 18,
+      "content": "Enredados"
+    },
+    {
+      "number": 19,
+      "content": "Vaiana"
+    },
+    {
+      "number": 20,
+      "content": "Zootrópolis"
+    },
+    {
+      "number": 21,
+      "content": "Encanto"
+    },
+    {
+      "number": 22,
+      "content": "Lilo y Stitch"
+    },
+    {
+      "number": 23,
+      "content": "Monstruos S.A."
+    },
+    {
+      "number": 24,
+      "content": "Los increíbles"
+    },
+    {
+      "number": 25,
+      "content": "Up"
+    },
+    {
+      "number": 26,
+      "content": "Wall-E"
+    },
+    {
+      "number": 27,
+      "content": "Ratatouille"
+    },
+    {
+      "number": 28,
+      "content": "Del revés"
+    },
+    {
+      "number": 29,
+      "content": "Coco"
+    },
+    {
+      "number": 30,
+      "content": "Shrek"
+    },
+    {
+      "number": 31,
+      "content": "Kung Fu Panda"
+    },
+    {
+      "number": 32,
+      "content": "Ice Age"
+    },
+    {
+      "number": 33,
+      "content": "Hotel Transilvania"
+    },
+    {
+      "number": 34,
+      "content": "Gru, mi villano favorito"
+    },
+    {
+      "number": 35,
+      "content": "Minions"
+    },
+    {
+      "number": 36,
+      "content": "Cómo entrenar a tu dragón"
+    },
+    {
+      "number": 37,
+      "content": "El viaje de Chihiro"
+    },
+    {
+      "number": 38,
+      "content": "Mi vecino Totoro"
+    },
+    {
+      "number": 39,
+      "content": "La princesa Mononoke"
+    },
+    {
+      "number": 40,
+      "content": "Los Simpson"
+    },
+    {
+      "number": 41,
+      "content": "Toy Story"
+    },
+    {
+      "number": 42,
+      "content": "Buscando a Nemo"
+    },
+    {
+      "number": 43,
+      "content": "Buscando a Dory"
+    },
+    {
+      "number": 44,
+      "content": "Cars"
+    },
+    {
+      "number": 45,
+      "content": "Bichos"
+    },
+    {
+      "number": 46,
+      "content": "Brave"
+    },
+    {
+      "number": 47,
+      "content": "Soul"
+    },
+    {
+      "number": 48,
+      "content": "Luca"
+    },
+    {
+      "number": 49,
+      "content": "Red"
+    },
+    {
+      "number": 50,
+      "content": "Elemental"
+    },
+    {
+      "number": 51,
+      "content": "La dama y el vagabundo"
+    },
+    {
+      "number": 52,
+      "content": "La bella durmiente"
+    },
+    {
+      "number": 53,
+      "content": "Alicia en el país de las maravillas"
+    },
+    {
+      "number": 54,
+      "content": "Los aristogatos"
+    },
+    {
+      "number": 55,
+      "content": "Robin Hood"
+    },
+    {
+      "number": 56,
+      "content": "Merlín el encantador"
+    },
+    {
+      "number": 57,
+      "content": "Hércules"
+    },
+    {
+      "number": 58,
+      "content": "El emperador y sus locuras"
+    },
+    {
+      "number": 59,
+      "content": "Hermano oso"
+    },
+    {
+      "number": 60,
+      "content": "Tiana y el sapo"
+    },
+    {
+      "number": 61,
+      "content": "¡Rompe Ralph!"
+    },
+    {
+      "number": 62,
+      "content": "Big Hero 6"
+    },
+    {
+      "number": 63,
+      "content": "Madagascar"
+    },
+    {
+      "number": 64,
+      "content": "Los pingüinos de Madagascar"
+    },
+    {
+      "number": 65,
+      "content": "El gato con botas"
+    },
+    {
+      "number": 66,
+      "content": "Megamind"
+    },
+    {
+      "number": 67,
+      "content": "Los Croods"
+    },
+    {
+      "number": 68,
+      "content": "Bee Movie"
+    },
+    {
+      "number": 69,
+      "content": "Spirit"
+    },
+    {
+      "number": 70,
+      "content": "El príncipe de Egipto"
+    },
+    {
+      "number": 71,
+      "content": "Chicken Run"
+    },
+    {
+      "number": 72,
+      "content": "Wallace y Gromit"
+    },
+    {
+      "number": 73,
+      "content": "El espantatiburones"
+    },
+    {
+      "number": 74,
+      "content": "Lluvia de albóndigas"
+    },
+    {
+      "number": 75,
+      "content": "Mascotas"
+    },
+    {
+      "number": 76,
+      "content": "¡Canta!"
+    },
+    {
+      "number": 77,
+      "content": "Los Pitufos"
+    },
+    {
+      "number": 78,
+      "content": "Rio"
+    },
+    {
+      "number": 79,
+      "content": "Happy Feet"
+    },
+    {
+      "number": 80,
+      "content": "Super Mario Bros."
+    },
+    {
+      "number": 81,
+      "content": "Spider-Man: Un nuevo universo"
+    },
+    {
+      "number": 82,
+      "content": "La Lego película"
+    },
+    {
+      "number": 83,
+      "content": "Pesadilla antes de Navidad"
+    },
+    {
+      "number": 84,
+      "content": "La novia cadáver"
+    },
+    {
+      "number": 85,
+      "content": "Coraline"
+    },
+    {
+      "number": 86,
+      "content": "Anastasia"
+    },
+    {
+      "number": 87,
+      "content": "El castillo ambulante"
+    },
+    {
+      "number": 88,
+      "content": "Las aventuras de Tadeo Jones"
+    },
+    {
+      "number": 89,
+      "content": "Chicken Little"
+    },
+    {
+      "number": 90,
+      "content": "Winnie the Pooh"
+    },
+    {
+      "number": 91,
+      "content": "Monstruos University"
+    },
+    {
+      "number": 92,
+      "content": "Vecinos invasores"
+    },
+    {
+      "number": 93,
+      "content": "Trolls"
+    },
+    {
+      "number": 94,
+      "content": "El bebé jefazo"
+    },
+    {
+      "number": 95,
+      "content": "Robot salvaje"
+    },
+    {
+      "number": 96,
+      "content": "El Grinch"
+    },
+    {
+      "number": 97,
+      "content": "La oveja Shaun"
+    },
+    {
+      "number": 98,
+      "content": "Klaus"
+    },
+    {
+      "number": 99,
+      "content": "La familia Addams"
+    },
+    {
+      "number": 100,
+      "content": "Angry Birds"
+    },
+    {
+      "number": 101,
+      "content": "Polar Express"
+    },
+    {
+      "number": 102,
+      "content": "Space Jam"
+    },
+    {
+      "number": 103,
+      "content": "Bob Esponja"
+    },
+    {
+      "number": 104,
+      "content": "Planet 51"
+    }
+  ]
+}

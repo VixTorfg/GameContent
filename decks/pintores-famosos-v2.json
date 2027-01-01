@@ -1,0 +1,298 @@
+{
+  "id": "pintores-famosos",
+  "name": "Pintores famosos",
+  "version": 2,
+  "theme": "Arte y música",
+  "subtheme": "Pintores famosos",
+  "description": "De Rembrandt a Banksy: genios del pincel que tendrás que describir, resumir en una palabra y hasta imitar con mímica. ¡Que empiece el retrato!",
+  "language": "es",
+  "cardCount": 70,
+  "aesthetics": {
+    "colorPrimary": "#3B2E5A",
+    "colorSecondary": "#E8A33D",
+    "colorText": "#FFF8E7",
+    "emoji": "🎨"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Pablo Picasso"
+    },
+    {
+      "number": 2,
+      "content": "Salvador Dalí"
+    },
+    {
+      "number": 3,
+      "content": "Vincent van Gogh"
+    },
+    {
+      "number": 4,
+      "content": "Claude Monet"
+    },
+    {
+      "number": 5,
+      "content": "Frida Kahlo"
+    },
+    {
+      "number": 6,
+      "content": "Rembrandt"
+    },
+    {
+      "number": 7,
+      "content": "Vermeer"
+    },
+    {
+      "number": 8,
+      "content": "Caravaggio"
+    },
+    {
+      "number": 9,
+      "content": "Rubens"
+    },
+    {
+      "number": 10,
+      "content": "Murillo"
+    },
+    {
+      "number": 11,
+      "content": "Joaquín Sorolla"
+    },
+    {
+      "number": 12,
+      "content": "Joan Miró"
+    },
+    {
+      "number": 13,
+      "content": "Auguste Renoir"
+    },
+    {
+      "number": 14,
+      "content": "Edgar Degas"
+    },
+    {
+      "number": 15,
+      "content": "Paul Cézanne"
+    },
+    {
+      "number": 16,
+      "content": "Paul Gauguin"
+    },
+    {
+      "number": 17,
+      "content": "Henri Matisse"
+    },
+    {
+      "number": 18,
+      "content": "Toulouse-Lautrec"
+    },
+    {
+      "number": 19,
+      "content": "Leonardo da Vinci"
+    },
+    {
+      "number": 20,
+      "content": "Miguel Ángel"
+    },
+    {
+      "number": 21,
+      "content": "Rafael"
+    },
+    {
+      "number": 22,
+      "content": "Botticelli"
+    },
+    {
+      "number": 23,
+      "content": "Tiziano"
+    },
+    {
+      "number": 24,
+      "content": "El Greco"
+    },
+    {
+      "number": 25,
+      "content": "Diego Velázquez"
+    },
+    {
+      "number": 26,
+      "content": "Francisco de Goya"
+    },
+    {
+      "number": 27,
+      "content": "El Bosco"
+    },
+    {
+      "number": 28,
+      "content": "Gustav Klimt"
+    },
+    {
+      "number": 29,
+      "content": "Edvard Munch"
+    },
+    {
+      "number": 30,
+      "content": "Andy Warhol"
+    },
+    {
+      "number": 31,
+      "content": "René Magritte"
+    },
+    {
+      "number": 32,
+      "content": "Banksy"
+    },
+    {
+      "number": 33,
+      "content": "Fernando Botero"
+    },
+    {
+      "number": 34,
+      "content": "Diego Rivera"
+    },
+    {
+      "number": 35,
+      "content": "Bob Ross"
+    },
+    {
+      "number": 36,
+      "content": "Pincel"
+    },
+    {
+      "number": 37,
+      "content": "Brocha"
+    },
+    {
+      "number": 38,
+      "content": "Paleta de colores"
+    },
+    {
+      "number": 39,
+      "content": "Lienzo"
+    },
+    {
+      "number": 40,
+      "content": "Caballete"
+    },
+    {
+      "number": 41,
+      "content": "Acuarela"
+    },
+    {
+      "number": 42,
+      "content": "Óleo"
+    },
+    {
+      "number": 43,
+      "content": "Lápices de colores"
+    },
+    {
+      "number": 44,
+      "content": "Tubo de pintura"
+    },
+    {
+      "number": 45,
+      "content": "Mezclar colores"
+    },
+    {
+      "number": 46,
+      "content": "Retrato"
+    },
+    {
+      "number": 47,
+      "content": "Autorretrato"
+    },
+    {
+      "number": 48,
+      "content": "Paisaje"
+    },
+    {
+      "number": 49,
+      "content": "Bodegón"
+    },
+    {
+      "number": 50,
+      "content": "Boceto"
+    },
+    {
+      "number": 51,
+      "content": "Mural"
+    },
+    {
+      "number": 52,
+      "content": "Grafiti"
+    },
+    {
+      "number": 53,
+      "content": "Cuadro"
+    },
+    {
+      "number": 54,
+      "content": "Marco"
+    },
+    {
+      "number": 55,
+      "content": "Museo"
+    },
+    {
+      "number": 56,
+      "content": "Exposición"
+    },
+    {
+      "number": 57,
+      "content": "Modelo posando"
+    },
+    {
+      "number": 58,
+      "content": "Boina de pintor"
+    },
+    {
+      "number": 59,
+      "content": "Bata manchada"
+    },
+    {
+      "number": 60,
+      "content": "Oreja cortada"
+    },
+    {
+      "number": 61,
+      "content": "Bigote de Dalí"
+    },
+    {
+      "number": 62,
+      "content": "La Mona Lisa"
+    },
+    {
+      "number": 63,
+      "content": "El grito"
+    },
+    {
+      "number": 64,
+      "content": "La noche estrellada"
+    },
+    {
+      "number": 65,
+      "content": "El Guernica"
+    },
+    {
+      "number": 66,
+      "content": "Las meninas"
+    },
+    {
+      "number": 67,
+      "content": "Los girasoles"
+    },
+    {
+      "number": 68,
+      "content": "La Capilla Sixtina"
+    },
+    {
+      "number": 69,
+      "content": "Subasta"
+    },
+    {
+      "number": 70,
+      "content": "Falsificación"
+    }
+  ]
+}

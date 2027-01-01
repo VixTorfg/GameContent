@@ -1,0 +1,554 @@
+{
+  "id": "videojuegos-y-sus-personajes",
+  "name": "Videojuegos y sus personajes",
+  "version": 2,
+  "theme": "Cine y entretenimiento",
+  "subtheme": "Videojuegos y sus personajes",
+  "description": "De los fontaneros bigotudos a los battle royale: héroes de píxel, jefes finales y clásicos de recreativa para describir, decir en una palabra y hacer con mímica.",
+  "language": "es",
+  "cardCount": 134,
+  "aesthetics": {
+    "colorPrimary": "#4C1D95",
+    "colorSecondary": "#22D3EE",
+    "colorText": "#F5F3FF",
+    "emoji": "🎮"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Mario"
+    },
+    {
+      "number": 2,
+      "content": "Luigi"
+    },
+    {
+      "number": 3,
+      "content": "Princesa Peach"
+    },
+    {
+      "number": 4,
+      "content": "Bowser"
+    },
+    {
+      "number": 5,
+      "content": "Yoshi"
+    },
+    {
+      "number": 6,
+      "content": "Donkey Kong"
+    },
+    {
+      "number": 7,
+      "content": "Link"
+    },
+    {
+      "number": 8,
+      "content": "Princesa Zelda"
+    },
+    {
+      "number": 9,
+      "content": "Kirby"
+    },
+    {
+      "number": 10,
+      "content": "Pikachu"
+    },
+    {
+      "number": 11,
+      "content": "Sonic"
+    },
+    {
+      "number": 12,
+      "content": "Doctor Eggman"
+    },
+    {
+      "number": 13,
+      "content": "Crash Bandicoot"
+    },
+    {
+      "number": 14,
+      "content": "Pac-Man"
+    },
+    {
+      "number": 15,
+      "content": "Kratos"
+    },
+    {
+      "number": 16,
+      "content": "Solid Snake"
+    },
+    {
+      "number": 17,
+      "content": "Ryu"
+    },
+    {
+      "number": 18,
+      "content": "Sub-Zero"
+    },
+    {
+      "number": 19,
+      "content": "Creeper"
+    },
+    {
+      "number": 20,
+      "content": "Tetris"
+    },
+    {
+      "number": 21,
+      "content": "Minecraft"
+    },
+    {
+      "number": 22,
+      "content": "Fortnite"
+    },
+    {
+      "number": 23,
+      "content": "Among Us"
+    },
+    {
+      "number": 24,
+      "content": "Candy Crush"
+    },
+    {
+      "number": 25,
+      "content": "Angry Birds"
+    },
+    {
+      "number": 26,
+      "content": "Space Invaders"
+    },
+    {
+      "number": 27,
+      "content": "Street Fighter"
+    },
+    {
+      "number": 28,
+      "content": "Mortal Kombat"
+    },
+    {
+      "number": 29,
+      "content": "Call of Duty"
+    },
+    {
+      "number": 30,
+      "content": "Grand Theft Auto"
+    },
+    {
+      "number": 31,
+      "content": "Los Sims"
+    },
+    {
+      "number": 32,
+      "content": "Animal Crossing"
+    },
+    {
+      "number": 33,
+      "content": "League of Legends"
+    },
+    {
+      "number": 34,
+      "content": "World of Warcraft"
+    },
+    {
+      "number": 35,
+      "content": "Fall Guys"
+    },
+    {
+      "number": 36,
+      "content": "Mario Kart"
+    },
+    {
+      "number": 37,
+      "content": "Just Dance"
+    },
+    {
+      "number": 38,
+      "content": "Guitar Hero"
+    },
+    {
+      "number": 39,
+      "content": "Wario"
+    },
+    {
+      "number": 40,
+      "content": "Waluigi"
+    },
+    {
+      "number": 41,
+      "content": "Toad"
+    },
+    {
+      "number": 42,
+      "content": "Goomba"
+    },
+    {
+      "number": 43,
+      "content": "Boo"
+    },
+    {
+      "number": 44,
+      "content": "Charmander"
+    },
+    {
+      "number": 45,
+      "content": "Bulbasaur"
+    },
+    {
+      "number": 46,
+      "content": "Squirtle"
+    },
+    {
+      "number": 47,
+      "content": "Mewtwo"
+    },
+    {
+      "number": 48,
+      "content": "Eevee"
+    },
+    {
+      "number": 49,
+      "content": "Snorlax"
+    },
+    {
+      "number": 50,
+      "content": "Tails"
+    },
+    {
+      "number": 51,
+      "content": "Spyro"
+    },
+    {
+      "number": 52,
+      "content": "Rayman"
+    },
+    {
+      "number": 53,
+      "content": "Mega Man"
+    },
+    {
+      "number": 54,
+      "content": "Lara Croft"
+    },
+    {
+      "number": 55,
+      "content": "Chun-Li"
+    },
+    {
+      "number": 56,
+      "content": "Ken"
+    },
+    {
+      "number": 57,
+      "content": "Scorpion"
+    },
+    {
+      "number": 58,
+      "content": "Enderman"
+    },
+    {
+      "number": 59,
+      "content": "Cuphead"
+    },
+    {
+      "number": 60,
+      "content": "Super Mario Bros."
+    },
+    {
+      "number": 61,
+      "content": "The Legend of Zelda"
+    },
+    {
+      "number": 62,
+      "content": "Pokémon"
+    },
+    {
+      "number": 63,
+      "content": "Super Smash Bros."
+    },
+    {
+      "number": 64,
+      "content": "Mario Party"
+    },
+    {
+      "number": 65,
+      "content": "Wii Sports"
+    },
+    {
+      "number": 66,
+      "content": "Nintendogs"
+    },
+    {
+      "number": 67,
+      "content": "FIFA"
+    },
+    {
+      "number": 68,
+      "content": "EA Sports FC"
+    },
+    {
+      "number": 69,
+      "content": "NBA 2K"
+    },
+    {
+      "number": 70,
+      "content": "Gran Turismo"
+    },
+    {
+      "number": 71,
+      "content": "Need for Speed"
+    },
+    {
+      "number": 72,
+      "content": "Rocket League"
+    },
+    {
+      "number": 73,
+      "content": "Counter-Strike"
+    },
+    {
+      "number": 74,
+      "content": "Valorant"
+    },
+    {
+      "number": 75,
+      "content": "Overwatch"
+    },
+    {
+      "number": 76,
+      "content": "Apex Legends"
+    },
+    {
+      "number": 77,
+      "content": "PUBG"
+    },
+    {
+      "number": 78,
+      "content": "Halo"
+    },
+    {
+      "number": 79,
+      "content": "Doom"
+    },
+    {
+      "number": 80,
+      "content": "God of War"
+    },
+    {
+      "number": 81,
+      "content": "The Last of Us"
+    },
+    {
+      "number": 82,
+      "content": "Tomb Raider"
+    },
+    {
+      "number": 83,
+      "content": "Assassin's Creed"
+    },
+    {
+      "number": 84,
+      "content": "Red Dead Redemption"
+    },
+    {
+      "number": 85,
+      "content": "The Witcher"
+    },
+    {
+      "number": 86,
+      "content": "Final Fantasy"
+    },
+    {
+      "number": 87,
+      "content": "Metal Gear Solid"
+    },
+    {
+      "number": 88,
+      "content": "Resident Evil"
+    },
+    {
+      "number": 89,
+      "content": "Five Nights at Freddy's"
+    },
+    {
+      "number": 90,
+      "content": "Diablo"
+    },
+    {
+      "number": 91,
+      "content": "Age of Empires"
+    },
+    {
+      "number": 92,
+      "content": "Roblox"
+    },
+    {
+      "number": 93,
+      "content": "Clash of Clans"
+    },
+    {
+      "number": 94,
+      "content": "Clash Royale"
+    },
+    {
+      "number": 95,
+      "content": "Brawl Stars"
+    },
+    {
+      "number": 96,
+      "content": "Pokémon GO"
+    },
+    {
+      "number": 97,
+      "content": "Subway Surfers"
+    },
+    {
+      "number": 98,
+      "content": "Fruit Ninja"
+    },
+    {
+      "number": 99,
+      "content": "Plants vs. Zombies"
+    },
+    {
+      "number": 100,
+      "content": "Snake"
+    },
+    {
+      "number": 101,
+      "content": "Buscaminas"
+    },
+    {
+      "number": 102,
+      "content": "Solitario"
+    },
+    {
+      "number": 103,
+      "content": "Prince of Persia"
+    },
+    {
+      "number": 104,
+      "content": "Hogwarts Legacy"
+    },
+    {
+      "number": 105,
+      "content": "Mando"
+    },
+    {
+      "number": 106,
+      "content": "Joystick"
+    },
+    {
+      "number": 107,
+      "content": "Consola"
+    },
+    {
+      "number": 108,
+      "content": "Game Boy"
+    },
+    {
+      "number": 109,
+      "content": "PlayStation"
+    },
+    {
+      "number": 110,
+      "content": "Xbox"
+    },
+    {
+      "number": 111,
+      "content": "Nintendo Switch"
+    },
+    {
+      "number": 112,
+      "content": "Wii"
+    },
+    {
+      "number": 113,
+      "content": "Máquina recreativa"
+    },
+    {
+      "number": 114,
+      "content": "Gafas de realidad virtual"
+    },
+    {
+      "number": 115,
+      "content": "Auriculares con micrófono"
+    },
+    {
+      "number": 116,
+      "content": "Teclado y ratón"
+    },
+    {
+      "number": 117,
+      "content": "Jefe final"
+    },
+    {
+      "number": 118,
+      "content": "Game Over"
+    },
+    {
+      "number": 119,
+      "content": "Vida extra"
+    },
+    {
+      "number": 120,
+      "content": "Subir de nivel"
+    },
+    {
+      "number": 121,
+      "content": "Punto de guardado"
+    },
+    {
+      "number": 122,
+      "content": "Battle royale"
+    },
+    {
+      "number": 123,
+      "content": "Multijugador"
+    },
+    {
+      "number": 124,
+      "content": "Pantalla de carga"
+    },
+    {
+      "number": 125,
+      "content": "Caja sorpresa"
+    },
+    {
+      "number": 126,
+      "content": "Seta superpoder"
+    },
+    {
+      "number": 127,
+      "content": "Poké Ball"
+    },
+    {
+      "number": 128,
+      "content": "Anillos dorados"
+    },
+    {
+      "number": 129,
+      "content": "Barra de vida"
+    },
+    {
+      "number": 130,
+      "content": "Truco secreto"
+    },
+    {
+      "number": 131,
+      "content": "Gamer"
+    },
+    {
+      "number": 132,
+      "content": "Récord"
+    },
+    {
+      "number": 133,
+      "content": "Partida online"
+    },
+    {
+      "number": 134,
+      "content": "Lag"
+    }
+  ]
+}

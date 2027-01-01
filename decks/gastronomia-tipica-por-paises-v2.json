@@ -1,0 +1,510 @@
+{
+  "id": "gastronomia-tipica-por-paises",
+  "name": "Gastronomía típica por países",
+  "version": 2,
+  "theme": "Geografía",
+  "subtheme": "Gastronomía típica por países",
+  "description": "Un viaje por el mundo a bocados: platos que cruzan fronteras y se adivinan solo con el gesto de llevárselos a la boca.",
+  "language": "es",
+  "cardCount": 123,
+  "aesthetics": {
+    "colorPrimary": "#D1442F",
+    "colorSecondary": "#F2C14E",
+    "colorText": "#FFF7E8",
+    "emoji": "🍽️"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Paella"
+    },
+    {
+      "number": 2,
+      "content": "Tortilla de patatas"
+    },
+    {
+      "number": 3,
+      "content": "Gazpacho"
+    },
+    {
+      "number": 4,
+      "content": "Jamón ibérico"
+    },
+    {
+      "number": 5,
+      "content": "Pizza"
+    },
+    {
+      "number": 6,
+      "content": "Lasaña"
+    },
+    {
+      "number": 7,
+      "content": "Risotto"
+    },
+    {
+      "number": 8,
+      "content": "Tiramisú"
+    },
+    {
+      "number": 9,
+      "content": "Croissant"
+    },
+    {
+      "number": 10,
+      "content": "Crepe"
+    },
+    {
+      "number": 11,
+      "content": "Quiche"
+    },
+    {
+      "number": 12,
+      "content": "Fondue"
+    },
+    {
+      "number": 13,
+      "content": "Gofre"
+    },
+    {
+      "number": 14,
+      "content": "Salchicha"
+    },
+    {
+      "number": 15,
+      "content": "Pretzel"
+    },
+    {
+      "number": 16,
+      "content": "Bacalao"
+    },
+    {
+      "number": 17,
+      "content": "Fish and chips"
+    },
+    {
+      "number": 18,
+      "content": "Moussaka"
+    },
+    {
+      "number": 19,
+      "content": "Kebab"
+    },
+    {
+      "number": 20,
+      "content": "Cuscús"
+    },
+    {
+      "number": 21,
+      "content": "Hummus"
+    },
+    {
+      "number": 22,
+      "content": "Falafel"
+    },
+    {
+      "number": 23,
+      "content": "Caviar"
+    },
+    {
+      "number": 24,
+      "content": "Albóndigas"
+    },
+    {
+      "number": 25,
+      "content": "Sushi"
+    },
+    {
+      "number": 26,
+      "content": "Ramen"
+    },
+    {
+      "number": 27,
+      "content": "Tempura"
+    },
+    {
+      "number": 28,
+      "content": "Pato laqueado"
+    },
+    {
+      "number": 29,
+      "content": "Rollito de primavera"
+    },
+    {
+      "number": 30,
+      "content": "Curri"
+    },
+    {
+      "number": 31,
+      "content": "Pad thai"
+    },
+    {
+      "number": 32,
+      "content": "Fabada"
+    },
+    {
+      "number": 33,
+      "content": "Cocido madrileño"
+    },
+    {
+      "number": 34,
+      "content": "Croquetas"
+    },
+    {
+      "number": 35,
+      "content": "Pulpo a la gallega"
+    },
+    {
+      "number": 36,
+      "content": "Churros con chocolate"
+    },
+    {
+      "number": 37,
+      "content": "Crema catalana"
+    },
+    {
+      "number": 38,
+      "content": "Salmorejo"
+    },
+    {
+      "number": 39,
+      "content": "Patatas bravas"
+    },
+    {
+      "number": 40,
+      "content": "Espaguetis a la boloñesa"
+    },
+    {
+      "number": 41,
+      "content": "Carbonara"
+    },
+    {
+      "number": 42,
+      "content": "Raviolis"
+    },
+    {
+      "number": 43,
+      "content": "Ñoquis"
+    },
+    {
+      "number": 44,
+      "content": "Pesto"
+    },
+    {
+      "number": 45,
+      "content": "Mozzarella"
+    },
+    {
+      "number": 46,
+      "content": "Focaccia"
+    },
+    {
+      "number": 47,
+      "content": "Helado"
+    },
+    {
+      "number": 48,
+      "content": "Panna cotta"
+    },
+    {
+      "number": 49,
+      "content": "Baguette"
+    },
+    {
+      "number": 50,
+      "content": "Ratatouille"
+    },
+    {
+      "number": 51,
+      "content": "Macarons"
+    },
+    {
+      "number": 52,
+      "content": "Foie gras"
+    },
+    {
+      "number": 53,
+      "content": "Caracoles"
+    },
+    {
+      "number": 54,
+      "content": "Sopa de cebolla"
+    },
+    {
+      "number": 55,
+      "content": "Chocolate"
+    },
+    {
+      "number": 56,
+      "content": "Mejillones"
+    },
+    {
+      "number": 57,
+      "content": "Salmón ahumado"
+    },
+    {
+      "number": 58,
+      "content": "Queso feta"
+    },
+    {
+      "number": 59,
+      "content": "Taco"
+    },
+    {
+      "number": 60,
+      "content": "Guacamole"
+    },
+    {
+      "number": 61,
+      "content": "Nachos"
+    },
+    {
+      "number": 62,
+      "content": "Burrito"
+    },
+    {
+      "number": 63,
+      "content": "Quesadilla"
+    },
+    {
+      "number": 64,
+      "content": "Enchiladas"
+    },
+    {
+      "number": 65,
+      "content": "Hamburguesa"
+    },
+    {
+      "number": 66,
+      "content": "Perrito caliente"
+    },
+    {
+      "number": 67,
+      "content": "Costillas"
+    },
+    {
+      "number": 68,
+      "content": "Tortitas"
+    },
+    {
+      "number": 69,
+      "content": "Donut"
+    },
+    {
+      "number": 70,
+      "content": "Brownie"
+    },
+    {
+      "number": 71,
+      "content": "Tarta de queso"
+    },
+    {
+      "number": 72,
+      "content": "Ceviche"
+    },
+    {
+      "number": 73,
+      "content": "Arepa"
+    },
+    {
+      "number": 74,
+      "content": "Empanada argentina"
+    },
+    {
+      "number": 75,
+      "content": "Asado"
+    },
+    {
+      "number": 76,
+      "content": "Chimichurri"
+    },
+    {
+      "number": 77,
+      "content": "Dulce de leche"
+    },
+    {
+      "number": 78,
+      "content": "Ropa vieja"
+    },
+    {
+      "number": 79,
+      "content": "Mojito"
+    },
+    {
+      "number": 80,
+      "content": "Piña colada"
+    },
+    {
+      "number": 81,
+      "content": "Kimchi"
+    },
+    {
+      "number": 82,
+      "content": "Arroz tres delicias"
+    },
+    {
+      "number": 83,
+      "content": "Fideos chinos"
+    },
+    {
+      "number": 84,
+      "content": "Mochi"
+    },
+    {
+      "number": 85,
+      "content": "Wasabi"
+    },
+    {
+      "number": 86,
+      "content": "Gyozas"
+    },
+    {
+      "number": 87,
+      "content": "Dátiles"
+    },
+    {
+      "number": 88,
+      "content": "Migas"
+    },
+    {
+      "number": 89,
+      "content": "Calamares a la romana"
+    },
+    {
+      "number": 90,
+      "content": "Gambas al ajillo"
+    },
+    {
+      "number": 91,
+      "content": "Cochinillo asado"
+    },
+    {
+      "number": 92,
+      "content": "Tarta de Santiago"
+    },
+    {
+      "number": 93,
+      "content": "Ensaimada"
+    },
+    {
+      "number": 94,
+      "content": "Torrijas"
+    },
+    {
+      "number": 95,
+      "content": "Turrón"
+    },
+    {
+      "number": 96,
+      "content": "Morcilla"
+    },
+    {
+      "number": 97,
+      "content": "Chorizo"
+    },
+    {
+      "number": 98,
+      "content": "Pisto"
+    },
+    {
+      "number": 99,
+      "content": "Pan con tomate"
+    },
+    {
+      "number": 100,
+      "content": "Arroz con leche"
+    },
+    {
+      "number": 101,
+      "content": "Flan"
+    },
+    {
+      "number": 102,
+      "content": "Canelones"
+    },
+    {
+      "number": 103,
+      "content": "Carpaccio"
+    },
+    {
+      "number": 104,
+      "content": "Profiteroles"
+    },
+    {
+      "number": 105,
+      "content": "Ensaladilla rusa"
+    },
+    {
+      "number": 106,
+      "content": "Ensalada griega"
+    },
+    {
+      "number": 107,
+      "content": "Yogur griego"
+    },
+    {
+      "number": 108,
+      "content": "Tamales"
+    },
+    {
+      "number": 109,
+      "content": "Fajitas"
+    },
+    {
+      "number": 110,
+      "content": "Alitas de pollo"
+    },
+    {
+      "number": 111,
+      "content": "Macarrones con queso"
+    },
+    {
+      "number": 112,
+      "content": "Aros de cebolla"
+    },
+    {
+      "number": 113,
+      "content": "Sándwich"
+    },
+    {
+      "number": 114,
+      "content": "Tarta de manzana"
+    },
+    {
+      "number": 115,
+      "content": "Cupcake"
+    },
+    {
+      "number": 116,
+      "content": "Palomitas de maíz"
+    },
+    {
+      "number": 117,
+      "content": "Alfajor"
+    },
+    {
+      "number": 118,
+      "content": "Choripán"
+    },
+    {
+      "number": 119,
+      "content": "Tequeños"
+    },
+    {
+      "number": 120,
+      "content": "Cerdo agridulce"
+    },
+    {
+      "number": 121,
+      "content": "Tofu"
+    },
+    {
+      "number": 122,
+      "content": "Galleta de la fortuna"
+    },
+    {
+      "number": 123,
+      "content": "Pan de pita"
+    }
+  ]
+}

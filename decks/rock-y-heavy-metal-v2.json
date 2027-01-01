@@ -1,0 +1,434 @@
+{
+  "id": "rock-y-heavy-metal",
+  "name": "Rock y heavy metal",
+  "version": 2,
+  "theme": "Arte y música",
+  "subtheme": "Rock y heavy metal",
+  "description": "Sube el volumen: grupos legendarios, guitarristas míticos, gestos de concierto y toda la parafernalia del rock y el metal. ¿Listo para hacer los cuernos?",
+  "language": "es",
+  "cardCount": 104,
+  "aesthetics": {
+    "colorPrimary": "#1A1A1D",
+    "colorSecondary": "#C1121F",
+    "colorText": "#F5F5F5",
+    "emoji": "🤘"
+  },
+  "cards": [
+    {
+      "number": 1,
+      "content": "Queen"
+    },
+    {
+      "number": 2,
+      "content": "The Rolling Stones"
+    },
+    {
+      "number": 3,
+      "content": "Led Zeppelin"
+    },
+    {
+      "number": 4,
+      "content": "Pink Floyd"
+    },
+    {
+      "number": 5,
+      "content": "AC/DC"
+    },
+    {
+      "number": 6,
+      "content": "Black Sabbath"
+    },
+    {
+      "number": 7,
+      "content": "Iron Maiden"
+    },
+    {
+      "number": 8,
+      "content": "Metallica"
+    },
+    {
+      "number": 9,
+      "content": "Guns N' Roses"
+    },
+    {
+      "number": 10,
+      "content": "Nirvana"
+    },
+    {
+      "number": 11,
+      "content": "Deep Purple"
+    },
+    {
+      "number": 12,
+      "content": "Motörhead"
+    },
+    {
+      "number": 13,
+      "content": "Scorpions"
+    },
+    {
+      "number": 14,
+      "content": "Kiss"
+    },
+    {
+      "number": 15,
+      "content": "Aerosmith"
+    },
+    {
+      "number": 16,
+      "content": "Red Hot Chili Peppers"
+    },
+    {
+      "number": 17,
+      "content": "Rammstein"
+    },
+    {
+      "number": 18,
+      "content": "Bon Jovi"
+    },
+    {
+      "number": 19,
+      "content": "Van Halen"
+    },
+    {
+      "number": 20,
+      "content": "Héroes del Silencio"
+    },
+    {
+      "number": 21,
+      "content": "Mägo de Oz"
+    },
+    {
+      "number": 22,
+      "content": "Jimi Hendrix"
+    },
+    {
+      "number": 23,
+      "content": "Ozzy Osbourne"
+    },
+    {
+      "number": 24,
+      "content": "Mick Jagger"
+    },
+    {
+      "number": 25,
+      "content": "Keith Richards"
+    },
+    {
+      "number": 26,
+      "content": "Slash"
+    },
+    {
+      "number": 27,
+      "content": "Kurt Cobain"
+    },
+    {
+      "number": 28,
+      "content": "Axl Rose"
+    },
+    {
+      "number": 29,
+      "content": "Alice Cooper"
+    },
+    {
+      "number": 30,
+      "content": "Eric Clapton"
+    },
+    {
+      "number": 31,
+      "content": "Janis Joplin"
+    },
+    {
+      "number": 32,
+      "content": "Bruce Springsteen"
+    },
+    {
+      "number": 33,
+      "content": "Riff"
+    },
+    {
+      "number": 34,
+      "content": "Solo de guitarra"
+    },
+    {
+      "number": 35,
+      "content": "Púa"
+    },
+    {
+      "number": 36,
+      "content": "Amplificador"
+    },
+    {
+      "number": 37,
+      "content": "The Beatles"
+    },
+    {
+      "number": 38,
+      "content": "The Doors"
+    },
+    {
+      "number": 39,
+      "content": "U2"
+    },
+    {
+      "number": 40,
+      "content": "Green Day"
+    },
+    {
+      "number": 41,
+      "content": "Linkin Park"
+    },
+    {
+      "number": 42,
+      "content": "Foo Fighters"
+    },
+    {
+      "number": 43,
+      "content": "Pearl Jam"
+    },
+    {
+      "number": 44,
+      "content": "Oasis"
+    },
+    {
+      "number": 45,
+      "content": "The Police"
+    },
+    {
+      "number": 46,
+      "content": "ZZ Top"
+    },
+    {
+      "number": 47,
+      "content": "System of a Down"
+    },
+    {
+      "number": 48,
+      "content": "Marilyn Manson"
+    },
+    {
+      "number": 49,
+      "content": "Sex Pistols"
+    },
+    {
+      "number": 50,
+      "content": "Ramones"
+    },
+    {
+      "number": 51,
+      "content": "The Clash"
+    },
+    {
+      "number": 52,
+      "content": "Muse"
+    },
+    {
+      "number": 53,
+      "content": "Barón Rojo"
+    },
+    {
+      "number": 54,
+      "content": "Rosendo"
+    },
+    {
+      "number": 55,
+      "content": "Extremoduro"
+    },
+    {
+      "number": 56,
+      "content": "Marea"
+    },
+    {
+      "number": 57,
+      "content": "Fito y Fitipaldis"
+    },
+    {
+      "number": 58,
+      "content": "Loquillo"
+    },
+    {
+      "number": 59,
+      "content": "Ska-P"
+    },
+    {
+      "number": 60,
+      "content": "Elvis Presley"
+    },
+    {
+      "number": 61,
+      "content": "Chuck Berry"
+    },
+    {
+      "number": 62,
+      "content": "Tina Turner"
+    },
+    {
+      "number": 63,
+      "content": "David Bowie"
+    },
+    {
+      "number": 64,
+      "content": "Freddie Mercury"
+    },
+    {
+      "number": 65,
+      "content": "Brian May"
+    },
+    {
+      "number": 66,
+      "content": "John Lennon"
+    },
+    {
+      "number": 67,
+      "content": "Paul McCartney"
+    },
+    {
+      "number": 68,
+      "content": "Jim Morrison"
+    },
+    {
+      "number": 69,
+      "content": "We Will Rock You"
+    },
+    {
+      "number": 70,
+      "content": "Smoke on the Water"
+    },
+    {
+      "number": 71,
+      "content": "Highway to Hell"
+    },
+    {
+      "number": 72,
+      "content": "Enter Sandman"
+    },
+    {
+      "number": 73,
+      "content": "Satisfaction"
+    },
+    {
+      "number": 74,
+      "content": "Stairway to Heaven"
+    },
+    {
+      "number": 75,
+      "content": "The Final Countdown"
+    },
+    {
+      "number": 76,
+      "content": "Sweet Child o' Mine"
+    },
+    {
+      "number": 77,
+      "content": "Smells Like Teen Spirit"
+    },
+    {
+      "number": 78,
+      "content": "Guitarra eléctrica"
+    },
+    {
+      "number": 79,
+      "content": "Batería"
+    },
+    {
+      "number": 80,
+      "content": "Baquetas"
+    },
+    {
+      "number": 81,
+      "content": "Micrófono"
+    },
+    {
+      "number": 82,
+      "content": "Altavoces"
+    },
+    {
+      "number": 83,
+      "content": "Pedal de distorsión"
+    },
+    {
+      "number": 84,
+      "content": "Concierto"
+    },
+    {
+      "number": 85,
+      "content": "Festival de rock"
+    },
+    {
+      "number": 86,
+      "content": "Gira"
+    },
+    {
+      "number": 87,
+      "content": "Pogo"
+    },
+    {
+      "number": 88,
+      "content": "Cuernos con la mano"
+    },
+    {
+      "number": 89,
+      "content": "Air guitar"
+    },
+    {
+      "number": 90,
+      "content": "Romper la guitarra"
+    },
+    {
+      "number": 91,
+      "content": "Saltar al público"
+    },
+    {
+      "number": 92,
+      "content": "Voz gutural"
+    },
+    {
+      "number": 93,
+      "content": "Melena"
+    },
+    {
+      "number": 94,
+      "content": "Chaqueta de cuero"
+    },
+    {
+      "number": 95,
+      "content": "Muñequera de pinchos"
+    },
+    {
+      "number": 96,
+      "content": "Camiseta negra"
+    },
+    {
+      "number": 97,
+      "content": "Maquillaje de calavera"
+    },
+    {
+      "number": 98,
+      "content": "Lengua fuera"
+    },
+    {
+      "number": 99,
+      "content": "Tatuaje"
+    },
+    {
+      "number": 100,
+      "content": "Mechero en alto"
+    },
+    {
+      "number": 101,
+      "content": "Furgoneta de gira"
+    },
+    {
+      "number": 102,
+      "content": "Groupie"
+    },
+    {
+      "number": 103,
+      "content": "Backstage"
+    },
+    {
+      "number": 104,
+      "content": "Disco de vinilo"
+    }
+  ]
+}
